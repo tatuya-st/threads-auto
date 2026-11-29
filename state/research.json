@@ -1,36 +1,6 @@
 {
- "at": "2026-11-26T07:25+09:00",
+ "at": "2026-11-30T07:25+09:00",
  "notes": [
-  {
-   "what": "海外①：Threadsが米国でGems開始（2026/10/8）。会話を生む・独自の視点・転載やクロスポストでない投稿と直接の返信を自動で選び表彰。日本は対象外",
-   "src": "https://socialmediatoday.com/news/threads-recognizes-top-posts-with-in-app-gems-program/832577",
-   "src2": "https://www.heyorca.com/blog/threads-social-news",
-   "done": "今の方針（自前の問いかけ＋自分の答え・転載しない・返信に答える）と一致。日本に来たら見直す。コード変更なし"
-  },
-  {
-   "what": "(c)：楽天カードはリボ手数料を11月請求分から日割りに・会員規約を11/11改定。アフィ料率・ROOM・ポイント施策への影響なし。A8の11月特集・ROOMの新キャンペーンは公開検索で見つからず（libecityの11/2記事も公開部分に具体策なし）",
-   "src": "https://www.rakuten-card.co.jp/info/news/20260810/",
-   "src2": "https://library.libecity.com/articles/01M6CMVMPK2JEVGB8EXG7E881S",
-   "done": "記録のみ（つなげる先なし）"
-  },
-  {
-   "what": "公式(f)楽天イベント：ブラックフライデーは11/12に楓が公式確認済み（エントリー11/12〜・本番11/19 20:00〜11/25 01:59・上限7000pt）のため再読せず",
-   "src": "https://event.rakuten.co.jp/family/campaign/blackfriday/",
-   "src2": "",
-   "done": "salesに反映済み。official_turnを進めた"
-  },
-  {
-   "what": "自分の成績：11/12昼『ROOMで紹介する商品、決める前に何を見る？』は約5時間で表示103・いいね6・コメント0。昼の平均の3分の1は超えるので伸びなかった投稿には入れない。直近3日に新しいweakなし",
-   "src": "state/insights.json",
-   "src2": "",
-   "done": "記録のみ"
-  },
-  {
-   "what": "(e)：リンク付き投稿は反応が下がるという調査（ニーマン・ラボ、18メディア）はXの話でThreadsへの言及なし",
-   "src": "https://gigazine.net/news/20260410-x-post-with-link-low-engagement-with-link/",
-   "src2": "",
-   "done": "見送り（Xの調査でThreadsにそのまま当てはまらない。売る投稿は本文1通目にリンクの形を崩さない）"
-  },
   {
    "what": "公式(f)/海外⑤Meta：Threads APIの最近の更新は長文テキスト添付（最大1万字）・返信の承認・投稿/削除のWebhook・テキストのみのゴースト投稿は24時間で自動アーカイブ。リンクや投稿数の上限の変更はなし",
    "src": "https://developers.facebook.com/blog/post/2026/04/14/whats-new-in-the-threads-api/",
@@ -240,6 +210,36 @@
    "src": "",
    "src2": "",
    "done": "official_turnは進めない（次回も楽天アフィリエイト公式から）"
+  },
+  {
+   "what": "(1b)成績：直近3日（11/28〜29）の公開8本のうち、Audible（表示35）・2wayニット（30）・スーパーSALE解説（17）・恵那神社（33）が全体の中央値約123の3分の1未満。PR単発3本をweakに記録（恵那は同日の岐阜77と並ぶ連投の一部のため記録のみ）",
+   "src": "state/insights.json",
+   "src2": "",
+   "done": "weakに3件（原因の仮説つき）。未公開のqueueに同じ話題なし"
+  },
+  {
+   "what": "(a)楽天ROOMのスーパーSALE仕込みのThreads投稿は今回も検索に出ず（店舗向け記事・リベシティのまとめのみ）",
+   "src": "https://www.commercepick.com/archives/17830",
+   "src2": "",
+   "done": "なし（TALKSには店舗数・カート寝かせの問いかけが既にあるので足さない）"
+  },
+  {
+   "what": "海外⑤：Meta公式（2026/6/16）Threads月5億人。コミュニティが正式化し、日本・韓国・台湾で母語タグの「Local Communities」開始。フィード調整「Your Algo」は米英加豪NZのみ。リンクの扱いの変更は記載なし",
+   "src": "https://about.fb.com/news/2026/06/meta-launching-new-features-500-million-monthly-threads-users/",
+   "src2": "https://techcrunch.com/2026/06/16/threads-adds-new-personalization-and-community-features-as-it-reaches-500m-monthly-users/",
+   "done": "記録のみ（日本語タグでのコミュニティ参加は投稿の形の変更が要るので、仕組みは変えず次の検討材料）"
+  },
+  {
+   "what": "YouTubeショッピングのアフィリエイトが日本で2026/2/19開始、提携先の第1号は楽天市場。報酬率は楽天アフィリエイトに準じる。参加の具体的条件は記事に記載なし",
+   "src": "https://netshop.impress.co.jp/n/2026/02/20/15625",
+   "src2": "https://www.businessinsider.jp/article/2602-youtube-shopping-rakuten-affiliate-japan/",
+   "done": "to_rei.txt に1行（楓姉さんの動画分の材料）"
+  },
+  {
+   "what": "公式(f)楽天アフィリエイト：今回も検索で公式お知らせページが出ず未確認（楽天モバイル・カードのお知らせのみ）",
+   "src": "",
+   "src2": "",
+   "done": "official_turnを1へ進めた"
   }
  ],
  "hot_words": [
@@ -260,21 +260,6 @@
   "毛玉取り"
  ],
  "sales": [
-  {
-   "label": "楽天ブラックフライデー エントリー受付（公式・11/12楓確認）",
-   "s": "2026-11-12T10:00",
-   "e": "2026-11-25T01:59"
-  },
-  {
-   "label": "楽天ブラックフライデー（公式・最大47.5倍・上限7000pt）",
-   "s": "2026-11-19T20:00",
-   "e": "2026-11-25T01:59"
-  },
-  {
-   "label": "5と0のつく日（エントリー＋楽天カード・月の上限1000pt）",
-   "s": "2026-11-25T00:00",
-   "e": "2026-11-25T23:59"
-  },
   {
    "label": "5と0のつく日（エントリー＋楽天カード・月の上限1000pt）",
    "s": "2026-11-30T00:00",
@@ -590,7 +575,46 @@
    "replies": 0,
    "cause": "時間が悪い（深夜3時台の出し直し。昼平均の3分の1未満）",
    "fix": "話題は残す（原因は時間）"
+  },
+  {
+   "id": "20261128-1610-audible",
+   "topic": "Audible 3か月99円（PR）",
+   "open": "【PR】忙しい日々に音のしずくを。",
+   "shape": "単発の商品紹介（PR）",
+   "image": "なし",
+   "time": "16:10",
+   "views": 35,
+   "likes": 0,
+   "replies": 1,
+   "cause": "テーマが悪い（ガジェットの人のアカウントで書籍サービスの案内。PR単発の平均約123の3分の1未満）",
+   "fix": "ガジェット寄りの入口（耳で使う機器など）と組むまで同種の単発は避ける"
+  },
+  {
+   "id": "20261129-0800-fashion",
+   "topic": "2wayニットカーディガン（PR）",
+   "open": "【PR】ボタンを前にしても、後ろに回しても",
+   "shape": "単発の商品紹介（PR）",
+   "image": "なし",
+   "time": "08:00",
+   "views": 30,
+   "likes": 0,
+   "replies": 0,
+   "cause": "画像が合わない（服の投稿なのに画像なし。平均の3分の1未満）",
+   "fix": "服・コスメの単発は着画・実物写真つきのときだけ出す"
+  },
+  {
+   "id": "20261129-1215-supersale",
+   "topic": "スーパーSALE買いまわりの解説（PR）",
+   "open": "【楽天スーパーSALE、準備は「買いまわり」から】",
+   "shape": "長文の解説",
+   "image": "なし",
+   "time": "11:59",
+   "views": 17,
+   "likes": 0,
+   "replies": 0,
+   "cause": "書き出しが弱い（見出し型の説明で問いかけがなく、注釈つき長文。平均の3分の1未満）",
+   "fix": "セールの話は「何店舗回る？」など数字で答える問いかけ＋3行以内にする"
   }
  ],
- "official_turn": 0
+ "official_turn": 1
 }
