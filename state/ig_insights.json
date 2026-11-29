@@ -1,13 +1,77 @@
 {
- "at": "2026-11-29T03:25+09:00",
+ "at": "2026-11-29T18:22+09:00",
  "account": {
   "username": "tatuya_st",
   "account_type": "MEDIA_CREATOR",
-  "followers_count": 1251,
-  "follows_count": 2451,
-  "media_count": 128
+  "followers_count": 1250,
+  "follows_count": 2453,
+  "media_count": 132
  },
  "posts": [
+  {
+   "id": "18099344348151732",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-28T23:04:46+0000",
+   "permalink": "https://www.instagram.com/p/DgTZKNJjhPp/",
+   "like_count": 11,
+   "comments_count": 0,
+   "is_ai_generated": false,
+   "caption": "【PR】\ntitivate 前後2wayコンパクトペプラムニットカーディガン\n───\nボタンを前にすればカーディガン、後",
+   "is_paid_partnership": null,
+   "reach": 24,
+   "saved": 0,
+   "shares": 0,
+   "views": 50
+  },
+  {
+   "id": "17947057257380394",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-28T23:04:01+0000",
+   "permalink": "https://www.instagram.com/p/DgTZEyODoLw/",
+   "like_count": 6,
+   "comments_count": 0,
+   "is_ai_generated": false,
+   "caption": "【PR】\nトム フォード プライベート ブレンド リュクス ディスカバリー セット\n───\nトム フォードの看板シリーズ",
+   "is_paid_partnership": null,
+   "reach": 15,
+   "saved": 0,
+   "shares": 0,
+   "views": 31
+  },
+  {
+   "id": "18103465853438553",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-28T23:03:19+0000",
+   "permalink": "https://www.instagram.com/p/DgTY_vEjnPt/",
+   "like_count": 7,
+   "comments_count": 0,
+   "is_ai_generated": false,
+   "caption": "【PR】\nランバン エクラ ドゥ アルページュ 100mL\n───\n「無難に良い香り」を1本持っておきたいなら、\nまず名",
+   "is_paid_partnership": null,
+   "reach": 12,
+   "saved": 0,
+   "shares": 0,
+   "views": 22
+  },
+  {
+   "id": "18108133181001360",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-11-28T23:02:39+0000",
+   "permalink": "https://www.instagram.com/p/DgTY6l6jrby/",
+   "like_count": 6,
+   "comments_count": 0,
+   "is_ai_generated": false,
+   "caption": "【PR】\nSHIRO ボディコロン 100mL\n───\n香水ほど重くなく、ミストほど軽すぎない。\nその中間が欲しい日の答",
+   "is_paid_partnership": null,
+   "reach": 11,
+   "saved": 0,
+   "shares": 0,
+   "views": 24
+  },
   {
    "id": "18088041296336624",
    "media_type": "CAROUSEL_ALBUM",
@@ -19,10 +83,10 @@
    "is_ai_generated": false,
    "caption": "【PR】\nクロエ オードパルファム 50mL\n───\n定価12,650円の香水が、8,481円で買えました。\n差額は4,",
    "is_paid_partnership": null,
-   "reach": 17,
+   "reach": 20,
    "saved": 0,
    "shares": 0,
-   "views": 45
+   "views": 47
   },
   {
    "id": "18135870187745528",
@@ -35,10 +99,10 @@
    "is_ai_generated": false,
    "caption": "【PR】\nMOTON｜ヘア&ボディミスト フラワーガーデン\n──────────\n髪にも身体にもシュッとひと吹き。韓国コ",
    "is_paid_partnership": null,
-   "reach": 28,
+   "reach": 87,
    "saved": 0,
    "shares": 0,
-   "views": 34
+   "views": 95
   },
   {
    "id": "18111414089362995",
@@ -51,10 +115,10 @@
    "is_ai_generated": false,
    "caption": "【PR】SNSで話題の名品ミルクが、さらに進化しました\nカウブランド無添加 メイク落としミルク*¹\n──────────",
    "is_paid_partnership": null,
-   "reach": 15,
+   "reach": 16,
    "saved": 0,
    "shares": 0,
-   "views": 38
+   "views": 41
   },
   {
    "id": "17961077001257159",
@@ -62,15 +126,15 @@
    "media_product_type": "FEED",
    "timestamp": "2026-11-28T02:40:05+0000",
    "permalink": "https://www.instagram.com/p/DgRNAWlD7hh/",
-   "like_count": 5,
+   "like_count": 6,
    "comments_count": 0,
    "is_ai_generated": false,
    "caption": "【PR】\nMOTON｜ヘア&ボディミスト フラワーガーデン\n──────────\n髪にも身体にも使える、韓国コスメMOT",
    "is_paid_partnership": null,
-   "reach": 14,
+   "reach": 15,
    "saved": 0,
    "shares": 0,
-   "views": 23
+   "views": 25
   },
   {
    "id": "17915736192580096",
@@ -131,74 +195,10 @@
    "is_ai_generated": false,
    "caption": "【PR】\n花王／キュレル 潤浸保湿 化粧水 II しっとり\n――――――――\n乾燥も肌荒れもくり返しがちな季節に。乾燥性",
    "is_paid_partnership": null,
-   "reach": 18,
+   "reach": 19,
    "saved": 0,
    "shares": 0,
-   "views": 36
-  },
-  {
-   "id": "18225557878344112",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-25T21:57:24+0000",
-   "permalink": "https://www.instagram.com/reel/DgLjCX3TKJq/",
-   "like_count": 5,
-   "comments_count": 0,
-   "is_ai_generated": false,
-   "caption": "【PR】\nMEDIHEAL／30枚マスク 本品+詰め替えセット\n――――――――\n本品30枚に詰め替え30枚、合わせて6",
-   "is_paid_partnership": null,
-   "reach": 29,
-   "saved": 0,
-   "shares": 0,
-   "views": 36
-  },
-  {
-   "id": "18118819357859937",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-25T02:33:41+0000",
-   "permalink": "https://www.instagram.com/reel/DgJd3S8vNXR/",
-   "like_count": 10,
-   "comments_count": 0,
-   "is_ai_generated": false,
-   "caption": "【PR】\nCOSRX／コスアールエックス\nアドバンスド スネイル96 ムチン パワー エッセンス（100ml）\n\n┈┈┈",
-   "is_paid_partnership": null,
-   "reach": 136,
-   "saved": 0,
-   "shares": 0,
-   "views": 155
-  },
-  {
-   "id": "18122043689069076",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-11-25T02:16:20+0000",
-   "permalink": "https://www.instagram.com/p/DgJb52GD28Z/",
-   "like_count": 9,
-   "comments_count": 0,
-   "is_ai_generated": false,
-   "caption": "【PR】\nロート製薬／メラノCC\n薬用しみ集中対策 プレミアム美容液\n\n┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈\n\n気に",
-   "is_paid_partnership": null,
-   "reach": 26,
-   "saved": 0,
-   "shares": 0,
-   "views": 41
-  },
-  {
-   "id": "18042028784854757",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-11-25T02:11:58+0000",
-   "permalink": "https://www.instagram.com/p/DgJbZ2rjy-F/",
-   "like_count": 12,
-   "comments_count": 0,
-   "is_ai_generated": false,
-   "caption": "【PR】\n資生堂／dプログラム\nモイストケア ローション EX\n\n┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈\n\n乾燥も肌荒",
-   "is_paid_partnership": null,
-   "reach": 31,
-   "saved": 0,
-   "shares": 0,
-   "views": 57
+   "views": 39
   }
  ],
  "followers_age_gender": {
@@ -211,17 +211,17 @@
   "65+-F": 6,
   "13-17-M": 3,
   "18-24-M": 31,
-  "25-34-M": 91,
-  "35-44-M": 98,
+  "25-34-M": 92,
+  "35-44-M": 99,
   "45-54-M": 184,
   "55-64-M": 94,
-  "65+-M": 42,
+  "65+-M": 43,
   "13-17-U": 11,
   "18-24-U": 55,
-  "25-34-U": 152,
+  "25-34-U": 153,
   "35-44-U": 85,
   "45-54-U": 77,
   "55-64-U": 46,
-  "65+-U": 19
+  "65+-U": 18
  }
 }
