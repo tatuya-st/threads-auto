@@ -7,9 +7,64 @@
 
 【大事な注意】ここに載るのはROOM内部のitemcode。楽天の商品ページURLの末尾（スラッグ）とは別物で、1,891件中1,794件が食い違っている。
 候補と突き合わせる時は、このリスト末尾の「URLスラッグ→ROOM itemcode対応表」も必ず見ること。スラッグだけ・itemcodeだけの片方照合では「未投稿」と誤判定する。
+【2026-11-29 14:23 京が最新化（11/29 楓依頼）】投稿ノートの posts（1692件）を正として突き合わせ、リストに無かった 54件を先頭に、対応表に 42件を追記。合計 1949件。照合は tools/room_posted_sync.py check でリスト・対応表・posts の全部を見る。
 
 ## 投稿済み itemcode 一覧
 
+dondon:10001586
+texet:10002758
+lululun-shop:10000552
+t-interior:10000256
+anuajapan:10000186
+luire:10004549
+aisei-pharmacy:10000000
+tenman-kosho-yakubo:10000000
+venex-j:10000465
+venex-j:10000055
+venex-j:10000127
+rakuten24:4901301433367
+a-price:4571572233586
+a-price:2980000491139
+a-price:4976008833833
+rakuten24:4987353190311
+irisplaza:298099
+aidort:10001280
+brain556:10005912
+switchbot:10000305
+ksk-shop:10000031
+kakuchi:10002567
+shizuka-will-:10000814
+torraslife:10000070
+ichijyo:10000021
+yamamorishop:10001557
+auc-gifuryokuen:10002569
+rakuten24:10792867
+yamada-denki:10665734
+kurashikenkou:10215071
+bruno-official:10000373
+jism:14355730
+kurashikenkou:10192247
+go-shi:d-ym
+paqtomogsweetsshop:10000513
+toucher-home:10003015
+xiaomiofficial:10000365
+ec-current:12818825
+superdeal:10006138
+lenovopc:10007128
+xiaomiofficial:10000551
+zoukacom-shop:92661
+brimtokyo:hmt
+brimtokyo:flora3-bk
+brimtokyo:panel-a-2
+r-kojima:11537988
+rakutenoriginal-daily:10000001
+ksdenki:10517944
+veramoreofficial:10000023
+mediheal:10000232
+sk-ii:10003011
+matsutani-shop:10000038
+superdeal:10006074
+nanobig:10000898
 venex-j:10000051
 ichijyo:10003278
 yamazenkaden:10002632
@@ -3706,5 +3761,47 @@ aulumu:ac01 = aulumu:10000088
 yamazenkaden:63944 = yamazenkaden:10002632
 a-price:4580060598984 = a-price:11223609
 
+dondon:mf-003 = dondon:10001586
+texet:080 = texet:10002758
+lululun-shop:pg4fb-2111 = lululun-shop:10000552
+t-interior:htc50 = t-interior:10000256
+anuajapan:anua00067 = anuajapan:10000186
+luire:pmm-yami = luire:10004549
+aisei-pharmacy:10bkhanhc001 = aisei-pharmacy:10000000
+tenman-kosho-yakubo:bvhs02 = tenman-kosho-yakubo:10000000
+venex-j:8553 = venex-j:10000465
+venex-j:6113 = venex-j:10000055
+venex-j:6961 = venex-j:10000127
+aidort:slub-655 = aidort:10001280
+brain556:ph307-tc = brain556:10005912
+switchbot:candlelamp = switchbot:10000305
+ksk-shop:ksk-js07-jp-01 = ksk-shop:10000031
+kakuchi:set-1078120 = kakuchi:10002567
+shizuka-will-:ap-ip11prgl = shizuka-will-:10000814
+torraslife:ts2-ydcx-16 = torraslife:10000070
+yamamorishop:202505 = yamamorishop:10001557
+auc-gifuryokuen:5544 = auc-gifuryokuen:10002569
+rakuten24:24108 = rakuten24:10792867
+yamada-denki:6791367018 = yamada-denki:10665734
+kurashikenkou:7247995 = kurashikenkou:10215071
+bruno-official:7760743 = bruno-official:10000373
+jism:4549980888216-31-13868-n = jism:14355730
+kurashikenkou:7165192 = kurashikenkou:10192247
+paqtomogsweetsshop:016572 = paqtomogsweetsshop:10000513
+toucher-home:szbs110x = toucher-home:10003015
+xiaomiofficial:m62895 = xiaomiofficial:10000365
+ec-current:0815820025238 = ec-current:12818825
+superdeal:15395pa7200d8be2505 = superdeal:10006138
+lenovopc:zaj00097jp = lenovopc:10007128
+xiaomiofficial:m71620 = xiaomiofficial:10000551
+r-kojima:4549980888216 = r-kojima:11537988
+rakutenoriginal-daily:ro-b-002 = rakutenoriginal-daily:10000001
+ksdenki:4549980806203 = ksdenki:10517944
+veramoreofficial:veraset001 = veramoreofficial:10000023
+mediheal:mdhss0005_aa = mediheal:10000232
+sk-ii:fte_230-sgl = sk-ii:10003011
+matsutani-shop:10009 = matsutani-shop:10000038
+superdeal:15335furc012504 = superdeal:10006074
+nanobig:cleaner-cordless-rr11 = nanobig:10000898
 （対応表は1797件。残りはスラッグ＝itemcodeで一致）
 venex-j:10000127（VENEX ネックウォーマー ネックカバー／2026-11-24 マスターが京の投稿ノートから実投稿）
