@@ -19,10 +19,16 @@ for f in files:
         elif n > 480:
             print(f'注意 {os.path.basename(f)} {k}：{n}文字（500まで残り{500 - n}）')
     # 11/29 楓警告（Issue #61）：items も full_image も無いキューは画像なし（文字だけ）の投稿になる。作った時点で知らせる
-    if not q.get('full_image') and not q.get('items'):
+    qid = os.path.splitext(os.path.basename(f))[0]
+    has_img = os.path.exists(os.path.join(ROOT, 'images', qid + '.png'))
+    if not q.get('full_image') and not q.get('items') and (q.get('kind') != 'talk' or q.get('image')) and not has_img:
+        # 11/29 楓警告（Issue #64）：画像つきの形（kind が talk 以外）なのに画像の元が無いと、Threads の画像URI取得が400で落ちる
+        bad += 1
+        print(f'不合格 {os.path.basename(f)}：kind={q.get("kind")} は画像つきで出るのに items・full_image・images/{qid}.png のどれも無い（Issue #64 の形）')
+    elif not q.get('full_image') and not q.get('items') and not has_img:
         print(f'注意 {os.path.basename(f)}：items も full_image も無い（画像なしの文字だけ投稿になる。意図どおりか確認）')
     elif q.get('items') is not None and not isinstance(q.get('items'), list):
         bad += 1
         print(f'不合格 {os.path.basename(f)}：items が一覧（list）になっていない')
-print('文字数：全部500文字以内' if not bad else f'文字数：不合格{bad}件')
+print('機械確認：全部合格（500文字以内・形式OK）' if not bad else f'機械確認：不合格{bad}件')
 sys.exit(1 if bad else 0)

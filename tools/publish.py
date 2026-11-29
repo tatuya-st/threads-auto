@@ -476,6 +476,11 @@ def thin_link(q):
     has_link = 'http' in (q.get('text') or '') or 'http' in (q.get('reply') or '')
     if not has_link or (not blocked and (not last or datetime.now(JST) - last >= timedelta(hours=LINK_GAP_H))):
         return q
+    # 11/29 楓姉さんOK（thin_link の直し）：本文1通目にA8直行リンクがある商品投稿は、URLを外して出さず hold で待たせる。
+    # URLを外した【PR】投稿（11/28 20:00 Audible DgRWPvmjGZ7 の形）を二度と出さないため。入口情報型・日常投稿は従来どおり
+    if 'a8.net' in (q.get('text') or ''):
+        why = '今日はリンクを付けない日' if blocked else f'直近{LINK_GAP_H}時間以内にリンクを貼った'
+        return dict(q, _wait=f'{why}ため、A8直行リンクを外さず待たせる')
     if 'http' in (q.get('text') or ''):  # 11/05：売る投稿はリンクが本文（1通目）。リンクを付けない日は本文からURLの行だけ外す
         tl = [l for l in q['text'].split('\n') if 'http' not in l and '見られます👇' not in l]
         q = dict(q, text='\n'.join(tl + ['楽天ROOMはプロフィールのリンクから📌']), _nolink=True)
@@ -607,11 +612,19 @@ def publish():
             # 11/18 京・楓姉さんOK：つぶやきは写真つきが必須。文字だけで出る道をふさぐ
             rec.update(skipped='つぶやきに写真（image:true と images/<id>.png）が無いため見送り')
             tell_rei(f'{qid} はつぶやきの写真（image:true と images/{qid}.png）が無いため、文字だけでは出さず見送りました。写真を入れて出し直してください')
+        elif (q.get('kind') != 'talk' or q.get('image')) and not os.path.exists(os.path.join(ROOT, 'images', qid + '.png')):
+            # 11/29 楓警告（Issue #64）：画像つきの形なのに images/<id>.png が無いと、Threads が画像URIを取れず400（subcode 2207052）で落ちる。出す前に止める
+            rec.update(skipped=f'画像（images/{qid}.png）が無いため見送り')
+            tell_rei(f'{qid} は画像つきの形（kind={q.get("kind")}）なのに images/{qid}.png が無いため、出さずに見送りました（Issue #64 と同じ形）。画像を入れるか、items か full_image を持たせて別の名前で出し直してください')
         elif datetime.now(JST) - made > timedelta(hours=3):
             # 前回失敗して残った古い投稿は出さない（次の投稿と続けて2本出るのを防ぐ）
             rec.update(skipped='時間がたったため見送り')
-            if q.get('kind') == 'talk':
+            if q.get('kind') == 'talk' or q.get('_wait'):
                 tell_rei(f'{qid} は出してよい時刻から3時間を過ぎたため見送りました。出し直すなら queue の released を出す時刻に直してください')
+        elif q.get('_wait'):
+            # 11/29 楓姉さんOK：A8直行リンクの商品投稿はURLを外さず、記録も残さずに次の実行まで待たせる（500文字・画像の確認は上で済んでいる）
+            print(f'::notice::{qid} は{q["_wait"]}（記録は残さず次の実行に回す）')
+            continue
         else:
           try:
               pic = q.get('kind') != 'talk' or q.get('image')  # 会話投稿でも image:true なら画像つき
