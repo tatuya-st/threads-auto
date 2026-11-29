@@ -574,8 +574,8 @@ def publish():
         # 同じ商品コードに加え、同じ商品名も二度と出さない（楽天の「同じSNSで同じ商品は1回まで」対策）
         nm = lambda s: ''.join((s or '').split()).lower()
         sent_names = {nm(v.get('name')) for v in sent.values() if isinstance(v, dict)}
-        dup = [it['itemcode'] for it in q['items'] if it['itemcode'] in sent or nm(it.get('name')) in sent_names]
-        rec = {'id': qid, 'axis': q.get('axis'), 'theme': q.get('theme'), 'codes': [it['itemcode'] for it in q['items']]}
+        dup = [it['itemcode'] for it in (q.get('items') or []) if it['itemcode'] in sent or nm(it.get('name')) in sent_names]
+        rec = {'id': qid, 'axis': q.get('axis'), 'theme': q.get('theme'), 'codes': [it['itemcode'] for it in (q.get('items') or [])]}
         try:
             made = datetime.strptime(qid[:13], '%Y%m%d-%H%M').replace(tzinfo=JST)
         except ValueError:
@@ -656,7 +656,7 @@ def publish():
                   except Exception as e:
                       rec['reply'] = 'ng'
                       print(f"::warning::リンクの返信は付けられませんでした（本文はプロフィールのリンク案内のみ）: {str(e).replace(tok, '***')[:150]}")
-              for it in q['items']:
+              for it in (q.get('items') or []):
                   sent[it['itemcode']] = {'name': it['name'], 'at': now, 'post': qid}
           except Exception as e:
             # この1本だけ失敗として記録し、同じ投稿を何度もやり直さない
