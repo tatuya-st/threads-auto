@@ -598,6 +598,11 @@ def publish():
             rec.update(skipped='Threadsに同じ本文がすでにあるため公開せず')
         elif dup:
             rec.update(skipped='二重投稿になるため公開せず', dup=dup)
+        elif max(len(q.get('text') or ''), len(q.get('reply') or '')) > 500:
+            # 11/29 楓警告（Issue #60）：Threads は本文500文字まで。超えたらAPIで失敗するので、出す前に止めて知らせる
+            n_ = max(len(q.get('text') or ''), len(q.get('reply') or ''))
+            rec.update(skipped=f'本文が500文字を超えるため見送り（{n_}文字）')
+            tell_rei(f'{qid} は本文が{n_}文字で、Threadsの上限500文字を超えるため出さずに見送りました。500文字以内に削って別の名前で出し直してください')
         elif q.get('kind') == 'talk' and not (q.get('image') and os.path.exists(os.path.join(ROOT, 'images', qid + '.png'))):
             # 11/18 京・楓姉さんOK：つぶやきは写真つきが必須。文字だけで出る道をふさぐ
             rec.update(skipped='つぶやきに写真（image:true と images/<id>.png）が無いため見送り')
