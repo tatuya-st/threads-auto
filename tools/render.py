@@ -325,6 +325,9 @@ def render_scene(q, out):
 
 if __name__ == '__main__':
     q = json.load(open(sys.argv[1], encoding='utf-8'))
+    if not q.get('full_image') and not q.get('items'):
+        print('skip render (text-only queue):', sys.argv[1])
+        sys.exit(0)
     if q.get('full_image'):  # マスターのデザインをそのまま投稿画像にする（訂正済みのもの）
         Image.open(os.path.join(HERE, '..', q['full_image'])).convert('RGB').resize((W, H), Image.LANCZOS).save(sys.argv[2])
     elif q.get('kind') == 'single':
