@@ -7,10 +7,24 @@
 
 【大事な注意】ここに載るのはROOM内部のitemcode。楽天の商品ページURLの末尾（スラッグ）とは別物で、1,891件中1,794件が食い違っている。
 候補と突き合わせる時は、このリスト末尾の「URLスラッグ→ROOM itemcode対応表」も必ず見ること。スラッグだけ・itemcodeだけの片方照合では「未投稿」と誤判定する。
-【2026-11-29 14:23 京が最新化（11/29 楓依頼）】投稿ノートの posts（1692件）を正として突き合わせ、リストに無かった 54件を先頭に、対応表に 42件を追記。合計 1949件。照合は tools/room_posted_sync.py check でリスト・対応表・posts の全部を見る。
+【2026-12-01 05:22 京が最新化（11/29 楓依頼）】投稿ノートの posts（1706件）を正として突き合わせ、リストに無かった 14件を先頭に、対応表に 13件を追記。合計 1963件。照合は tools/room_posted_sync.py check でリスト・対応表・posts の全部を見る。
 
 ## 投稿済み itemcode 一覧
 
+at-life:10011279
+rakuten24-cosmetics:10047641
+0101marui:11861582
+shopsoleil:10010605
+ymsk:10000461
+yayoi-cosme:10011746
+rakuten24:11052819
+dainichi-webshop:10001957
+aisei:10000346
+nattokushop:10005007
+ehac:10210260
+oshimatsubaki:10000004
+blue-horizon:10009479
+b-surprise2:10163730
 dondon:10001586
 texet:10002758
 lululun-shop:10000552
@@ -3803,5 +3817,18 @@ sk-ii:fte_230-sgl = sk-ii:10003011
 matsutani-shop:10009 = matsutani-shop:10000038
 superdeal:15335furc012504 = superdeal:10006074
 nanobig:cleaner-cordless-rr11 = nanobig:10000898
+at-life:4903335695254 = at-life:10011279
+rakuten24-cosmetics:4901008313016 = rakuten24-cosmetics:10047641
+0101marui:to520176790101 = 0101marui:11861582
+ymsk:597910 = ymsk:10000461
+yayoi-cosme:57385 = yayoi-cosme:10011746
+rakuten24:4964259399574 = rakuten24:11052819
+dainichi-webshop:0h40920 = dainichi-webshop:10001957
+aisei:10000045 = aisei:10000346
+nattokushop:sk1673 = nattokushop:10005007
+ehac:4589546890796 = ehac:10210260
+oshimatsubaki:4970170109161 = oshimatsubaki:10000004
+blue-horizon:h-3263-new = blue-horizon:10009479
+b-surprise2:4589557516777 = b-surprise2:10163730
 （対応表は1797件。残りはスラッグ＝itemcodeで一致）
 venex-j:10000127（VENEX ネックウォーマー ネックカバー／2026-11-24 マスターが京の投稿ノートから実投稿）
