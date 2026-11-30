@@ -1,0 +1,29 @@
+{
+ "id": "20261130-2044-night",
+ "slot": "night",
+ "form": "basic",
+ "kind": "single",
+ "created": "2026-11-30T20:44+09:00",
+ "title": "今夜の1品",
+ "footer": "▶ レビューも見てから決めてね（プロフィールのリンクから）",
+ "topic": "楽天ROOM",
+ "text": "【PR】決めました。加湿器は今夜これにします👉 KLOUDIC 加湿器 卓上 6L アロマ 超音波式 ダブルノズル\n⏰ 5と0のつく日は11/30 23:59まで\n色・容量・今の価格は、この商品ページで見られます👇\nhttps://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fksk-shop%2Fksk-js07-jp-01%2F&link_type=hybrid_url",
+ "reply": "給水の回数を減らせる大きめ加湿器が欲しい人に\n✅ 推しの理由：給水回数が減る6L\n私だけじゃないと信じてます。みんなは？",
+ "items": [
+  {
+   "itemcode": "ksk-shop:10000031",
+   "name": "KLOUDIC 加湿器 卓上 6L アロマ 超音波式 ダブルノズル",
+   "hook": "給水の回数を減らせる大きめ加湿器が欲しい人に",
+   "price": "5,999円",
+   "quip": "給水回数が減る6L",
+   "points": [
+    "6L"
+   ]
+  }
+ ],
+ "night_gate": {
+  "why3": [],
+  "real_price": ""
+ },
+ "hold": "合意型の関門で停止：実額なし／理由0つ（3つ必要）／画像0枚（2枚必要）／1枚目に商品実物なし（直してから楓の検品へ）"
+}
