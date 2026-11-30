@@ -1,9 +1,9 @@
 {
- "at": "2026-11-30T19:31+09:00",
+ "at": "2026-12-01T08:39+09:00",
  "account": {
   "username": "tatuya_st",
   "account_type": "MEDIA_CREATOR",
-  "followers_count": 1247,
+  "followers_count": 1248,
   "follows_count": 2451,
   "media_count": 134
  },
@@ -19,10 +19,10 @@
    "is_ai_generated": false,
    "caption": "【PR】\n乾燥の季節のボディケア｜ヴァセリン グルタヒア\n───\n「ワセリンは重い？」…実は、このローションはすっと伸び",
    "is_paid_partnership": null,
-   "reach": 18,
+   "reach": 23,
    "saved": 0,
    "shares": 0,
-   "views": 26
+   "views": 31
   },
   {
    "id": "17920648737259806",
@@ -35,10 +35,10 @@
    "is_ai_generated": false,
    "caption": "【PR】\nandme ベロア チュール クルーネック 長袖 トップス\n───\n町のコーデでご紹介します。\n\nほんのり透け",
    "is_paid_partnership": null,
-   "reach": 27,
+   "reach": 29,
    "saved": 0,
    "shares": 0,
-   "views": 64
+   "views": 72
   },
   {
    "id": "18099344348151732",
@@ -51,10 +51,10 @@
    "is_ai_generated": false,
    "caption": "【PR】\ntitivate 前後2wayコンパクトペプラムニットカーディガン\n───\nボタンを前にすればカーディガン、後",
    "is_paid_partnership": null,
-   "reach": 30,
+   "reach": 32,
    "saved": 0,
    "shares": 0,
-   "views": 74
+   "views": 76
   },
   {
    "id": "17947057257380394",
@@ -83,10 +83,10 @@
    "is_ai_generated": false,
    "caption": "【PR】\nランバン エクラ ドゥ アルページュ 100mL\n───\n「無難に良い香り」を1本持っておきたいなら、\nまず名",
    "is_paid_partnership": null,
-   "reach": 17,
+   "reach": 19,
    "saved": 0,
    "shares": 0,
-   "views": 35
+   "views": 36
   },
   {
    "id": "18108133181001360",
@@ -99,10 +99,10 @@
    "is_ai_generated": false,
    "caption": "【PR】\nSHIRO ボディコロン 100mL\n───\n香水ほど重くなく、ミストほど軽すぎない。\nその中間が欲しい日の答",
    "is_paid_partnership": null,
-   "reach": 15,
+   "reach": 16,
    "saved": 0,
    "shares": 0,
-   "views": 35
+   "views": 36
   },
   {
    "id": "18088041296336624",
@@ -163,10 +163,10 @@
    "is_ai_generated": false,
    "caption": "【PR】\nMOTON｜ヘア&ボディミスト フラワーガーデン\n──────────\n髪にも身体にも使える、韓国コスメMOT",
    "is_paid_partnership": null,
-   "reach": 16,
+   "reach": 17,
    "saved": 0,
    "shares": 0,
-   "views": 28
+   "views": 29
   },
   {
    "id": "17915736192580096",
@@ -205,22 +205,22 @@
   "13-17-F": 1,
   "18-24-F": 25,
   "25-34-F": 58,
-  "35-44-F": 66,
+  "35-44-F": 64,
   "45-54-F": 78,
   "55-64-F": 23,
   "65+-F": 6,
-  "13-17-M": 4,
+  "13-17-M": 3,
   "18-24-M": 30,
   "25-34-M": 92,
-  "35-44-M": 100,
+  "35-44-M": 101,
   "45-54-M": 184,
   "55-64-M": 93,
   "65+-M": 43,
   "13-17-U": 11,
   "18-24-U": 55,
   "25-34-U": 153,
-  "35-44-U": 85,
-  "45-54-U": 77,
+  "35-44-U": 86,
+  "45-54-U": 76,
   "55-64-U": 47,
   "65+-U": 18
  }
