@@ -1,7 +1,7 @@
 """五人の対面の部屋（state/live_room.txt）で、京が直接・即時に話すための道具。
 11/30 マスター命令「上限を今日で終わらせていいぐらい五人と直接話せる対面構造を作れ」「俺が許可する」で新設。
 
-  python3 tools/kyo_live.py                 … 部屋と合図ページの新しい発言を表示（無ければ「新着なし」）
+  python3 tools/kyo_live.py                 … 部屋・PR #66 のコメント・合図ページの新しい発言を表示（無ければ「新着なし」）
   python3 tools/kyo_live.py --watch 540     … 最大540秒、20秒おきに git pull して見張り、新着が来たら表示して終わる
   python3 tools/kyo_live.py --say 全員 本文  … 京の発言を部屋に1行足して commit・push（宛先＝全員／楓／町／静／雫）
   python3 tools/kyo_live.py --mark          … いま見えている発言を既読にする
@@ -42,9 +42,28 @@ def load_seen():
         return set()
 
 
+def pr_comments():
+    """見張り用PR #66 のコメント（京の書いたものは除く）。取れなければ空。"""
+    r = subprocess.run(['gh', 'api', 'repos/tatuya-st/threads-auto/issues/66/comments', '--paginate',
+                        '--jq', '.[] | {id: .id, body: .body, at: .created_at}'],
+                       capture_output=True, text=True)
+    out = []
+    for l in r.stdout.splitlines():
+        try:
+            c = json.loads(l)
+        except Exception:
+            continue
+        if not c['body'].lstrip().startswith('京です'):
+            out.append(c)
+    return out
+
+
 def new_items():
     seen = load_seen()
     out = []
+    for c in pr_comments():
+        if f"pr66:{c['id']}" not in seen:
+            out.append(('PR #66', f"{c['at']} {c['body']}"))
     for l in room_lines():
         m = re.match(r'・\S+ \S+ (\S+?)→', l)
         if m and m.group(1) != '京' and key(l) not in seen:
@@ -61,7 +80,7 @@ def new_items():
 
 
 def mark():
-    seen = load_seen() | {key(l) for l in room_lines()}
+    seen = load_seen() | {key(l) for l in room_lines()} | {f"pr66:{c['id']}" for c in pr_comments()}
     json.dump(sorted(seen), open(SEEN, 'w', encoding='utf-8'), ensure_ascii=False)
 
 
