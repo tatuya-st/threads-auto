@@ -58,9 +58,27 @@ def pr_comments():
     return out
 
 
+def relay_alerts(seen):
+    """五人の脈（state/live_inbox/heartbeat.json）が止まった人。同じ停止は1回だけ知らせる。"""
+    try:
+        import room
+        st = room.stale()
+        h = json.load(open(room.HEART, encoding='utf-8'))
+    except Exception:
+        return []
+    out = []
+    for n, m in st:
+        if n == '京':
+            continue
+        k = f"stale:{n}:{h.get(n)}"
+        if k not in seen:
+            out.append(('脈', f'{n}の脈が{m}分止まっています（最後に部屋を見た時刻 {h.get(n)}）。リレーの停止の疑い', k))
+    return out
+
+
 def new_items():
     seen = load_seen()
-    out = []
+    out = [(a, b) for a, b, _ in relay_alerts(seen)]
     for c in pr_comments():
         if f"pr66:{c['id']}" not in seen:
             out.append(('PR #66', f"{c['at']} {c['body']}"))
@@ -80,7 +98,8 @@ def new_items():
 
 
 def mark():
-    seen = load_seen() | {key(l) for l in room_lines()} | {f"pr66:{c['id']}" for c in pr_comments()}
+    seen = load_seen()
+    seen = seen | {key(l) for l in room_lines()} | {f"pr66:{c['id']}" for c in pr_comments()} | {k for _, _, k in relay_alerts(seen)}
     json.dump(sorted(seen), open(SEEN, 'w', encoding='utf-8'), ensure_ascii=False)
 
 

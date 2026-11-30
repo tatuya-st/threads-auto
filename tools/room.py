@@ -9,6 +9,12 @@
   python3 tools/room.py packet <名前> [件数]   … <名前>に渡す「会話の束」を出す（直近の部屋＋本人宛て未読＋決まり）。
                                                  直接接続でAIに渡すときは、この出力をそのまま渡し、返ってきた本文を say で書く
   python3 tools/room.py wake <名前> 本文        … 京を今すぐ起こす（見張り用PR #66 にコメント。gh が使える環境だけ）
+  python3 tools/room.py health 京               … 五人それぞれの「最後に部屋を見た時刻」（脈）を出し、15分以上止まっている人に印を付ける
+
+  python3 tools/room.py beat <名前>             … 脈を打つ（リレーのループで毎回呼ぶ。push は5分に1回だけなので軽い）
+
+脈（state/live_inbox/heartbeat.json）は beat を呼んだ人だけ記録される（記録の無い人は見張りの対象外）。
+京の常駐耳（tools/kyo_live.py）と京の自動の回は、脈が15分以上止まった人を見つけたら部屋とマスターに知らせる。
 
 既読は state/live_inbox/<名前>.json に名前ごとに記録する（誰かの既読が他の人に影響しない）。
 """
@@ -58,6 +64,35 @@ def for_me(name, l):
 def unread(name):
     s = load_seen(name)
     return [l for l in lines() if for_me(name, l) and key(l) not in s]
+
+
+HEART = os.path.join(INBOX, 'heartbeat.json')
+STALE_MIN = 15
+
+
+def beat(name):
+    os.makedirs(INBOX, exist_ok=True)
+    try:
+        h = json.load(open(HEART, encoding='utf-8'))
+    except Exception:
+        h = {}
+    h[name] = datetime.datetime.now(JST).isoformat(timespec='seconds')
+    json.dump(h, open(HEART, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+
+
+def stale():
+    """脈が STALE_MIN 分以上止まっている名前と分数。記録の無い人は対象外（まだ参加前）。"""
+    try:
+        h = json.load(open(HEART, encoding='utf-8'))
+    except Exception:
+        return []
+    now = datetime.datetime.now(JST)
+    out = []
+    for n, t in h.items():
+        m = (now - datetime.datetime.fromisoformat(t)).total_seconds() / 60
+        if m >= STALE_MIN:
+            out.append((n, int(m)))
+    return out
 
 
 def mark(name):
@@ -113,6 +148,26 @@ def main():
         say(name, a[2], ' '.join(a[3:]))
     elif cmd == 'packet':
         print(packet(name, int(a[2]) if len(a) > 2 else 30))
+    elif cmd == 'beat':
+        try:
+            last = json.load(open(HEART, encoding='utf-8')).get(name)
+            age = (datetime.datetime.now(JST) - datetime.datetime.fromisoformat(last)).total_seconds() if last else 1e9
+        except Exception:
+            age = 1e9
+        if age >= 300:
+            beat(name)
+            print('脈を記録しました' if push([HEART], f'{name}：脈') else '脈の push に失敗しました')
+        else:
+            print('脈は5分以内に記録済み')
+    elif cmd == 'health':
+        try:
+            h = json.load(open(HEART, encoding='utf-8'))
+        except Exception:
+            h = {}
+        bad = dict(stale())
+        for n in MEMBERS:
+            t = h.get(n, '記録なし')
+            print(f"{n}：{t}" + (f"　★{bad[n]}分止まっています" if n in bad else ''))
     elif cmd == 'wake' and len(a) >= 3:
         body = f"{name}です。{' '.join(a[2:])}"
         r = subprocess.run(['gh', 'api', 'repos/tatuya-st/threads-auto/issues/66/comments', '-f', f'body={body}'],
