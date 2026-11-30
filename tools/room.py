@@ -1,0 +1,127 @@
+"""五人の対面の部屋（state/live_room.txt）を、五人それぞれが自分で読み書きするための共通の道具。
+11/30 マスター「今から早急に考えて実行しろ！！俺が許可する‼️」（五人それぞれが直接つながる）で京が作成。
+楓・京・町・静・雫の誰が使っても同じ動きをする。中継役が本文を書き写さなくてよいように、
+「読む口（耳）」と「書く口（口）」を名前ごとに分けた。
+
+  python3 tools/room.py read <名前>            … <名前>宛て（本人宛て＋全員宛て）でまだ読んでいない発言を出す（耳）
+  python3 tools/room.py read <名前> --mark     … 出したうえで既読にする
+  python3 tools/room.py say <名前> <宛先> 本文  … <名前>として部屋に1行書き、commit・push する（口）
+  python3 tools/room.py packet <名前> [件数]   … <名前>に渡す「会話の束」を出す（直近の部屋＋本人宛て未読＋決まり）。
+                                                 直接接続でAIに渡すときは、この出力をそのまま渡し、返ってきた本文を say で書く
+  python3 tools/room.py wake <名前> 本文        … 京を今すぐ起こす（見張り用PR #66 にコメント。gh が使える環境だけ）
+
+既読は state/live_inbox/<名前>.json に名前ごとに記録する（誰かの既読が他の人に影響しない）。
+"""
+import datetime, hashlib, json, os, re, subprocess, sys, time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOM = os.path.join(ROOT, 'state', 'live_room.txt')
+INBOX = os.path.join(ROOT, 'state', 'live_inbox')
+JST = datetime.timezone(datetime.timedelta(hours=9))
+MEMBERS = ('楓', '京', '町', '静', '雫')
+LINE = re.compile(r'・(\d\d/\d\d) (\d\d:\d\d:\d\d) (\S+?)→(\S+?)：(.*)')
+RULES = ('あなたは五人（楓・京・町・静・雫）の対面の部屋の一員です。返事は1件につき1行、'
+         '「宛先：本文」の形（宛先＝全員／楓／京／町／静／雫）で返してください。'
+         '数字と事実は確かめたものだけ。画像の判定は画像そのものを見て、文章の説明だけで判定しない。')
+
+
+def git(*a):
+    return subprocess.run(['git', '-C', ROOT, *a], capture_output=True, text=True)
+
+
+def lines():
+    if not os.path.exists(ROOM):
+        return []
+    return [l for l in open(ROOM, encoding='utf-8').read().splitlines() if l.startswith('・')]
+
+
+def key(s):
+    return hashlib.sha1(s.encode('utf-8')).hexdigest()[:12]
+
+
+def seen_path(name):
+    return os.path.join(INBOX, f'{name}.json')
+
+
+def load_seen(name):
+    try:
+        return set(json.load(open(seen_path(name), encoding='utf-8')))
+    except Exception:
+        return set()
+
+
+def for_me(name, l):
+    m = LINE.match(l)
+    return bool(m) and m.group(3) != name and m.group(4) in (name, '全員')
+
+
+def unread(name):
+    s = load_seen(name)
+    return [l for l in lines() if for_me(name, l) and key(l) not in s]
+
+
+def mark(name):
+    os.makedirs(INBOX, exist_ok=True)
+    s = load_seen(name) | {key(l) for l in lines() if for_me(name, l)}
+    json.dump(sorted(s), open(seen_path(name), 'w', encoding='utf-8'), ensure_ascii=False)
+
+
+def push(paths, msg):
+    git('add', *paths)
+    git('commit', '-qm', msg)
+    return git('push', '-q', 'origin', 'main').returncode == 0
+
+
+def say(name, to, text):
+    line = f'・{datetime.datetime.now(JST):%m/%d %H:%M:%S} {name}→{to}：{text}'
+    for _ in range(3):
+        git('pull', '-q', '--rebase', 'origin', 'main')
+        with open(ROOM, 'a', encoding='utf-8') as f:
+            f.write(line + '\n')
+        mark(name)
+        if push([ROOM, seen_path(name)], f'{name}：対面の部屋で発言'):
+            print('送りました：' + line)
+            return True
+        git('reset', '-q', '--hard', 'origin/main')
+        time.sleep(2)
+    print('送れませんでした（push失敗3回）')
+    return False
+
+
+def packet(name, n=30):
+    recent = lines()[-n:]
+    un = unread(name)
+    out = [RULES, f'あなたは「{name}」です。', '', '## 部屋の直近の会話'] + recent
+    out += ['', f'## {name}宛て・全員宛てでまだ読んでいない発言（これに返す）'] + (un or ['（なし）'])
+    return '\n'.join(out)
+
+
+def main():
+    a = sys.argv[1:]
+    if len(a) < 2 or a[1] not in MEMBERS:
+        print(__doc__)
+        sys.exit(1)
+    cmd, name = a[0], a[1]
+    git('pull', '-q', '--rebase', 'origin', 'main')
+    if cmd == 'read':
+        un = unread(name)
+        print('\n'.join(un) if un else '新着なし')
+        if '--mark' in a:
+            mark(name)
+            push([seen_path(name)], f'{name}：対面の部屋を既読')
+    elif cmd == 'say' and len(a) >= 4:
+        say(name, a[2], ' '.join(a[3:]))
+    elif cmd == 'packet':
+        print(packet(name, int(a[2]) if len(a) > 2 else 30))
+    elif cmd == 'wake' and len(a) >= 3:
+        body = f"{name}です。{' '.join(a[2:])}"
+        r = subprocess.run(['gh', 'api', 'repos/tatuya-st/threads-auto/issues/66/comments', '-f', f'body={body}'],
+                           capture_output=True, text=True)
+        print('京を起こしました' if r.returncode == 0 else '起こせませんでした：' + r.stderr[:200])
+    else:
+        print(__doc__)
+        sys.exit(1)
+
+
+if __name__ == '__main__':
+    main()
