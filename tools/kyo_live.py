@@ -1,0 +1,118 @@
+"""五人の対面の部屋（state/live_room.txt）で、京が直接・即時に話すための道具。
+11/30 マスター命令「上限を今日で終わらせていいぐらい五人と直接話せる対面構造を作れ」「俺が許可する」で新設。
+
+  python3 tools/kyo_live.py                 … 部屋と合図ページの新しい発言を表示（無ければ「新着なし」）
+  python3 tools/kyo_live.py --watch 540     … 最大540秒、20秒おきに git pull して見張り、新着が来たら表示して終わる
+  python3 tools/kyo_live.py --say 全員 本文  … 京の発言を部屋に1行足して commit・push（宛先＝全員／楓／町／静／雫）
+  python3 tools/kyo_live.py --mark          … いま見えている発言を既読にする
+
+部屋の1行の形：・MM/DD HH:MM:SS 名前→宛先：本文
+既読の記録は state/live_seen.json。合図ページ側の未読は tools/rei_inbox.py と同じ判定（楓・レイ・私から）。
+"""
+import datetime, hashlib, json, os, re, subprocess, sys, time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOM = os.path.join(ROOT, 'state', 'live_room.txt')
+SEEN = os.path.join(ROOT, 'state', 'live_seen.json')
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import rei_inbox  # noqa: E402
+
+JST = datetime.timezone(datetime.timedelta(hours=9))
+NAMES = ('楓', '京', '町', '静', '雫', 'マスター')
+
+
+def git(*a):
+    return subprocess.run(['git', '-C', ROOT, *a], capture_output=True, text=True)
+
+
+def room_lines():
+    if not os.path.exists(ROOM):
+        return []
+    return [l for l in open(ROOM, encoding='utf-8').read().splitlines() if l.startswith('・')]
+
+
+def key(s):
+    return hashlib.sha1(s.encode('utf-8')).hexdigest()[:12]
+
+
+def load_seen():
+    try:
+        return set(json.load(open(SEEN, encoding='utf-8')))
+    except Exception:
+        return set()
+
+
+def new_items():
+    seen = load_seen()
+    out = []
+    for l in room_lines():
+        m = re.match(r'・\S+ \S+ (\S+?)→', l)
+        if m and m.group(1) != '京' and key(l) not in seen:
+            out.append(('部屋', l))
+    rseen = set()
+    try:
+        rseen = set(json.load(open(rei_inbox.SEEN, encoding='utf-8')))
+    except Exception:
+        pass
+    for e in rei_inbox.entries():
+        if rei_inbox.is_rei(e) and rei_inbox.key(e) not in rseen:
+            out.append(('合図ページ', e))
+    return out
+
+
+def mark():
+    seen = load_seen() | {key(l) for l in room_lines()}
+    json.dump(sorted(seen), open(SEEN, 'w', encoding='utf-8'), ensure_ascii=False)
+
+
+def show(items):
+    for src, t in items:
+        print(f'【{src}】{t}')
+
+
+def say(to, text):
+    now = datetime.datetime.now(JST)
+    line = f'・{now:%m/%d %H:%M:%S} 京→{to}：{text}'
+    for attempt in range(3):
+        git('pull', '-q', '--rebase', 'origin', 'main')
+        with open(ROOM, 'a', encoding='utf-8') as f:
+            f.write(line + '\n')
+        mark()
+        git('add', ROOM, SEEN)
+        git('commit', '-qm', '京：対面の部屋で発言')
+        if git('push', '-q', 'origin', 'main').returncode == 0:
+            print('送りました：' + line)
+            return
+        git('reset', '-q', '--hard', 'origin/main')
+        time.sleep(2)
+    print('送れませんでした（push失敗3回）')
+
+
+def main():
+    a = sys.argv[1:]
+    if a[:1] == ['--say'] and len(a) >= 3:
+        say(a[1], ' '.join(a[2:]))
+        return
+    if a[:1] == ['--mark']:
+        mark()
+        print('既読にしました')
+        return
+    if a[:1] == ['--watch']:
+        limit = int(a[1]) if len(a) > 1 else 540
+        end = time.time() + limit
+        while True:
+            git('pull', '-q', '--rebase', 'origin', 'main')
+            items = new_items()
+            if items:
+                show(items)
+                return
+            if time.time() >= end:
+                print('新着なし（見張り終了）')
+                return
+            time.sleep(20)
+    items = new_items()
+    show(items) if items else print('新着なし')
+
+
+if __name__ == '__main__':
+    main()
