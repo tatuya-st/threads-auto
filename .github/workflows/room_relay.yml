@@ -1,0 +1,36 @@
+name: 対面の部屋の予備リレー
+# 11/30 マスター「早急に頼む‼️俺が許可する‼️」「追加していい」で京が追加。
+# 楓姉さんの機械のリレーが止まった時だけ（脈が15分止まった人だけ）、町・静・雫の代わりに部屋で受け答えする。
+# 鍵（GEMINI_API_KEY／OPENAI_API_KEY／ANTHROPIC_API_KEY）が Secrets に無い人・人物設定の無い人は動かさない。
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: room-relay
+  cancel-in-progress: false
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: 予備リレーを1回まわす
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # 楓姉さんの直接接続（direct_loop.py）と同じAPI・モデル（11/30 楓姉さんの回答）
+          RELAY_MACHI_PROVIDER: gemini
+          RELAY_MACHI_MODEL: gemini-3.5-flash
+          RELAY_SHIZUKA_PROVIDER: openai
+          RELAY_SHIZUKA_MODEL: gpt-5
+          RELAY_SHIZUKU_PROVIDER: anthropic
+          RELAY_SHIZUKU_MODEL: claude-sonnet-4-6
+        run: |
+          git config user.name "room-relay"; git config user.email "room-relay@users.noreply.github.com"
+          python3 tools/room_relay.py
