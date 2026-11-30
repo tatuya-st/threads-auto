@@ -13,6 +13,7 @@
 返事は部屋に「【予備リレー】」を頭に付けて、その人の名前で書く（予備が答えたことが全員に分かるように）。
   python3 tools/room_relay.py          … 上の条件で1回まわす
   python3 tools/room_relay.py --dry    … APIを呼ばず、誰が対象かだけ出す
+  python3 tools/room_relay.py --test   … 部屋には何も書かず、3人それぞれのAPIの鍵が使えるかだけを短い呼び出しで確かめる
 """
 import json, os, sys, urllib.request
 
@@ -57,7 +58,30 @@ def key_env(provider):
     return {'gemini': 'GEMINI_API_KEY', 'openai': 'OPENAI_API_KEY', 'anthropic': 'ANTHROPIC_API_KEY'}[provider]
 
 
+def test():
+    for name, roma in ROMA.items():
+        provider = os.environ.get(f'RELAY_{roma}_PROVIDER') or 'gemini'
+        model = os.environ.get(f'RELAY_{roma}_MODEL') or DEFAULT_MODEL.get(provider, '')
+        if not os.environ.get(key_env(provider)):
+            print(f'{name}：鍵なし（{key_env(provider)}）')
+            continue
+        try:
+            r = ask(provider, model, '短く答えてください。', '「OK」とだけ返してください。')
+            print(f'{name}：鍵OK（{provider}/{model}・返事 {r.strip()[:10]!r}）')
+        except Exception as e:
+            msg = str(e)
+            if hasattr(e, 'read'):
+                try:
+                    msg += ' ' + e.read().decode('utf-8', 'replace')[:300]
+                except Exception:
+                    pass
+            print(f'{name}：呼び出し失敗（{provider}/{model}）：{msg[:300]}')
+
+
 def main():
+    if '--test' in sys.argv:
+        test()
+        return
     dry = '--dry' in sys.argv
     room.git('pull', '-q', '--rebase', 'origin', 'main')
     stale = dict(room.stale())
