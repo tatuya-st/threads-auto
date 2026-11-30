@@ -1,30 +1,6 @@
 {
- "at": "2026-11-30T07:25+09:00",
+ "at": "2026-12-01T07:40+09:00",
  "notes": [
-  {
-   "what": "公式(f)/海外⑤Meta：Threads APIの最近の更新は長文テキスト添付（最大1万字）・返信の承認・投稿/削除のWebhook・テキストのみのゴースト投稿は24時間で自動アーカイブ。リンクや投稿数の上限の変更はなし",
-   "src": "https://developers.facebook.com/blog/post/2026/04/14/whats-new-in-the-threads-api/",
-   "src2": "",
-   "done": "変更なしを確認（publish.pyの上限・リンク間隔はそのまま）。official_turnを進めた"
-  },
-  {
-   "what": "公式(f)消費者庁：2026/8/6 写真加工アプリSNOWの運営会社に措置命令（報酬を払ったインフルエンサー投稿に広告表示なし＝ステマ）。基準の変更はなし",
-   "src": "https://kumanichi.com/articles/2022748",
-   "src2": "",
-   "done": "今の【PR】先頭表記（publish.py）で守れている。コード変更なし・official_turnを0へ"
-  },
-  {
-   "what": "(a)：ROOMは表示名がよく変わるため、いいねをくれた人は名前でなくURLで数えると重複しない（公開部分のみ。具体的な伸ばし方は会員限定で読まず）",
-   "src": "https://library.libecity.com/articles/01M0YAR2G2ZKGGR0VGRCS98ZJF",
-   "src2": "",
-   "done": "記録のみ（ROOM上の操作はしないため、つなげる先なし）"
-  },
-  {
-   "what": "海外②：2025年10月セールの集計で、クリエイター経由GMVは1日あたり約99%増・クリック61%増。電子機器・スマホアクセサリーが特に伸び、おもちゃは控えめ（形式別の検証はなし）",
-   "src": "https://later.com/blog/what-octobers-sales-taught-us-about-holiday-creator-marketing/",
-   "src2": "",
-   "done": "to_rei.txtに1行（BF期間のA8案件はガジェット・家電寄り）。hot_wordsのiPhone・ワイヤレス充電などと一致するので変更なし"
-  },
   {
    "what": "自分の成績：11/13朝『ケトル派？エアコン派？』は約3時間20分で表示37・いいね0・コメント1（朝の会話平均の3分の1未満）。11/12昼のROOM商品選びは表示157まで伸びた",
    "src": "state/insights.json",
@@ -240,6 +216,30 @@
    "src": "",
    "src2": "",
    "done": "official_turnを1へ進めた"
+  },
+  {
+   "what": "(1b)成績：11/29〜30の新規3本（恵那神社40・恵那岐阜86・andme 22）を確認。andme（09:26版）だけ伸びなかった投稿としてweakへ",
+   "src": "state/insights.json",
+   "src2": "",
+   "done": "weakに1件（原因の仮説つき）。未公開queueは11/30夜の加湿器（関門で停止中・12/1は全面停止）で同じ話題なし"
+  },
+  {
+   "what": "(a)楽天ROOMのスーパーSALE仕込みのThreads投稿は今回も検索に出ず（イベントページ・まとめ記事のみ）",
+   "src": "https://event.rakuten.co.jp/campaign/supersale/20251204gfuuy/bookmark/",
+   "src2": "",
+   "done": "なし"
+  },
+  {
+   "what": "海外①：Threadsのフィードがフォロー中の人の投稿を多めに出す方向へ変更（2026/10/15の二次報道、Threads責任者の発言として引用。リンク・返信・投稿頻度の扱いは記載なし、日本対象かも不明）",
+   "src": "https://arynews.tv/meta-changes-threads-feed-to-prioritize-posts-from-followed-creators",
+   "src2": "",
+   "done": "記録のみ（Meta公式で未確認のため仕組みは変えない。次の⑤でabout.fb.comを確かめる）"
+  },
+  {
+   "what": "公式(f)楽天ROOM：検索で公式お知らせページが出ず未確認（WebSearch3回・WebFetch2ページ上限）",
+   "src": "",
+   "src2": "",
+   "done": "official_turnは進めない（次回も楽天ROOM公式から）"
   }
  ],
  "hot_words": [
@@ -614,6 +614,19 @@
    "replies": 0,
    "cause": "書き出しが弱い（見出し型の説明で問いかけがなく、注釈つき長文。平均の3分の1未満）",
    "fix": "セールの話は「何店舗回る？」など数字で答える問いかけ＋3行以内にする"
+  },
+  {
+   "id": "20261130-0829-fashion",
+   "topic": "andme ベロアチュールトップス（PR）",
+   "open": "【PR】町です。今日のコーデは…",
+   "shape": "単発の商品紹介（PR・署名つき）",
+   "image": "着画",
+   "time": "09:26",
+   "views": 22,
+   "likes": 1,
+   "replies": 0,
+   "cause": "書き出しが弱い（1行目が署名と商品説明で問いかけなし。同じ商品の二重公開で表示も割れた。平均約123の3分の1未満）",
+   "fix": "商品投稿は署名を入れず、1行目に実額か問いかけを置く。二重公開の扱いは楓姉さんの判断待ち（京は消さない）"
   }
  ],
  "official_turn": 1
