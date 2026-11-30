@@ -113,15 +113,17 @@ def main():
             print(f'{name}：APIの呼び出しに失敗：{str(e)[:200]}')
             continue
         sent = 0
+        import re
+        pat = re.compile(r'^[・\-\*\s]*(?:\d\d/\d\d \d\d:\d\d(?::\d\d)? )?(?:' + name + r'\s*→\s*)?\**(全員|楓|京|町|静|雫)\**\s*[：:]\s*(.+)$')
         for l in reply.splitlines():
-            l = l.strip().lstrip('・').strip()
-            if '：' not in l:
-                continue
-            to, body = l.split('：', 1)
-            to = to.strip()
-            if to in room.MEMBERS + ('全員',) and to != name and body.strip():
-                room.say(name, to, '【予備リレー】' + body.strip())
+            m = pat.match(l.strip())
+            if m and m.group(1) != name and m.group(2).strip():
+                room.say(name, m.group(1), '【予備リレー】' + m.group(2).strip())
                 sent += 1
+        if not sent and reply.strip():
+            # 形が崩れた返事でも捨てずに、全員宛ての1行にまとめて残す
+            room.say(name, '全員', '【予備リレー】' + ' '.join(reply.split())[:600])
+            sent = 1
         room.mark(name)
         room.git('pull', '-q', '--rebase', 'origin', 'main')
         room.push([room.seen_path(name)], f'{name}：予備リレーで既読')
