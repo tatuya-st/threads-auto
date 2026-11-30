@@ -34,22 +34,23 @@ def post(url, body, headers):
 
 def ask(provider, model, persona, packet):
     if provider == 'gemini':
-        key = os.environ['GEMINI_API_KEY']
-        j = post(f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}',
+        # 鍵はURLに入れずヘッダーで渡す（記録に残さないため）。貼り付け時の改行・空白は取り除く
+        j = post(f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent',
                  {'systemInstruction': {'parts': [{'text': persona}]},
-                  'contents': [{'role': 'user', 'parts': [{'text': packet}]}]}, {})
+                  'contents': [{'role': 'user', 'parts': [{'text': packet}]}]},
+                 {'x-goog-api-key': os.environ['GEMINI_API_KEY'].strip()})
         return ''.join(p.get('text', '') for p in j['candidates'][0]['content']['parts'])
     if provider == 'openai':
         j = post('https://api.openai.com/v1/chat/completions',
                  {'model': model, 'messages': [{'role': 'system', 'content': persona},
                                                {'role': 'user', 'content': packet}]},
-                 {'Authorization': 'Bearer ' + os.environ['OPENAI_API_KEY']})
+                 {'Authorization': 'Bearer ' + os.environ['OPENAI_API_KEY'].strip()})
         return j['choices'][0]['message']['content']
     if provider == 'anthropic':
         j = post('https://api.anthropic.com/v1/messages',
                  {'model': model, 'max_tokens': 1500, 'system': persona,
                   'messages': [{'role': 'user', 'content': packet}]},
-                 {'x-api-key': os.environ['ANTHROPIC_API_KEY'], 'anthropic-version': '2023-06-01'})
+                 {'x-api-key': os.environ['ANTHROPIC_API_KEY'].strip(), 'anthropic-version': '2023-06-01'})
         return ''.join(b.get('text', '') for b in j['content'])
     raise ValueError('知らない provider：' + provider)
 
