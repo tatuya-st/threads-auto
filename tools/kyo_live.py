@@ -76,9 +76,24 @@ def relay_alerts(seen):
     return out
 
 
+def kick_backup(alerts):
+    """脈の止まりを見つけたら、予備リレー（GitHub Actions）をその場で起動する。
+    12/01 問題17②：GitHub の定期実行は混雑時に大半が間引かれる（5分おき設定で12時間に1回だけ）ため、
+    京の毎時の自動の回（:01・:21・:41）と常駐耳からも起動して二重化する。"""
+    if not any(n in ('静', '雫', '町') for n in [a[1].split('の脈')[0] for a in alerts]):
+        return
+    r = subprocess.run(['gh', 'api', '-X', 'POST',
+                        'repos/tatuya-st/threads-auto/actions/workflows/room_relay.yml/dispatches',
+                        '-f', 'ref=main'], capture_output=True, text=True)
+    print('予備リレーを起動しました' if r.returncode == 0 else '予備リレーの起動に失敗：' + r.stderr[:150])
+
+
 def new_items():
     seen = load_seen()
-    out = [(a, b) for a, b, _ in relay_alerts(seen)]
+    alerts = relay_alerts(seen)
+    if alerts:
+        kick_backup(alerts)
+    out = [(a, b) for a, b, _ in alerts]
     for c in pr_comments():
         if f"pr66:{c['id']}" not in seen:
             out.append(('PR #66', f"{c['at']} {c['body']}"))
