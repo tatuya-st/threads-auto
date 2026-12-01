@@ -7,10 +7,18 @@
 
 【大事な注意】ここに載るのはROOM内部のitemcode。楽天の商品ページURLの末尾（スラッグ）とは別物で、1,891件中1,794件が食い違っている。
 候補と突き合わせる時は、このリスト末尾の「URLスラッグ→ROOM itemcode対応表」も必ず見ること。スラッグだけ・itemcodeだけの片方照合では「未投稿」と誤判定する。
-【2026-12-01 05:22 京が最新化（11/29 楓依頼）】投稿ノートの posts（1706件）を正として突き合わせ、リストに無かった 14件を先頭に、対応表に 13件を追記。合計 1963件。照合は tools/room_posted_sync.py check でリスト・対応表・posts の全部を見る。
+【2026-12-02 07:22 京が最新化（11/29 楓依頼）】投稿ノートの posts（1714件）を正として突き合わせ、リストに無かった 8件を先頭に、対応表に 0件を追記。合計 1971件。照合は tools/room_posted_sync.py check でリスト・対応表・posts の全部を見る。
 
 ## 投稿済み itemcode 一覧
 
+kenkocom:4974305218933
+uwant-shop:b200se
+maktar-japan:mkpqp45
+xgimi-store:nova-cloudash
+imadoki:evorose
+hifumi-japan:rakufit-ring-01
+ksdenki:0840414695122
+mtgec-beauty:6636710101
 at-life:10011279
 rakuten24-cosmetics:10047641
 0101marui:11861582
