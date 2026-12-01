@@ -104,3 +104,6 @@ date,time,platform,metric,value,unit,source,note
 2026-11-17,16:46,Threads,followers,1479,人,threads-cli accounts（定時調査）,14:46の1476から+3
 2026-11-17,16:46,Instagram,followers,1254,人,state/ig_insights.json 14:34収集版,±0（会社風景投稿Df1SqmACWPnは収集後に公開・次回反映）
 2026-11-17,16:46,Instagram,posts,96,件,state/ig_insights.json 14:34収集版,収集後に会社風景1件が新規公開され実質97件相当
+2026-12-01,09:41,Threads,followers,1254,人,定時調査メモ research-2026-12-01-0941（threads-cli profile実測）,楓代行で転記（町は回線停止中・復帰後に町本人が読み戻して追補確認）
+2026-12-01,09:41,Instagram,followers,1247,人,定時調査メモ research-2026-12-01-0941（instagram-cli profile実測）,楓代行で転記（同上）
+2026-12-01,09:41,Instagram,posts,134,件,定時調査メモ research-2026-12-01-0941（instagram-cli profile実測）,楓代行で転記（同上）
