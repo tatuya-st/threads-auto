@@ -27,3 +27,8 @@
 
 ## 未確定
 - リンクページの設定画面がアプリ側か管理画面側かは未確認。確認でき次第、マスターの手番が要る分は「押すだけ」の形で渡す
+
+## 2026-12-01 追記（五人会議・問題5）
+- 京が本書を正本として再確認。URL4本（ROOM room_a9a129c5a9／note dreamy_bison1296／Tips tips.jp/u/rosedeminuit／YouTube @tatuyakuzu3645）はリポジトリの実物と一致。
+- 本書の決まり「商戦の山に合わせて1位を差し替える」に沿い、スーパーSALE期間（12/11まで）は1位を楽天ROOM（ラベル：楽天ROOM｜三姉妹が選んだ美容と暮らしの品（PRを含みます））に差し替える。2位以下は note／Tips／YouTube／Facebook の順。12/12に本書の並びへ戻す。
+- 設定の実操作はMeta Oneの編集画面（アプリ側）が必要で未実施。実施後に公開ページの読み戻し確認まで終えた時点で完了とする。実施分の記録は ~/workspace/goals/10/hidden_files/meta-one-linkpage-blueprint-2026-12-01.md。
