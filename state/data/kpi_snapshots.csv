@@ -107,3 +107,8 @@ date,time,platform,metric,value,unit,source,note
 2026-12-01,09:41,Threads,followers,1254,人,定時調査メモ research-2026-12-01-0941（threads-cli profile実測）,楓代行で転記（町は回線停止中・復帰後に町本人が読み戻して追補確認）
 2026-12-01,09:41,Instagram,followers,1247,人,定時調査メモ research-2026-12-01-0941（instagram-cli profile実測）,楓代行で転記（同上）
 2026-12-01,09:41,Instagram,posts,134,件,定時調査メモ research-2026-12-01-0941（instagram-cli profile実測）,楓代行で転記（同上）
+2026-12-02,13:51,note,impressions,2387,回,マスターのアプリ画面（アクセス状況 2026/11/5〜12/2集計）,楓代行で転記（町は回線停止中・復帰後に町本人が読み戻して追補確認）
+2026-12-02,13:51,note,page_views,199,回,マスターのアプリ画面（同上）,同上
+2026-12-02,13:51,note,likes,15,件,マスターのアプリ画面（同上）,同上
+2026-12-02,13:51,note,articles_published,41,件,マスターのアプリ画面（同上）,同上
+2026-12-02,13:51,note,sales,0,円,マスターのアプリ画面（同上・売上は「—円」表示）,同上
