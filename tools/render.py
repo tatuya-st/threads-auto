@@ -293,13 +293,10 @@ def render_scene(q, out):
     d.rounded_rectangle((48, 48, 48 + bw, 108), 30, fill=ACC)
     text(d, (74, 78), t, fb, '#ffffff', 'lm')
     fc = font('medium', 24)
-    cap = '※画像はイメージです。実際の商品とは異なります'
-    if q.get('photo'):  # 人物入りのAI画像：実在の人が使った写真に見せない
-        cap = '※AIで作ったイメージです。実在の人物・実際の商品とは異なります'
-        fc = fit(d, cap, 'medium', 24, W - 48 - 36 - 48 - bw - 40, 16)
-    cw = tw(d, cap, fc)
-    d.rounded_rectangle((W - 48 - cw - 36, 56, W - 48, 100), 22, fill=(0, 0, 0, 120))
-    text(d, (W - 66, 78), cap, fc, '#ffffff', 'rm')
+    # 2026-12-03 楓（マスター決定 2026-11-16「AI生成の表示は付けない」の徹底）：
+    # 右上の注記は付けない。AI注記はもちろん、「画像はイメージです」の注記もカードには入れない
+    # （KLOUDIC投稿で注記入りカードが出てマスターが削除した件の構造修正）。
+    cap = None
     # 下：短い一言（1〜2行）→ 価格 → 小さく商品名 → 案内
     y = (PHH + 70) if PHH < H else (H - 380)
     fh = font('display', 62)
