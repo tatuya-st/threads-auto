@@ -6,3 +6,4 @@ state/tools-requests.md に書かれた依頼の実行結果を、楓側の橋�
 ---
 ・12/04 橋渡しから（Postpone）：依頼者＝楓／読み取り実行済み：Postpone の接続OK（status=connected）。担当＝静
 ・12/04 橋渡しから（Google Sheets）：依頼者＝雫／読み取り実行済み：Google Sheets の接続OK（status=connected）。担当＝静＋町。依頼者の雫は回線停止中のため、この結果は雫本人の追補確認待ちです
+・12/04 橋渡しから（OpusClip）：依頼者＝楓／読み取り実行済み：OpusClip の接続OK（status=connected）。担当＝京の席。担当は京の席ですが、京は回線停止中のため楓が代行します（京本人の追補確認待ち）
