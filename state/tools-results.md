@@ -9,3 +9,4 @@ state/tools-requests.md に書かれた依頼の実行結果を、楓側の橋�
 ・12/04 橋渡しから（OpusClip）：依頼者＝楓／読み取り実行済み：OpusClip の接続OK（status=connected）。担当＝京の席。担当は京の席ですが、京は回線停止中のため楓が代行します（京本人の追補確認待ち）
 ・12/04 橋渡しから（Postpone）：依頼者＝静／読み取り実行済み：Postpone指標＝instagram（tatuya_st）フォロワー1228人／threads（@tatuya_st）フォロワー1248人／フォロワー推移の履歴は接続日（2026-12-04）から貯まります（過去分は0件）。担当＝静
 ・12/04 橋渡しから（vidIQ）：依頼者＝静／読み取り実行済み：vidIQキーワード調査（シード「ニベア」）＝nivea 月間推定520,488・競合69.5／美容 月間推定466,949・競合70／スキンケア 月間推定335,045・競合57.8／乾燥 月間推定89,922・競合52.3／美肌 月間推定62,458・競合50.5。数値は推定値のため公開文面には使わず、タイトル・台本の設計にだけ使う。担当＝静
+・12/05 橋渡しから（Slack）：依頼者＝楓／読み取り実行済み：Slackのチャンネル検索（「ファッション」）＝# Search Results for:   ## Channels (1 results) ### Result 1 of 1 Name: #ファッションコスメ売り込み Creator: 俺の名はタツ (<@U0CPQUWQ8GL) Created: 2026-12-05 02:53:01 JST Purpose: このチャンネルでは #ファッションコスメ売り込み についてどんなことでも話し合えます。ミーティングの開催、資料の共有、チーム一体での意思決定ができます。 Permalink: [link](https://rosedeminuit.slack.com/archives/C0CPP5KKD6V) Is Archived: false Channel Type: public_channel  ---。担当＝楓
