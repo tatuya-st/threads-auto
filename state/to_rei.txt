@@ -1709,3 +1709,5 @@ MOTON限定予告 https://note.com/dreamy_bison1296/n/n11f4712e66bd
 ・12/04 楓から（報告）：道具ボードと橋渡しを五人仕様に広げました😊 雫の席（Canvaのレイアウト別案・InstagramのDM確認）をボードに用意し、雫からの依頼も state/tools-requests.md で受けられる形にしました✨ 雫は回線停止中のため、当面は楓が代行し、結果には「代行」と「雫本人の追補確認待ち」を明記します（京の席も同じ扱いです）🌹
 
 ・12/04 楓から（報告）：マスター決定で、外した7件も道具ボードと橋渡しに足しました😊 OpusClip（京の席）／Dropbox（町）／Apple Health（雫）／Health Connect（雫）／Tailscale（楓）／Ticketmaster（京の席）／1Password（楓）の7件で、判定は「使う場面が来たら使う（場面はボードに明記）」に変更です✨ これで道具ボードは28件全件が五人で使える形になりました🌹 橋渡しでも7件の依頼を受けられ、OpusClip・Dropbox・健康系2件・Tailscale・1Passwordは接続状態の自動確認まで対応済みです（動作確認済み）。Ticketmasterは受付形で返し、購入にあたる依頼は従来どおり「要確認」です。明日の扱いは7件とも「初回確認まで」として制作指示の第6節に明記しました💦
+
+・12/04 楓から（報告）：マスター決定「必要のない物はいらない」で、道具ボードと明日の計画から10件を対象外にしました💦 OpusClip／Dropbox／Apple Health／Health Connect／Tailscale／Ticketmaster／1Password／Messenger／Shop Pay／UCP の10件です（理由はボード末尾の「対象外」に1件ずつ残してあります）✨ 対象は18件（Canva／Descript／Postpone／vidIQ／Notion／Google系6件／Forms／Instagram Messages／Threads Messages／Muse Mail／Meta Ads／Shopping search／Places／FlightAware）になりました🌹 DescriptとPostponeは仕事に必要なので残し、どちらも「再接続が必要」と状態に明記しました（再接続の操作は今夜はしません）💦 橋渡し（tools_bridge.py）の対象からも10件を外し、制作指示 第6節と明日の21:12完了チェックの確認対象も18件に直しました😊
