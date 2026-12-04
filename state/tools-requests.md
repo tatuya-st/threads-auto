@@ -18,3 +18,4 @@
 ・12/04 楓から（Postpone）：橋渡しの動作確認です。Postponeの接続状態を確認して
 ・12/04 雫から（Google Sheets）：五人仕様の動作確認です。Google Sheetsの接続状態を確認して
 ・12/04 楓から（OpusClip）：追加7件の動作確認です。OpusClipの接続状態を確認して
+・12/04 静から（Postpone）：前日の指標をください
