@@ -9,7 +9,7 @@
 | 道具 | 担当 | 用途 | アウトプットの置き場 | 状態 |
 |---|---|---|---|---|
 | Canva | 雫＋楓 | note見出し・カバー等のレイアウト制作 | ~/workspace/daily-posts-2026-12-05/canva/（成果物ファイル） | A・活用中（2026-12-04に初回制作＋デザイン2件の実在確認済み） |
-| Descript | 京の席 | リール・Shortsの編集の下準備と字幕起こし | ―（未確定） | A・残す（仕事に必要）。再接続が必要（2026-12-04初回試行：refresh token不整合で実API不可。再接続するまで使用不可） |
+| Descript | 京の席 | リール・Shortsの編集の下準備と字幕起こし | https://web.descript.com/486ba0c3-d714-419b-934d-3b53c433dd5b/512f8 （プロジェクト「2026-12-04 リール素材（ニベア）」）／文字起こし記録 ~/workspace/daily-posts-2026-12-04/reel-shorts/descript-transcript.md | A・実績あり（2026-12-04再接続後に実施：素材5件を取り込みコンポジション作成済み。文字起こし書き出しも実施したが、当リールはセリフなし・環境音のみのため内容は空） |
 | Notion | 町 | 調査メモ・台帳の索引と整理 | https://app.notion.com/p/42cee88f8a1081fc936bfb89392cebe5?pvs=204 （索引ページ） | A・定例開始（2026-12-04に索引ページ作成済み） |
 | Postpone | 静 | 投稿の前日指標・分析の取得（分析専用。予約投稿は使わない） | state/tools-results.md（確認結果） | A・残す（仕事に必要）。コネクタ再接続は完了（2026-12-04再確認：status＝connected）。ただしPostpone内にInstagram・Threadsのアカウントが未紐づけ（social accounts 0件）のため指標取得はまだ不可。次に要る操作＝Postpone側でのSNSアカウント接続 |
 | vidIQ | 静 | Shortsのキーワード・競合調査（週1・金曜） | ~/workspace/goals/10/hidden_files/vidiq-research-2026-12-04.md （調査メモ） | A・定例開始（2026-12-04に初回調査済み） |
