@@ -11,7 +11,7 @@
 | Canva | 雫＋楓 | note見出し・カバー等のレイアウト制作 | ~/workspace/daily-posts-2026-12-05/canva/（成果物ファイル） | A・活用中（2026-12-04に初回制作＋デザイン2件の実在確認済み） |
 | Descript | 京の席 | リール・Shortsの編集の下準備と字幕起こし | ―（未確定） | A・残す（仕事に必要）。再接続が必要（2026-12-04初回試行：refresh token不整合で実API不可。再接続するまで使用不可） |
 | Notion | 町 | 調査メモ・台帳の索引と整理 | https://app.notion.com/p/42cee88f8a1081fc936bfb89392cebe5?pvs=204 （索引ページ） | A・定例開始（2026-12-04に索引ページ作成済み） |
-| Postpone | 静 | 投稿の前日指標・分析の取得（分析専用。予約投稿は使わない） | state/tools-results.md（確認結果） | A・残す（仕事に必要）。再接続が必要（2026-12-04確認：SNSアカウント未接続のため指標取得不可。アカウント接続が先） |
+| Postpone | 静 | 投稿の前日指標・分析の取得（分析専用。予約投稿は使わない） | state/tools-results.md（確認結果） | A・残す（仕事に必要）。コネクタ再接続は完了（2026-12-04再確認：status＝connected）。ただしPostpone内にInstagram・Threadsのアカウントが未紐づけ（social accounts 0件）のため指標取得はまだ不可。次に要る操作＝Postpone側でのSNSアカウント接続 |
 | vidIQ | 静 | Shortsのキーワード・競合調査（週1・金曜） | ~/workspace/goals/10/hidden_files/vidiq-research-2026-12-04.md （調査メモ） | A・定例開始（2026-12-04に初回調査済み） |
 | Google Docs | 京の席＋楓 | note・Tips原稿の下書きと共有 | https://docs.google.com/document/d/1ucgYfjUZr9W8rAUNqRLJO0uJgDhqEoPC466BV1tfFRM/edit?usp=drivesdk （合わせ買い表 第2弾の下書き） | A・定例開始（2026-12-04に下書き作成済み） |
 | Google Drive | 町 | 保管の正（正本＋制作物、フォルダ分け） | Google Driveフォルダ「Rose de Minuit 正本保管」（ID 1-pgqbjHgAD85ZXUcL68z0amLYVM2Lzrs） | A・定例開始（2026-12-04に正本10件を保管済み） |
