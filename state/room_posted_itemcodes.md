@@ -7,10 +7,14 @@
 
 【大事な注意】ここに載るのはROOM内部のitemcode。楽天の商品ページURLの末尾（スラッグ）とは別物で、1,891件中1,794件が食い違っている。
 候補と突き合わせる時は、このリスト末尾の「URLスラッグ→ROOM itemcode対応表」も必ず見ること。スラッグだけ・itemcodeだけの片方照合では「未投稿」と誤判定する。
-【2026-12-02 07:22 京が最新化（11/29 楓依頼）】投稿ノートの posts（1714件）を正として突き合わせ、リストに無かった 8件を先頭に、対応表に 0件を追記。合計 1971件。照合は tools/room_posted_sync.py check でリスト・対応表・posts の全部を見る。
+【2026-12-04 楓が最新化（京停止中の代行・11/29 楓依頼の続き）】ROOM公式APIの実物全件（1924件）を正として突き合わせ、リストに無かった 4件を先頭に、対応表に 4件を追記。合計 1975件。照合は tools/room_posted_sync.py check でリスト・対応表・posts の全部を見る。
 
 ## 投稿済み itemcode 一覧
 
+fancylifecosme:10000022
+manyo-official:10000089
+rakuten24:11228057
+twentycompany:10000025
 kenkocom:4974305218933
 uwant-shop:b200se
 maktar-japan:mkpqp45
@@ -3838,5 +3842,9 @@ ehac:4589546890796 = ehac:10210260
 oshimatsubaki:4970170109161 = oshimatsubaki:10000004
 blue-horizon:h-3263-new = blue-horizon:10009479
 b-surprise2:4589557516777 = b-surprise2:10163730
+fancylifecosme:4987241160044 = fancylifecosme:10000022
+manyo-official:ma105 = manyo-official:10000089
+rakuten24:4901301412829 = rakuten24:11228057
+twentycompany:10000002-1 = twentycompany:10000025
 （対応表は1797件。残りはスラッグ＝itemcodeで一致）
 venex-j:10000127（VENEX ネックウォーマー ネックカバー／2026-11-24 マスターが京の投稿ノートから実投稿）
