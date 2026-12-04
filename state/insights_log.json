@@ -7089,11 +7089,11 @@
  },
  "2026-12-04": {
   "account": {
-   "views": 160,
-   "likes": 0,
-   "replies": 5,
+   "views": 177,
+   "likes": 2,
+   "replies": 0,
    "reposts": 0,
-   "followers_count": 1249
+   "followers_count": 1244
   },
   "posts": {
    "20261124-2044-night": {
@@ -7132,7 +7132,7 @@
     "quotes": 0
    },
    "20261129-1342-ena-gifu": {
-    "views": 118,
+    "views": 119,
     "likes": 3,
     "replies": 0,
     "reposts": 0,
@@ -7146,9 +7146,23 @@
     "quotes": 0
    },
    "20261203-2122-kloudic-v2": {
-    "views": 36,
+    "views": 41,
     "likes": 0,
-    "replies": 1,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0
+   },
+   "20261204-1547-daily": {
+    "views": 67,
+    "likes": 2,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0
+   },
+   "20261204-2040-sale": {
+    "views": 19,
+    "likes": 0,
+    "replies": 0,
     "reposts": 0,
     "quotes": 0
    }
