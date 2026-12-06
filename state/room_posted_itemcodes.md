@@ -8,9 +8,18 @@
 【大事な注意】ここに載るのはROOM内部のitemcode。楽天の商品ページURLの末尾（スラッグ）とは別物で、1,891件中1,794件が食い違っている。
 候補と突き合わせる時は、このリスト末尾の「URLスラッグ→ROOM itemcode対応表」も必ず見ること。スラッグだけ・itemcodeだけの片方照合では「未投稿」と誤判定する。
 【2026-12-04 楓が最新化（京停止中の代行・11/29 楓依頼の続き）】ROOM公式APIの実物全件（1924件）を正として突き合わせ、リストに無かった 4件を先頭に、対応表に 4件を追記。合計 1975件。照合は tools/room_posted_sync.py check でリスト・対応表・posts の全部を見る。
+【2026-12-06 13:46 京が最新化（11/29 楓依頼）】投稿ノートの posts（1726件）を正として突き合わせ、リストに無かった 8件を先頭に、対応表に 0件を追記。合計 1983件。照合は tools/room_posted_sync.py check でリスト・対応表・posts の全部を見る。
 
 ## 投稿済み itemcode 一覧
 
+tbsshopping:094086866
+fancylifecosme:4953923310656
+rakuten24:4973167053041
+cetaphil-official-gkk:637044498
+c-urban:4971710379198
+fujifilm-h:16648452
+fujifilm-h:16610534
+fujifilm-h:16833942
 fancylifecosme:10000022
 manyo-official:10000089
 rakuten24:11228057
