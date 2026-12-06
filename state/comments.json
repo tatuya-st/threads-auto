@@ -1,14 +1,6 @@
 {
- "at": "2026-12-07T05:38+09:00",
+ "at": "2026-12-07T08:29+09:00",
  "unanswered": [
-  {
-   "id": "18049766066829421",
-   "post": "20261130-0829-fashion",
-   "user": "jammian_brad",
-   "text": "嗨",
-   "at": "2026-12-02T09:52:00+0000",
-   "link": "https://www.threads.com/@jammian_brad/post/DgcRnlVk61Y"
-  },
   {
    "id": "18086359052399082",
    "post": "20261204-2040-sale",
@@ -18,7 +10,5 @@
    "link": "https://www.threads.com/@peimei_0201/post/DgjSNF4Eypc"
   }
  ],
- "drop_soon": [
-  "20261130-0829-fashion の未返信1件（jammian_brad）が 12/07 08:29 に7日枠から外れます。外れても未返信のまま扱います"
- ]
+ "drop_soon": []
 }
