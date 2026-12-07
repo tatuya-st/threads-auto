@@ -20,7 +20,8 @@ import json, os, sys, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import room  # noqa: E402
 
-ROMA = {'町': 'MACHI', '静': 'SHIZUKA', '雫': 'SHIZUKU'}
+# 12/07 マスター決定「町のAPIは停止・Geminiアプリで町にする」→ 町は予備リレーの対象から外した（API版の町が部屋に出ないように）。
+ROMA = {'静': 'SHIZUKA', '雫': 'SHIZUKU'}
 DEFAULT_MODEL = {'gemini': 'gemini-2.5-flash', 'openai': 'gpt-4o-mini', 'anthropic': 'claude-haiku-4-5'}
 PERSONA = os.path.join(room.INBOX, 'persona')
 
