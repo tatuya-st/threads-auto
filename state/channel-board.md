@@ -32,3 +32,5 @@
 - 2026-12-08 note無料記事を公開：Dark Angel 裏起毛ワイドパンツ https://note.com/dreamy_bison1296/n/n49b8780ae229 （マガジン追加済み・カバー画像は未設定）
 - 2026-12-08 Facebook商品投稿3本を公開：LOA／COSMEDON／MYTREX（本文に専用リンク入り）
 - 2026-12-08 note記事を画像付きで出し直し：新記事 https://note.com/dreamy_bison1296/n/nf00cc2d6ec88 （カバー＋本文画像あり・マガジン追加済み）。画像なしの旧記事 n49b8780ae229 は削除済み
+- 2026-12-08 リール（LOA対）3媒体公開：IGリール media 18190431610423953／YouTube Shorts https://www.youtube.com/shorts/R-D_G_VdIVc ／Facebookリール（ページ投稿）
+- 2026-12-08 YOLU夜枠（枠1）：画像2枚を入れてhold解除済み。20時にThreads自動投稿（queue 20261207-2044-night）
