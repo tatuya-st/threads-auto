@@ -654,7 +654,10 @@ TYPES = [
     (r'ヒーター|ストーブ', 'ヒーター', 0), (r'ケトル', '電気ケトル', 0), (r'炊飯器', '炊飯器', 0), (r'フライパン', 'フライパン', 0),
     (r'ハンディガン', 'ハンディガン', 1), (r'ルーター', 'Wi-Fiルーター', 0), (r'キーボード', 'キーボード', 1), (r'マウス', 'マウス', 1),
     (r'モニター', 'モニター', 0), (r'コンポ', 'コンポ', 0), (r'タオル', 'タオル', 0), (r'観葉植物|鉢植え|\d号鉢', '観葉植物', 0),
-    (r'化粧水|ローション', '化粧水', 0), (r'美容液', '美容液', 0),
+    (r'化粧水|化粧液|ローション', '化粧水', 0), (r'美容液', '美容液', 0),
+    # 12/08 京：コスメ・ヘアケアの商品が種類なしで夜の選品から外れていたので追加
+    (r'洗顔', '洗顔料', 0), (r'クレンジング', 'クレンジング', 0), (r'シャンプー|ヘアケア', 'ヘアケア', 0), (r'ヘアオイル|ヘア エッセンス|ヘアエッセンス', 'ヘアオイル', 0),
+    (r'リップ', 'リップ', 0), (r'オードパルファム|オードトワレ|香水', '香水', 0), (r'シートマスク|VCマスク', 'シートマスク', 0),
 ]
 SPEC_RE = re.compile(r'IP[X\d]\d|Bluetooth\s*\d|\d+(?:\.\d+)?\s*(?:時間|畳|mm|cm|インチ|W|mAh|GB|TB|℃|ml|mL|L|kg|g|色|段階|台|枚|個|Hz|dB|万画素|号)')
 NOT_SPEC = re.compile(r'円|レビュー|件|★|送料|発送|お届け|ポイント|OFF|位|保証|公式|正規|予約|出荷|年')
@@ -1473,6 +1476,13 @@ def main():
         hot = []
     if hot:
         ok.sort(key=lambda x: not any(w and w.lower() in (x.get('name', '') + x.get('hook', '')).lower() for w in hot))
+    if a.slot == 'night' and form == 'basic':
+        # 12/08 京：理由3つの材料（points 2つ以上＋レビュー件数）がない商品を選ぶと関門で止まるため、材料のそろった商品を先にする
+        rich = [x for x in ok if len(x.get('points') or []) >= 2 and (x.get('rating') or x.get('reviews'))]
+        if rich:
+            ok = rich
+            it = next((x for x in ok if type_of(x)[0] and type_of(x)[0] not in rec and family_of(type_of(x)[0]) not in recent_families(a.repo)), ok[0])
+            return single(a, form, it)
     # 10/27 見直し：同じ日に朝「充電器」→夜「モバイルバッテリー」と同じ系統が続いたため、直近3日の商品の系統（充電・音・掃除…）も避ける
     used = recent_families(a.repo)
     it = next((x for x in ok if type_of(x)[0] and type_of(x)[0] not in rec and family_of(type_of(x)[0]) not in used),
