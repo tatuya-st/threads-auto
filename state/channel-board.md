@@ -34,3 +34,5 @@
 - 2026-12-08 note記事を画像付きで出し直し：新記事 https://note.com/dreamy_bison1296/n/nf00cc2d6ec88 （カバー＋本文画像あり・マガジン追加済み）。画像なしの旧記事 n49b8780ae229 は削除済み
 - 2026-12-08 リール（LOA対）3媒体公開：IGリール media 18190431610423953／YouTube Shorts https://www.youtube.com/shorts/R-D_G_VdIVc ／Facebookリール（ページ投稿）
 - 2026-12-08 YOLU夜枠（枠1）：画像2枚を入れてhold解除済み。20時にThreads自動投稿（queue 20261207-2044-night）
+- 2026-12-08 ビオレUV・ユースキンをIG＋FBに公開（IG media 18100908560679387／18113250311337648）
+- 2026-12-08 ファッション第2弾（Dark Angelワイドパンツ）をIG＋FBに公開（IG media 17975409339189560・京の代替案で合格済み4枚構成）
