@@ -31,3 +31,4 @@
 - 2026-12-07夜 楓（完了チェック）：note・Tips・Facebookとも本日の公開の動きなし（朝の予定だったDark Angel note／FB同時出しも合体型組み直し待ちで保留）。Tipsは公開20本上限のまま、Facebook広告テスト（12/12開始）の作成状態は未確認のまま。
 - 2026-12-08 note無料記事を公開：Dark Angel 裏起毛ワイドパンツ https://note.com/dreamy_bison1296/n/n49b8780ae229 （マガジン追加済み・カバー画像は未設定）
 - 2026-12-08 Facebook商品投稿3本を公開：LOA／COSMEDON／MYTREX（本文に専用リンク入り）
+- 2026-12-08 note記事を画像付きで出し直し：新記事 https://note.com/dreamy_bison1296/n/nf00cc2d6ec88 （カバー＋本文画像あり・マガジン追加済み）。画像なしの旧記事 n49b8780ae229 は削除済み
