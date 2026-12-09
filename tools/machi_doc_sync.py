@@ -152,8 +152,31 @@ def main():
 
     if not dry:
         save_state(doc_hashes, room_hashes, meta)
+        commit_state()
     print(f'完了：ドキュメント→部屋 {moved_to_room} 件／部屋→ドキュメント {len(to_doc)} 件' + ('（--dry: 書いていません）' if dry else ''))
     return 0
+
+
+def commit_state():
+    """状態ファイルをその場でコミットして push する（2026-12-09 楓追加）。
+    未保存の状態ファイルが残ると、橋渡し各スクリプトの git pull --rebase が
+    止まってしまうため、同期のたびに木を綺麗な状態に戻す。失敗しても同期
+    自体は成功扱いにし、次回の実行で再試行する。"""
+    try:
+        rel = os.path.relpath(STATE, ROOT)
+        subprocess.run(['git', 'add', rel], cwd=ROOT, capture_output=True, text=True)
+        d = subprocess.run(['git', 'diff', '--cached', '--quiet'], cwd=ROOT,
+                           capture_output=True, text=True)
+        if d.returncode == 0:
+            return
+        subprocess.run(['git', 'commit', '-m', '町の自動同期の状態を保存'],
+                       cwd=ROOT, capture_output=True, text=True)
+        subprocess.run(['git', 'pull', '--rebase'], cwd=ROOT, capture_output=True, text=True)
+        p = subprocess.run(['git', 'push'], cwd=ROOT, capture_output=True, text=True)
+        if p.returncode != 0:
+            print('  状態の push に失敗しました（次回再試行します）：' + (p.stderr.strip()[:120]))
+    except Exception as e:
+        print(f'  状態のコミットで例外（次回再試行します）：{e}')
 
 
 if __name__ == '__main__':
