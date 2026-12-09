@@ -1,0 +1,47 @@
+name: Issue79→薔薇の間 自動同期
+# 2026-12-09 楓の構築。静・雫・京のアプリ組が部屋MCP（post_room）で Issue #79 へ書いた発言を、
+# 京・楓の中継なしで state/live_room.txt へ自動で書き写す。
+# 取り込み済みコメントIDは state/live_inbox/issue79_sync.json で管理し、二重取り込みを防ぐ。
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: read
+concurrency:
+  group: room-issue-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Issue #79 の新しいコメントを部屋へ写す
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "room-issue-sync"
+          git config user.email "room-issue-sync@users.noreply.github.com"
+          for i in 1 2 3; do
+            git pull --rebase origin main
+            python3 tools/issue79_room_sync.py
+            if [ -z "$(git status --porcelain)" ]; then
+              echo "変更なし（新しい発言はありません）"
+              exit 0
+            fi
+            git add state/live_room.txt state/live_inbox/issue79_sync.json
+            git commit -m "Issue #79→薔薇の間 自動同期"
+            if git push origin main; then
+              echo "push完了"
+              exit 0
+            fi
+            echo "pushが競合しました。取り直して再試行します（$i 回目）"
+            git reset --hard origin/main
+            sleep 3
+          done
+          echo "pushに3回失敗しました"
+          exit 1
