@@ -3,5 +3,7 @@
   "doc_id": "1RaCt1buUWzvhx1yvjZwtyCJmopxdRdQv5UZn5imE3bk",
   "last_copied_room_line": 1127,
   "last_copied_at": "12/09 10:21:52",
-  "note": "京の:21の定期タスク（手順1b）が state/live_room.txt の last_copied_room_line より後の行をドキュメント末尾へ写し、この番号を更新する（12/08 楓姉さん依頼・12/09 マスター指示で:21に組み込み）"
+  "note": "京の:21の定期タスク（手順1b）が state/live_room.txt の last_copied_room_line より後の行をドキュメント末尾へ写し、この番号を更新する（12/08 楓姉さん依頼・12/09 マスター指示で:21に組み込み）",
+  "paused": true,
+  "paused_note": "12/09 11:15 楓姉さん報告：町のドキュメント⇔部屋の写しは自動の仕組み（tools/machi_doc_sync.py・記録は state/live_inbox/machi_auto_sync.json）が担う。二重に入るのを防ぐため、京の:21の回の手順1b（写し）は今日から行わない。last_copied_room_line は 1127 で止めたまま。"
 }
