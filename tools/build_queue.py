@@ -1369,8 +1369,10 @@ def single(a, form, it):
         elif rv >= 30:
             why3.append(f"レビュー{it.get('reviews')}")
         for f in facts + pts:  # 11/29：同じ理由が①②に重なっていたので、足しながら重複を除く
-            if f and '送料無料' not in f and f not in nm and f not in why3:
-                why3.append(f)
+            if f and '送料無料' not in f and f not in nm and not any(f in w or w in f for w in why3):
+                why3.append(f)  # 12/10 京：「レビュー53件」と「★4.75・レビュー53件」のような含み合う重複も除く（含む方に置き換え）
+            elif f and any(w in f and w != f for w in why3) and '送料無料' not in f and f not in nm:
+                why3 = [f if (w in f) else w for w in why3]
         why3 = why3[:3]
         rp = str(it.get('real_price') or '').strip()  # 実額＝実際に使えるクーポンだけを引いた支払額（楓・京が確かめて商品データに入れたものだけ）
         rnote = str(it.get('real_note') or '').strip()
