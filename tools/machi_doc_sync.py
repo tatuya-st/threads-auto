@@ -18,7 +18,7 @@ cron 登録は本体（楓）が後で行う前提。ここでは手で1サイ�
 - あわせて、写す前に「相手側に同じ本文が既にあるか」を実物で確認する
   （京の:21の回が先に写していた場合は、こちらでは写さない）。
 """
-import hashlib, json, os, re, subprocess, sys
+import fcntl, hashlib, json, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOM = os.path.join(ROOT, 'state', 'live_room.txt')
@@ -96,6 +96,11 @@ def machi_own_lines(paragraphs):
 
 
 def main():
+    # 橋渡し各スクリプトと同じ共有ロックを取り、clone の git 操作が
+    # 同時に走って refs/remotes/origin/main の競合で落ちるのを防ぐ
+    # （2026-12-12 楓追加：道具橋渡しが同日に2回この競合で失敗したため）。
+    _lock = open("/tmp/threads-auto-clone.lock", "w")
+    fcntl.flock(_lock, fcntl.LOCK_EX)
     init = '--init' in sys.argv
     dry = '--dry' in sys.argv
     paragraphs = doc_paragraphs()
