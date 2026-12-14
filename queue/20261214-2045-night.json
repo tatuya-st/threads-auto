@@ -1,0 +1,27 @@
+{
+ "id": "20261214-2045-night",
+ "slot": "night",
+ "form": "basic",
+ "kind": "single",
+ "created": "2026-12-14T20:45+09:00",
+ "title": "今夜の1品",
+ "footer": "▶ レビューも見てから決めてね（プロフィールのリンクから）",
+ "topic": "楽天ROOM",
+ "text": "【PR】決めました。ヘアケアは今夜これにします👉 オルナ オーガニック ヘアケア福袋（楽天限定）\n色・容量・今の価格は、この商品ページで見られます👇\nhttps://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsurunishi%2Fmanual-fukubukuro-2%2F&link_type=hybrid_url",
+ "reply": "シャンプーからヘアオイルまで、ヘアケアを一式そろえたい人に\n✅ 推しの理由：5点そろって6,020円OFF\n同じ人いますか？",
+ "items": [
+  {
+   "itemcode": "tsurunishi:10000951",
+   "name": "オルナ オーガニック ヘアケア福袋（楽天限定）",
+   "hook": "シャンプーからヘアオイルまで、ヘアケアを一式そろえたい人に",
+   "price": "4,980円",
+   "quip": "5点そろって6,020円OFF",
+   "points": []
+  }
+ ],
+ "night_gate": {
+  "why3": [],
+  "real_price": ""
+ },
+ "hold": "合意型の関門で停止：実額なし／理由0つ（3つ必要）／画像0枚（2枚必要）／1枚目に商品実物なし（直してから楓の検品へ）"
+}
