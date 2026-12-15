@@ -15,9 +15,9 @@
 | Tips価格 | 500円 | price.txt（プライスファーストで決定） |
 
 ## 画像・動画の寸法
-- note/eyecatch.jpg：1080x1350（4:5、文字帯は下部・顔に重ねていない・下端の切れなし）
+- note/eyecatch.jpg：1280x670（2026-12-16朝、正本形で作り直し差し替え済み。左右2カット・吹き出し・バッジ・価格帯・端の見切れなし）
 - tips/eyecatch.jpg：1080x1350（4:5）
-- facebook/image.jpg：1080x1350（4:5、手で塗る場面の寄り）
+- facebook/image.jpg：1080x1350（2026-12-16朝、正本形で作り直し差し替え済み。上=主カット／下=スポイトで手に出す使用場面の複合、吹き出し・バッジ・価格帯あり）
 - threads/photo.jpg：1080x1350（4:5）
 - reel-shorts/reel-medicube.mp4：720x1280・24fps・10秒・音声あり・テロップ焼き込み済み（Shortsは同一マスターを shorts-medicube.mp4 として実物側に配置）
 - reel-shorts/cover.jpg：720x1280
@@ -145,3 +145,9 @@ https://item.rakuten.co.jp/apr-japan/pdrnpinkserum/
 ## 担当（6人制）
 実施＝楓（制作・本パック）／数字＝静主任／規格＝町係長／文面＝京課長／最終＝雫補佐／外の目＝凛
 調査の記録は research-2026-12-15.md を参照。
+
+
+## 2026-12-16朝 画像作り直し（再検品依頼）
+- facebook/image.jpg と note/eyecatch.jpg を正本形（完全基準108項）で作り直し、差し替え済み。生成はNano Banana 3（実物パッケージ参照つき）、ラベルは「medicube / PDRN PINK PEPTIDE SERUM」判読可。
+- 画像内の数字：2,800円（12/14楽天表示）・送料無料・★4.56・914件・30mL。販売：medicube公式楽天市場店。
+- 旧画像への判定は無効として、画像分は再検品をお願いします。文面・リンクは fix/ の確定分のまま変更なし。
