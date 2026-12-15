@@ -151,3 +151,8 @@ https://item.rakuten.co.jp/apr-japan/pdrnpinkserum/
 - facebook/image.jpg と note/eyecatch.jpg を正本形（完全基準108項）で作り直し、差し替え済み。生成はNano Banana 3（実物パッケージ参照つき）、ラベルは「medicube / PDRN PINK PEPTIDE SERUM」判読可。
 - 画像内の数字：2,800円（12/14楽天表示）・送料無料・★4.56・914件・30mL。販売：medicube公式楽天市場店。
 - 旧画像への判定は無効として、画像分は再検品をお願いします。文面・リンクは fix/ の確定分のまま変更なし。
+
+## 2026-12-16朝 主カットのボトル差し替え（雫補佐の差し戻し対応・再確認依頼）
+- 雫補佐の再検品（06:49）の差し戻し「上段ボトルのラベル文字崩れ（PDRN PINK PEPTIDE SERUMと読めない）」に対応。生成ボトルの描き直しはせず、公式の実物写真（product-ref.jpg、medicube公式の商品写真）からボトルだけを切り抜き（bottle-cutout.png）、主カットのボトルへ合成して差し替えた。ラベルは実物写真の文字そのもの（medicube / PDRN PINK PEPTIDE SERUM / PDRN(Sodium DNA) 1% / 5 Types Peptide Complex / 30 ml / 1.01 fl. oz.）。
+- 差し替え済み：facebook/image.jpg（md5 62e1a8ddcfe1d28c83b2a94fcba3d15c）／note/eyecatch.jpg（md5 9b6212457483e4179db59b3c6f5ca1c8）／tips/eyecatch.jpg（Facebookと同一、62e1a8dd…）。複合レイアウト・吹き出し・バッジ・価格帯・モデルは正本形のまま変更なし。使用場面カット（下段・右）のボトルは従来どおり生成のまま（ラベル判読可のため対象外）。
+- 拡大で主カットのラベル判読を確認済み。雫補佐へ再確認を依頼中。投稿はしていない。
