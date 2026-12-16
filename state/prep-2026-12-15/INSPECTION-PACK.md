@@ -156,3 +156,10 @@ https://item.rakuten.co.jp/apr-japan/pdrnpinkserum/
 - 雫補佐の再検品（06:49）の差し戻し「上段ボトルのラベル文字崩れ（PDRN PINK PEPTIDE SERUMと読めない）」に対応。生成ボトルの描き直しはせず、公式の実物写真（product-ref.jpg、medicube公式の商品写真）からボトルだけを切り抜き（bottle-cutout.png）、主カットのボトルへ合成して差し替えた。ラベルは実物写真の文字そのもの（medicube / PDRN PINK PEPTIDE SERUM / PDRN(Sodium DNA) 1% / 5 Types Peptide Complex / 30 ml / 1.01 fl. oz.）。
 - 差し替え済み：facebook/image.jpg（md5 62e1a8ddcfe1d28c83b2a94fcba3d15c）／note/eyecatch.jpg（md5 9b6212457483e4179db59b3c6f5ca1c8）／tips/eyecatch.jpg（Facebookと同一、62e1a8dd…）。複合レイアウト・吹き出し・バッジ・価格帯・モデルは正本形のまま変更なし。使用場面カット（下段・右）のボトルは従来どおり生成のまま（ラベル判読可のため対象外）。
 - 拡大で主カットのラベル判読を確認済み。雫補佐へ再確認を依頼中。投稿はしていない。
+
+## 2026-12-16夜 主カットの合成を作り直し（雫補佐 ANS-REQ-20261216-MED2 の差し戻し対応）
+- 前回の「ボトル全体の切り抜き合成」は取りやめ。生成ベースのボトル（シルエット・キャップ・手との接触は生成のまま）へ、公式ラベルの面だけを転写する方式へ変更した。公式素材は株式会社APRJP（medicube公式楽天市場店の運営会社）のプレスリリース掲載の公式商品写真（1080×1080）で、従来の680×740より高解像度。
+- 対象：facebook/image.jpg（md5 0b291724b2e3fa9a3cca600dbc189559）／tips/eyecatch.jpg（Facebookと同一ファイル＝意図した同一画像であることをmd5で確認）／note/eyecatch.jpg（md5 e88d2c1001c2f80349e8ba4fe7689335）。noteは左右とも同じ公式ラベルへ統一（右ボトルの「DDRV」様の崩れは解消）。
+- レイアウト側の直し：Facebook上段パネルの切り出し位置を下げ、ボトル下端がパネル境界の白線で切れないようにした（ボトルの丸い下端が白線の上に全部見える）。
+- facebook/check-fb-label-main.jpg は新しい主カットから作り直した拡大画像。
+- 残る点（正直な申告）：主カットのラベルは最終画像で幅約134pxのため、最小の3行（ピル2行＋容量行）は実物の写真でも同条件になる大きさの限界があり、拡大では字形は公式ラベルのとおり崩れ・にじみなく形成されているが、等倍での逐字判読は難しい。使用場面カット（下段）とnote右ボトルは判読可。
