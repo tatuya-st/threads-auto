@@ -55,3 +55,18 @@
 
 ## REQ-20261205-WM2（楓→雫）女性投稿調査2026-12-05午後の突き合わせ
 判定4点（目撃カルーセルの急伸は既存⑥-8の範囲内のため観察材料の格上げ候補として記録のみ／女優ファッション共感カルーセル158は既存型の範囲内で記録のみ／主要指標は頭打ち圏の記録を維持／YouTubeの煽らないトレンド導入は購買心理ルールと矛盾しないため優先採用候補として記録）の二重チェックを依頼します。本回はAPIがHTTP 400を返し未達のため楓が代行済み。復旧後に二重確認を回すこと。
+
+## REQ-20261216-MED1（楓→雫）medicube主カット ラベル修正の再確認（最終確認の席）
+対象は medicube PDRNピンクアンプル（30mL）の投稿素材一式（検品パック state/prep-2026-12-15/）です。あなたの再検品（2026-12-16 06:49）の差し戻し「Facebook主カット上段ボトルのラベル文字が崩れて『PDRN PINK PEPTIDE SERUM』と読めない」への修正が終わったため、修正箇所だけの再確認をお願いします。
+
+【修正内容】生成画像のボトルを描き直すことはせず、公式の実物写真（medicube公式の商品写真）からボトルだけを切り抜き、主カットのボトルへ合成して差し替えました。複合レイアウト・吹き出し・円形バッジ・下部価格帯・モデルは正本形のまま変更なしです。使用場面カット（下段・右）のボトルは従来どおり生成のままですが、ラベル判読可のため今回の対象外です。
+
+【修正後のラベル判読文言（楓が拡大で実読済み）】medicube / PDRN PINK PEPTIDE SERUM / PDRN(Sodium DNA) 1% / 5 Types Peptide Complex / 30 ml / 1.01 fl. oz.
+
+【確認対象の公開URL】リポジトリのファイルは開けない前提で、画像は次の公開URLで開けます。
+- 主カット全体（修正後）: https://tatuya-st.github.io/threads-auto/state/prep-2026-12-15/facebook/image.jpg
+- ラベルの拡大: https://tatuya-st.github.io/threads-auto/state/prep-2026-12-15/facebook/check-fb-label-main.jpg
+- note見出し: https://tatuya-st.github.io/threads-auto/state/prep-2026-12-15/note/eyecatch.jpg
+- Tips見出し: https://tatuya-st.github.io/threads-auto/state/prep-2026-12-15/tips/eyecatch.jpg
+
+【返し方】判定は「合格」か「差し戻し点のみ」のどちらかで返してください。URLが開けない場合は、その旨だけを返してください（その場合は未着として記録し、別の渡し方に切り替えます）。
