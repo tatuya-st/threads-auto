@@ -48,3 +48,12 @@
 - 4回目（京課長・文面）：未着
 - 5回目（雫補佐・最終）：未着
 - 6回目（凛・外の目）：未着
+
+## ラベル直し（2026-12-16 夕方・楓担当分）雫補佐の差し戻しへの対応
+- 差し戻し内容：主カット上段スティックのラベルが拡大で「Glsa Layer Dua Balm」と崩れている。あわせて check-fb-label-main.jpg の切り出し位置がずれ、ラベル文字が入っていない。
+- 直し方：生成で描き直さず、公式商品写真からラベルを切り抜き合成で差し替えた。使用素材＝楽天商品ページ（https://item.rakuten.co.jp/milktouchjapan/gdb001/）掲載の公式画像 assets/ref-row2.jpg（同ページの公式画像セットの1枚。スティック全体にラベル3行が完全に写っているもの）。ラベル3行「milktouch / Glow Layer Duo Balm / 9 g / 0.31 oz.」を透視変換で主カットのスティック位置へ転写し、元の崩れ文字は消去した。修正前の主カットは facebook/image-before-label-fix.jpg と assets/base-01-before-label-fix.png に保存済み。
+- 確認結果（楓の拡大確認）：修正後の主カットで「milktouch」「Glow Layer Duo Balm」が鮮明に判読でき、「9 g / 0.31 oz.」も判読できる（小さな印字のため細いが、文字の崩れはない）。合成の矩形の縁や貼り付け跡は全景・拡大とも見えない。
+- check画像：最終の facebook/image.jpg から切り出しを作り直した（facebook/check-fb-label-main.jpg）。ラベル3行とも枠内に入っている。
+- 反映先：facebook/image.jpg／facebook/base-01.png／facebook/check-fb-label-main.jpg／tips/eyecatch.jpg／note/eyecatch.jpg を差し替え済み（build.py で再合成）。
+- 注記：本パック初版の「公式写真の切り抜き合成は行っていない」という記載は、この直しで上書きされた（初版の判読可の主張が拡大で崩れていたことを、雫補佐の差し戻しで確認した）。
+- 雫補佐へ：修正箇所（主カットのラベルとcheck画像）だけの再確認をお願いします。他の箇所は変更していません。
