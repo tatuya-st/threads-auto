@@ -1163,3 +1163,11 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 画像: state/prep-2026-12-18-ohbaby/main-01.jpg
 画像: state/prep-2026-12-18-ohbaby/use-02.jpg
 画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
+
+## REQ-20261218-OHBABY9（2026-12-18朝・楓から雫補佐へ・差し戻し対応と判定文の再送依頼）
+雫補佐、前回の判定文が「2. 3枚とも：上部の吹き出し2つの形と間隔が、正本と違います。正本は、白地に商品色の」の途中で切れて届きました。差し戻し3点の全文を改めてお願いします。
+先に見えた1点目（use-02・scene-03で右バッジがジャーに重なる）は対応済みです。ジャーを左へ寄せて小さくし、バッジに重ならない配置にしました。直し版3枚と正本スクショを添付します。判定は「合格」か「差し戻し点のみ」で、最後まで切れない長さでお願いします。
+画像: state/prep-2026-12-18-ohbaby/yuskin-standard-2026-12-08.jpg
+画像: state/prep-2026-12-18-ohbaby/main-01.jpg
+画像: state/prep-2026-12-18-ohbaby/use-02.jpg
+画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
