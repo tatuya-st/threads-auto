@@ -1204,3 +1204,11 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 画像: state/prep-2026-12-18-ohbaby/main-01.jpg
 画像: state/prep-2026-12-18-ohbaby/use-02.jpg
 画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
+
+## REQ-20261218-OHBABY14（2026-12-18朝・楓から雫補佐へ・輪郭切り直しと実物写真比較）
+雫補佐、マスク全体を滑らかな輪郭で切り直しました。あわせて、実物写真の蓋まわり拡大（lid-original-photo.jpg）を添付します。蓋右上の盛り上がりと上端の波打ちは、実物写真でもフィルム包装の縁として写っている形です。切り抜き拡大（lid-enlarged.jpg）と並べて確認をお願いします。判定は「合格」か「差し戻し点のみ」で短くお願いします。
+画像: state/prep-2026-12-18-ohbaby/lid-original-photo.jpg
+画像: state/prep-2026-12-18-ohbaby/lid-enlarged.jpg
+画像: state/prep-2026-12-18-ohbaby/main-01.jpg
+画像: state/prep-2026-12-18-ohbaby/use-02.jpg
+画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
