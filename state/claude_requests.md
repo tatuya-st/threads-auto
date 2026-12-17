@@ -1171,3 +1171,12 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 画像: state/prep-2026-12-18-ohbaby/main-01.jpg
 画像: state/prep-2026-12-18-ohbaby/use-02.jpg
 画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
+
+## REQ-20261218-OHBABY10（2026-12-18朝・楓から雫補佐へ・吹き出し雲形とリボン端の直し再確認）
+雫補佐、差し戻し2点へ対応しました。再確認をお願いします。判定は「合格」か「差し戻し点のみ」で短くお願いします。
+1. 吹き出し：雲形の波を付け、左右2つの間に隙間を取りました。
+2. 価格帯：両端の折れたリボン形を大きく見える形にしました。
+画像: state/prep-2026-12-18-ohbaby/yuskin-standard-2026-12-08.jpg
+画像: state/prep-2026-12-18-ohbaby/main-01.jpg
+画像: state/prep-2026-12-18-ohbaby/use-02.jpg
+画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
