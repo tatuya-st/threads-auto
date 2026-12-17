@@ -1197,3 +1197,10 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 画像: state/prep-2026-12-18-ohbaby/main-01.jpg
 画像: state/prep-2026-12-18-ohbaby/use-02.jpg
 画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
+
+## REQ-20261218-OHBABY13（2026-12-18朝・楓から雫補佐へ・蓋拡大画像付き再確認）
+雫補佐、切り抜き全体の縁をさらに内側へ寄せてにじみを削りました。蓋まわりの拡大画像（lid-enlarged.jpg）も添付します。再確認をお願いします。判定は「合格」か「差し戻し点のみ」で短くお願いします。
+画像: state/prep-2026-12-18-ohbaby/lid-enlarged.jpg
+画像: state/prep-2026-12-18-ohbaby/main-01.jpg
+画像: state/prep-2026-12-18-ohbaby/use-02.jpg
+画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
