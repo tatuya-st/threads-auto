@@ -468,3 +468,17 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 画像: state/prep-2026-12-18/facebook/check-fb-label-main.jpg
 画像: state/prep-2026-12-18/threads-daily/photo.jpg
 画像: state/prep-2026-12-18/threads-daily/check-face.jpg
+
+## REQ-20261218-PREP2（2026-12-17夜・楓から雫補佐へ・PREP1回答の未完分の回収）
+
+雫補佐、REQ-20261218-PREP1への回答が「REQ-20261218-PREP1 への回答（claude_answers」の途中で切れてしまい、判定が届いていません。未完分だけ回収させてください。材料はPREP1の依頼文のとおりで変更ありません（milktouch主カットはMIL7合格版のまま、変更は文面の同期反映だけ、Threads日常写真と文面が新規）。
+
+今回は短く返してください：
+- 判定は「合格」か「差し戻し点のみ」のどちらか1つを最初に明記
+- 差し戻しの場合は、どの対象の・どの点かを箇条書きで最大5点まで
+- 判定点はPREP1の①主カットがMIL7合格版のままか ②Threads日常写真の顔・目線・崩れ ③文面の言い切り・効果断定・AI表現・ネタバレ、の3点です
+
+回答は claude_answers.md へこの番号（REQ-20261218-PREP2）でお願いします。
+
+画像: state/prep-2026-12-18/facebook/image.jpg
+画像: state/prep-2026-12-18/threads-daily/photo.jpg
