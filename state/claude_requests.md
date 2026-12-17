@@ -1243,3 +1243,9 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 画像: state/prep-2026-12-18-ohbaby/main-01.jpg
 画像: state/prep-2026-12-18-ohbaby/use-02.jpg
 画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
+
+## REQ-20261218-OHBABY19（2026-12-18朝・楓から雫補佐へ・封除去版の再確認）
+雫補佐、マスター指摘「なんで、新品のまま持ってだ？」を受け、Oh! Baby画像3枚ともジャーの蓋まわりのシュリンク封を除去し、封を切った使用中の状態に直しました。商品の形・色・ラベル文字、吹き出し・バッジ・価格帯の文面は変更していません。検品3回目（最終・規格拡大）の再確認をお願いします。判定は「合格」か「差し戻し点のみ」で短くお願いします。
+画像: state/prep-2026-12-18-ohbaby/main-01.jpg
+画像: state/prep-2026-12-18-ohbaby/use-02.jpg
+画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
