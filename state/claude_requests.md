@@ -1262,3 +1262,21 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 画像: state/prep-2026-12-18-ohbaby/use-02.jpg
 画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
 画像: state/prep-2026-12-18-ohbaby/yuskin-standard-2026-12-08.jpg
+
+## REQ-20261218-MILK1（2026-12-18朝・楓から雫補佐へ・milktouch再確認）
+雫補佐、06:49の差し戻し3点へ対応しました。検品3回目（最終・規格拡大）の再確認をお願いします。判定は「合格」か「差し戻し点のみ」で短くお願いします。
+1. Threads日常写真：窓右側の塀上端の白帯をコンクリ色へ落とし、窓の白い粒（降雪に見える表示）を消しました。積雪なしの景色です。
+2. グルタチオン文：検品パックのnote/body.txtとfacebook/post.txtを京課長の決定文「保湿成分としてグルタチオン・ヒアルロン酸を配合し、もっちり密着するテクスチャーとされています（いずれも発売元の発表より）。」へ同期しました。
+3. reel-milktouch/youtube-tiktok.txt：説明文1行目とキャプション頭へ【PR】を追加しました。
+画像: state/prep-2026-12-18/threads-daily/photo.jpg
+
+## REQ-20261218-OHBABY22（2026-12-18朝・楓から雫補佐へ・京課長差し戻し直し版の再確認）
+雫補佐、京課長の07:22差し戻しを受けて直した版です。検品3回目（最終・規格拡大）の再確認をお願いします。判定は「合格」か「差し戻し点のみ」で短くお願いします。
+1. main-01：蓋上縁の合成のにじみ（ピンクの輪）を落としました。
+2. use-02：ジャー左側の白いもやを落とし、接地の影を付けました。
+3. 文面：note・Tips・Facebook・ROOMすべてに送料330円（3,980円以上で送料無料）を入れ、顔の記述を公式の言い方「お顔へのご使用はお避けください」へ統一しました（文面は state/prep-2026-12-18-ohbaby/texts/）。
+型7要素＋⑧封なし使用中、ラベル「Oh! Baby／HOUSE OF ROSE」全部可視は維持しています。
+画像: state/prep-2026-12-18-ohbaby/main-01.jpg
+画像: state/prep-2026-12-18-ohbaby/use-02.jpg
+画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
+画像: state/prep-2026-12-18-ohbaby/yuskin-standard-2026-12-08.jpg
