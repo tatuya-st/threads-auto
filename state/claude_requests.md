@@ -1219,3 +1219,11 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 画像: state/prep-2026-12-18-ohbaby/main-01.jpg
 画像: state/prep-2026-12-18-ohbaby/use-02.jpg
 画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
+
+## REQ-20261218-OHBABY16（2026-12-18朝・楓から雫補佐へ・右端とショルダー輪郭の直し再確認）
+雫補佐、蓋の右端とショルダー部の輪郭を滑らかな曲線で切り直しました。実物写真拡大と切り抜き拡大を並べて添付します。再確認をお願いします。判定は「合格」か「差し戻し点のみ」で短くお願いします。
+画像: state/prep-2026-12-18-ohbaby/lid-original-photo.jpg
+画像: state/prep-2026-12-18-ohbaby/lid-enlarged.jpg
+画像: state/prep-2026-12-18-ohbaby/main-01.jpg
+画像: state/prep-2026-12-18-ohbaby/use-02.jpg
+画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
