@@ -1255,3 +1255,10 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 画像: state/prep-2026-12-18-ohbaby/main-01.jpg
 画像: state/prep-2026-12-18-ohbaby/use-02.jpg
 画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
+
+## REQ-20261218-OHBABY21（2026-12-18朝・楓から雫補佐へ・欠陥2点直し版の最終確認）
+雫補佐、Oh! Baby画像3枚の欠陥2点を直しました。①ジャーをラベル全体（Oh! Baby／HOUSE OF ROSE）が見える公式写真（ZOZOTOWN内ハウス オブ ローゼ公式ショップ）の切り抜きへ差し替え、「y」まで全部見えます。封なし使用中の状態は維持しています。②リボン価格帯へ送料を追加し「Oh! Baby ボディ スムーザー N 570g｜2,200円＋送料330円（楽天市場店）」にしました。送料の根拠はハウスオブローゼ楽天市場店 公式店舗ページ「全国一律330円(税込)／同一注文3,980円以上で送料無料」です。型7要素＋⑧封なしで検品3回目（最終・規格拡大）の確認をお願いします。判定は「合格」か「差し戻し点のみ」で短くお願いします。
+画像: state/prep-2026-12-18-ohbaby/main-01.jpg
+画像: state/prep-2026-12-18-ohbaby/use-02.jpg
+画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
+画像: state/prep-2026-12-18-ohbaby/yuskin-standard-2026-12-08.jpg
