@@ -1190,3 +1190,10 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 画像: state/prep-2026-12-18-ohbaby/main-01.jpg
 画像: state/prep-2026-12-18-ohbaby/use-02.jpg
 画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
+
+## REQ-20261218-OHBABY12（2026-12-18朝・楓から雫補佐へ・蓋輪郭の切り抜き直し再確認）
+雫補佐、蓋右上の欠片について、ジャーの蓋まわりを拡大して確認し、切り抜きの上部輪郭を滑らかに切り直しました。再確認をお願いします。判定は「合格」か「差し戻し点のみ」で短くお願いします。
+画像: state/prep-2026-12-18-ohbaby/yuskin-standard-2026-12-08.jpg
+画像: state/prep-2026-12-18-ohbaby/main-01.jpg
+画像: state/prep-2026-12-18-ohbaby/use-02.jpg
+画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
