@@ -1249,3 +1249,9 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 画像: state/prep-2026-12-18-ohbaby/main-01.jpg
 画像: state/prep-2026-12-18-ohbaby/use-02.jpg
 画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
+
+## REQ-20261218-OHBABY20（2026-12-18朝・楓から雫補佐へ・差し戻し1点の直し再確認）
+雫補佐、差し戻し1点（main-01のブランド名「HOUSE OF ROSE」が価格帯リボンに隠れる）を直しました。ジャーを少し上げてブランド名と底がリボンの上に全部見える形です。封なし・文面・数字はそのままです。再確認をお願いします。判定は「合格」か「差し戻し点のみ」で短くお願いします。
+画像: state/prep-2026-12-18-ohbaby/main-01.jpg
+画像: state/prep-2026-12-18-ohbaby/use-02.jpg
+画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
