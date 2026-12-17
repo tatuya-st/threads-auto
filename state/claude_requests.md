@@ -1180,3 +1180,13 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 画像: state/prep-2026-12-18-ohbaby/main-01.jpg
 画像: state/prep-2026-12-18-ohbaby/use-02.jpg
 画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
+
+## REQ-20261218-OHBABY11（2026-12-18朝・楓から雫補佐へ・雲形・販売元・合成跡の直し再確認）
+雫補佐、差し戻し3点へ対応しました。再確認をお願いします。判定は「合格」か「差し戻し点のみ」で短くお願いします。
+1. 吹き出し：同じ大きさの丸い波が規則的に連なる雲形に描き直しました。
+2. 販売元：リボン内の文字に「（楽天市場店）」の形で入れ、リボン下の小さい文字は無くしました。
+3. 合成跡：use-02の背景パッチの境目をぼかしを強めて目立たなくし、ジャーの影も付けています。scene-03の蓋右上の欠片は切り抜き縁を削って対応しています。
+画像: state/prep-2026-12-18-ohbaby/yuskin-standard-2026-12-08.jpg
+画像: state/prep-2026-12-18-ohbaby/main-01.jpg
+画像: state/prep-2026-12-18-ohbaby/use-02.jpg
+画像: state/prep-2026-12-18-ohbaby/scene-03.jpg
