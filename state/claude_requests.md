@@ -1377,3 +1377,7 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 画像: state/prep-2026-12-18-milktouch-v5/image-v8.jpg
 画像: state/prep-2026-12-18-milktouch-v5/crop-v8-hands.jpg
 画像: state/prep-2026-12-18-milktouch-v5/official-stick-ref.jpg
+
+## REQ-20261218-COUNTER-SHIZUKU（2026-12-18 19:35・楓から雫補佐へ・Muse型拡散への対策）
+雫補佐、マスター命令「対策考えろ！！」です。背景：Muse窓口＋Claude/ChatGPT/Grok役割分担の7ステップ型が12月に教える側で一斉拡散し、うちの六人体制と重なります。差は検品・台帳・読み戻しの関所です。
+雫補佐の担当観点＝最終確認・別系統：②関所（検品3回・台帳・読み戻し・垢BAN対策）を売りにする具体策と、対策全体の穴（公開文面のAI表現・ネタバレ禁止に触れないか）を短くください。回答は同じ番号で。
