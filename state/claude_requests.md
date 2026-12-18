@@ -1361,3 +1361,8 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 雫補佐、差し戻し1点（スティック右側の明るい縦帯）を、右側の背景を茶色ニットの質感へ置き換えて直しました。再確認をお願いします。判定は「合格」か「差し戻し点のみ」で短くお願いします。
 画像: state/prep-2026-12-18-milktouch-v5/image-v8.jpg
 画像: state/prep-2026-12-18-milktouch-v5/crop-v8-hands.jpg
+
+## REQ-20261218-MILK8D-SHIZUKU（2026-12-18・楓から雫補佐へ・milktouch v8 最終再確認）
+雫補佐、差し戻し1点（置き換え面の左端の直線・薄い縦線・段）を、左端を不規則にぼかしてニットの質感へ馴染ませて直しました。再確認をお願いします。判定は「合格」か「差し戻し点のみ」で短くお願いします。
+画像: state/prep-2026-12-18-milktouch-v5/image-v8.jpg
+画像: state/prep-2026-12-18-milktouch-v5/crop-v8-hands.jpg
