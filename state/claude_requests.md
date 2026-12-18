@@ -1405,3 +1405,9 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 画像: state/prep-2026-12-18-cover-six/six-members-2026-12-18-v5-rin-height.jpg
 画像: state/prep-2026-12-18-cover-six/tips-header-six-2026-12-18-final-v5.jpg
 画像: state/prep-2026-12-18-cover-six/note-header-six-2026-12-18-v5.jpg
+
+## REQ-20261218-COVER6F-SHIZUKU（2026-12-18 21:00・楓から雫補佐へ・凛スカートv6最終確認）
+雫補佐、マスター命令「凛をスカートに変えろ」でv5の右端の凛だけ、ズボンから黒スカート＋黒パンストへ直しました。身長・顔・上半身・他5人・場面は維持、カメラ目線なし。背景3媒体用：Facebook 1640×624／Tips 1500×500（ぼかしなし単色パネル）／note 1920×1006、六人全員入り。規格・拡大確認をお願いします。判定は「合格」か「差し戻し点のみ」で短く。
+画像: state/prep-2026-12-18-cover-six/six-members-2026-12-18-v6-rin-skirt.jpg
+画像: state/prep-2026-12-18-cover-six/tips-header-six-2026-12-18-final-v6.jpg
+画像: state/prep-2026-12-18-cover-six/note-header-six-2026-12-18-v6.jpg
