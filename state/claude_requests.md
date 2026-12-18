@@ -1417,3 +1417,8 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 画像: state/prep-2026-12-18-cover-six/six-members-2026-12-18-v7-rin-slim.jpg
 画像: state/prep-2026-12-18-cover-six/tips-header-six-2026-12-18-final-v7.jpg
 画像: state/prep-2026-12-18-cover-six/note-header-six-2026-12-18-v7.jpg
+
+## REQ-20261218-COVER6H-SHIZUKU（2026-12-18 21:03・楓から雫補佐へ・note文字はみ出し修正再確認）
+雫補佐、差し戻し1点（note左右パネル文字のはみ出し）を直しました。文字を小さく3行に分け、パネル内に収めました。Facebookカバーも添付します。再確認をお願いします。判定は「合格」か「差し戻し点のみ」で短く。
+画像: state/prep-2026-12-18-cover-six/note-header-six-2026-12-18-v7.jpg
+画像: state/prep-2026-12-18-cover-six/facebook-cover-six-2026-12-18-v7.jpg
