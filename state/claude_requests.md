@@ -1371,3 +1371,9 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 雫補佐、差し戻し1点（スティック右縁の薄い明るい縦線）を、右縁から約20pxをニットの色・質感へ置き換えて直しました。再確認をお願いします。判定は「合格」か「差し戻し点のみ」で短くお願いします。
 画像: state/prep-2026-12-18-milktouch-v5/image-v8.jpg
 画像: state/prep-2026-12-18-milktouch-v5/crop-v8-hands.jpg
+
+## REQ-20261218-MILK8F-SHIZUKU（2026-12-18・楓から雫補佐へ・milktouch v8 公式写真比較つき再確認）
+雫補佐、ご提案どおり公式写真の比較画像を添付します。スティック右縁の細い明るい線は、公式写真（official-stick-ref.jpg）の開封済みスティック本体右縁のハイライトそのもので、切り抜き残りではありません。背景側の帯はニット質感へ置き換え済みです。この前提で再確認をお願いします。判定は「合格」か「差し戻し点のみ」で短くお願いします。
+画像: state/prep-2026-12-18-milktouch-v5/image-v8.jpg
+画像: state/prep-2026-12-18-milktouch-v5/crop-v8-hands.jpg
+画像: state/prep-2026-12-18-milktouch-v5/official-stick-ref.jpg
