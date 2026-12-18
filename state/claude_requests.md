@@ -1411,3 +1411,9 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 画像: state/prep-2026-12-18-cover-six/six-members-2026-12-18-v6-rin-skirt.jpg
 画像: state/prep-2026-12-18-cover-six/tips-header-six-2026-12-18-final-v6.jpg
 画像: state/prep-2026-12-18-cover-six/note-header-six-2026-12-18-v6.jpg
+
+## REQ-20261218-COVER6G-SHIZUKU（2026-12-18 21:01・楓から雫補佐へ・凛スリムv7最終確認）
+雫補佐、マスター指摘「v6で凛がずんぐりむっくり」で、右端の凛をスリムで自然な体型へ直しました。黒スカート＋黒パンスト、背は他の立っている人と揃え、顔・他5人・場面維持、カメラ目線なし。背景3媒体用：Facebook 1640×624／Tips 1500×500（ぼかしなし単色パネル）／note 1920×1006、六人全員入り。規格・拡大確認をお願いします。判定は「合格」か「差し戻し点のみ」で短く。
+画像: state/prep-2026-12-18-cover-six/six-members-2026-12-18-v7-rin-slim.jpg
+画像: state/prep-2026-12-18-cover-six/tips-header-six-2026-12-18-final-v7.jpg
+画像: state/prep-2026-12-18-cover-six/note-header-six-2026-12-18-v7.jpg
