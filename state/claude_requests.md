@@ -1331,3 +1331,9 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 画像: state/prep-2026-12-18-milktouch-v5/image-v5.jpg
 画像: state/prep-2026-12-18-milktouch-v5/crop-product-hands.jpg
 画像: state/prep-2026-12-18-milktouch-v5/yuskin-standard-2026-12-08.jpg
+
+## REQ-20261218-MILK6-SHIZUKU（2026-12-18・楓から雫補佐へ・milktouch差し替え画像v6 差し戻し2点の再確認）
+雫補佐、REQ-20261218-MILK5-SHIZUKUの差し戻し2点を直したv6の再確認をお願いします。判定は「合格」か「差し戻し点のみ」で短くお願いします。
+直し：①スティック下端を底の丸みに沿って切り直し、上下の指の間に底の丸みが見える形にしました。②指はスティックの前に不透明に重ね、半透明の重なりと切り抜きの縁に見える境目を消しました。手元以外（モデル・吹き出し2・バッジ2・価格帯・ラベル）はv5のままです。
+画像: state/prep-2026-12-18-milktouch-v5/image-v6.jpg
+画像: state/prep-2026-12-18-milktouch-v5/crop-v6-hands.jpg
