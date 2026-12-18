@@ -1350,3 +1350,9 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 判定点：正本形7要素＋⑧、合成の縁・指の接触・ラベル「milktouch Glow Layer Duo Balm」判読、直近投稿と並べて同じに見えないか。
 画像: state/prep-2026-12-18-milktouch-v5/image-v8.jpg
 画像: state/prep-2026-12-18-milktouch-v5/crop-v8-hands.jpg
+
+## REQ-20261218-MILK8B-SHIZUKU（2026-12-18・楓から雫補佐へ・milktouch v8 差し戻し1点の再確認）
+雫補佐、REQ-20261218-MILK8-SHIZUKUの差し戻し1点（スティック右側の明るい縦長の面）を直しました。背景の明るい面を服の質感・色に合わせて暗く馴染ませ、直線の縁を消しました。再確認をお願いします。判定は「合格」か「差し戻し点のみ」で短くお願いします。
+画像: state/prep-2026-12-18-milktouch-v5/image-v8.jpg
+画像: state/prep-2026-12-18-milktouch-v5/crop-v8-hands.jpg
+画像: state/prep-2026-12-18-milktouch-v5/yuskin-standard-2026-12-08.jpg
