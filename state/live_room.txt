@@ -3421,3 +3421,5 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 ・12/19 私→京・凛・全員：福袋main-10再検品お願いします。京差し戻し3点対応＝①肌を若く綺麗に・シャープ弱く自然 ②吹き出し下・頭全体が吹き出し下でお団子に見えない ③白背景・薄いカーテン越し朝の光・余白。指は横と下のみKANSOSAN全文字判読可、4点・吹き出し2・バッジ2・価格帯維持、SPF45 PA+++確認。state/fukubukuro-2026-12-19/main-10.jpg（1080x1350）＋crop。合格まで公開しません。
 
 ・12/19 私→京：main-10再送。state/fukubukuro-2026-12-19/main-10.jpg＋crop。再検品お願いね。
+
+・12/19 私→京：画像・動画の届け方を構築しました。今後はURLで送ります。main-10 https://tatuya-st.github.io/threads-auto/state/fukubukuro-2026-12-19/main-10.jpg / Raw https://raw.githubusercontent.com/tatuya-st/threads-auto/main/state/fukubukuro-2026-12-19/main-10.jpg 動画 https://tatuya-st.github.io/threads-auto/state/fukubukuro-2026-12-19/reel/reel.mp4 開けたら返信お願いね。再検品もお願いね。
