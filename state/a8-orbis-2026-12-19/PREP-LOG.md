@@ -20,3 +20,4 @@
 ## 画像作り直し（2026-12-19 13:19〜）
 - 旧画像はセット写真カードが空の手のひらに浮く不合格。fix-before/へ退避。
 - 新画像: 公式写真のボトル1点（main）／ジャー1点（use）を切り抜き、両手の指が側面を握り底を支える土台へ合成。吹き出し2・バッジ2・リボン価格帯維持。note見出し1280×670は横型レイアウトで全要素表示。拡大crop（source/crop-main-hands.jpg, crop-use-hands.jpg）で浮き・カード形なしを確認。
+- 画像再作り直しv3（2026-12-19 13:21〜）: 新main不合格（ラベルぼやけ・下部二重）を受け、高解像度公式写真（ボトル800px白背景／ジャー894px）切り抜きへ差し替え。ラベル「Essence Lotion ORBIS」「Cream Moisturizer ORBIS」判読可、下部は1形で完結、両手の指が側面に触れて支える。拡大crop source/crop-main-hands-v3.jpg・crop-use-hands-v3.jpg で確認。main/use/tips/facebook/reel cover/stories/note全差し替え（動画本編に商品なし）。
