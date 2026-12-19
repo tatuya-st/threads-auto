@@ -22,3 +22,9 @@
 - 新画像: 公式写真のボトル1点（main）／ジャー1点（use）を切り抜き、両手の指が側面を握り底を支える土台へ合成。吹き出し2・バッジ2・リボン価格帯維持。note見出し1280×670は横型レイアウトで全要素表示。拡大crop（source/crop-main-hands.jpg, crop-use-hands.jpg）で浮き・カード形なしを確認。
 - 画像再作り直しv3（2026-12-19 13:21〜）: 新main不合格（ラベルぼやけ・下部二重）を受け、高解像度公式写真（ボトル800px白背景／ジャー894px）切り抜きへ差し替え。ラベル「Essence Lotion ORBIS」「Cream Moisturizer ORBIS」判読可、下部は1形で完結、両手の指が側面に触れて支える。拡大crop source/crop-main-hands-v3.jpg・crop-use-hands-v3.jpg で確認。main/use/tips/facebook/reel cover/stories/note全差し替え（動画本編に商品なし）。
 - 画像再々作り直しv4（2026-12-19 13:25〜）: main再々不合格（ボトル大で顔隠れ・旧ボトル残り）を受け、土台を商品を持っていない両手写真へ全面差し替え。main土台=両手で空を握る形、use土台=頬へ塗布+空の手のひら。公式ボトル高さ540px=画面40.0%・下部中央・顔に重ならない、親指が側面に触れて支える、ラベルEssence Lotion判読可。useジャーはCream Moisturizer ORBIS判読可・指先が底を支える。拡大crop source/crop-main-hands-v4.jpg・crop-use-hands-v4.jpg で残像・二重・浮きなしを自分で確認。main/use/tips/facebook/reel cover/stories/note全差し替え（動画本編に商品なし）。
+- 画像v5（2026-12-19 マスター指摘「全画像が商品浮いて見える」対応）: 公式切り抜き貼り付けを廃し、モデルが実際に両手で握る生成写真へ画像編集モデルで統合（指が前面にかかる・接触影・色調統一、白四角枠/境目/残像なし）。mainラベル「Essence Lotion ORBIS」・use「Cream Moisturizer ORBIS」判読可を拡大crop（source/crop-main-hands-v5.jpg・crop-use-hands-v5.jpg）で確認。use吹き出し「朝晩のケアに」へ変更、main/use同一モデル（黒ボブ）。セット内容は公式確認：フォーミングウォッシュ/エッセンスローション/クリームモイスチャライザー（各7日間分）＋ザ リンクルセラム7日間分＋吸水アームバンド＋クレンジングオイル1包。写る2品はセット内品と一致（ただし画像は本品サイズの見え方）。旧v4はfix-before-v5/へ退避。正本ユースキン8要素（顔大・両手下部中央・吹き出し2・バッジ2・リボン価格帯・実物ラベル・型統一・使用場面）照合済み。
+
+## v7 キャップ修正（2026-12-19 15:27 マスター指摘「三枚目キャップおかしくないか？」）
+- main系（main/tips/facebook/reel/note/stories）: キャップ下部の斜め切り込みを水平な円筒形へ修正。土台はv5（実際に握っている生成写真、完全基準109項）、指前面・影あり・枠なし・ラベル「Essence Lotion ORBIS」判読可を維持。拡大crop source/crop-main-cap-v7.jpg でキャップ下端が水平であることを確認。
+- use-02（ジャー）はキャップ対象外のため変更なし。
+- 旧画像は fix-before-v7/ へ退避。state/a8-orbis-2026-12-19/ へ反映、京2回目・雫3回目へ再検品依頼。
