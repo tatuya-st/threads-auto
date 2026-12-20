@@ -1,0 +1,32 @@
+{
+ "id": "20261220-2045-night",
+ "slot": "night",
+ "form": "basic",
+ "kind": "single",
+ "created": "2026-12-20T20:45+09:00",
+ "title": "今夜の1品",
+ "footer": "▶ 見るだけでもどうぞ。プロフィールのリンクから楽天ROOMへ",
+ "topic": "楽天ROOM",
+ "text": "【PR】決めました。クレンジングは今夜これにします👉 manyo ピュアソイビーンクレンジングオイル 200mL\n① 200mL・2,530円\n② 2個5,060円・3個7,590円\n色・容量・今の価格は、この商品ページで見られます👇\nhttps://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmanyo-official%2Fma161%2F&link_type=hybrid_url",
+ "reply": "クレンジングの買い置き、個数で選べるページから\n✅ 推しの理由：200mL・2,530円／2個5,060円\nみんなは？",
+ "items": [
+  {
+   "itemcode": "manyo-official:10000382",
+   "name": "manyo ピュアソイビーンクレンジングオイル 200mL",
+   "hook": "クレンジングオイルを、個数でまとめ買いしたい人に",
+   "price": "2,530円",
+   "quip": "大豆のオイルを個数で",
+   "points": [
+    "200mL"
+   ]
+  }
+ ],
+ "night_gate": {
+  "why3": [
+   "200mL・2,530円",
+   "2個5,060円・3個7,590円"
+  ],
+  "real_price": ""
+ },
+ "hold": "合意型の関門で停止：実額なし／理由2つ（3つ必要）／画像0枚（2枚必要）／1枚目に商品実物なし（直してから楓の検品へ）"
+}
