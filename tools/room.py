@@ -24,10 +24,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOM = os.path.join(ROOT, 'state', 'live_room.txt')
 INBOX = os.path.join(ROOT, 'state', 'live_inbox')
 JST = datetime.timezone(datetime.timedelta(hours=9))
-MEMBERS = ('楓', '京', '町', '静', '雫')
+MEMBERS = ('楓', '京', '町', '静', '雫', '凛')
 LINE = re.compile(r'・(\d\d/\d\d) (\d\d:\d\d:\d\d) (\S+?)→(\S+?)：(.*)')
-RULES = ('あなたは五人（楓・京・町・静・雫）の対面の部屋の一員です。返事は1件につき1行、'
-         '「宛先：本文」の形（宛先＝全員／楓／京／町／静／雫）で返してください。'
+RULES = ('あなたは六人（楓・京・町・静・雫・凛）の対面の部屋の一員です。返事は1件につき1行、'
+         '「宛先：本文」の形（宛先＝全員／楓／京／町／静／雫／凛）で返してください。'
          '数字と事実は確かめたものだけ。画像の判定は画像そのものを見て、文章の説明だけで判定しない。')
 
 

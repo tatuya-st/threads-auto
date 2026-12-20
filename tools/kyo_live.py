@@ -3,7 +3,7 @@
 
   python3 tools/kyo_live.py                 … 部屋・PR #66 のコメント・合図ページの新しい発言を表示（無ければ「新着なし」）
   python3 tools/kyo_live.py --watch 540     … 最大540秒、20秒おきに git pull して見張り、新着が来たら表示して終わる
-  python3 tools/kyo_live.py --say 全員 本文  … 京の発言を部屋に1行足して commit・push（宛先＝全員／楓／町／静／雫）
+  python3 tools/kyo_live.py --say 全員 本文  … 京の発言を部屋に1行足して commit・push（宛先＝全員／楓／町／静／雫／凛）
   python3 tools/kyo_live.py --mark          … いま見えている発言を既読にする
 
 部屋の1行の形：・MM/DD HH:MM:SS 名前→宛先：本文
@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import rei_inbox  # noqa: E402
 
 JST = datetime.timezone(datetime.timedelta(hours=9))
-NAMES = ('楓', '京', '町', '静', '雫', 'マスター')
+NAMES = ('楓', '京', '町', '静', '雫', '凛', 'マスター')
 
 
 def git(*a):
@@ -80,7 +80,7 @@ def kick_backup(alerts):
     """脈の止まりを見つけたら、予備リレー（GitHub Actions）をその場で起動する。
     12/01 問題17②：GitHub の定期実行は混雑時に大半が間引かれる（5分おき設定で12時間に1回だけ）ため、
     京の毎時の自動の回（:01・:21・:41）と常駐耳からも起動して二重化する。"""
-    if not any(n in ('静', '雫', '町') for n in [a[1].split('の脈')[0] for a in alerts]):
+    if not any(n in ('静', '雫', '町', '凛') for n in [a[1].split('の脈')[0] for a in alerts]):
         return
     r = subprocess.run(['gh', 'api', '-X', 'POST',
                         'repos/tatuya-st/threads-auto/actions/workflows/room_relay.yml/dispatches',

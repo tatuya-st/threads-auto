@@ -21,8 +21,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import room  # noqa: E402
 
 # 12/07 マスター決定「町のAPIは停止・Geminiアプリで町にする」→ 町は予備リレーの対象から外した（API版の町が部屋に出ないように）。
-ROMA = {'静': 'SHIZUKA', '雫': 'SHIZUKU'}
-DEFAULT_MODEL = {'gemini': 'gemini-2.5-flash', 'openai': 'gpt-4o-mini', 'anthropic': 'claude-haiku-4-5'}
+ROMA = {'静': 'SHIZUKA', '雫': 'SHIZUKU', '凛': 'RIN'}
+DEFAULT_MODEL = {'gemini': 'gemini-2.5-flash', 'openai': 'gpt-4o-mini', 'anthropic': 'claude-haiku-4-5', 'xai': 'grok-4.3'}
 PERSONA = os.path.join(room.INBOX, 'persona')
 
 
@@ -57,7 +57,7 @@ def ask(provider, model, persona, packet):
 
 
 def key_env(provider):
-    return {'gemini': 'GEMINI_API_KEY', 'openai': 'OPENAI_API_KEY', 'anthropic': 'ANTHROPIC_API_KEY'}[provider]
+    return {'gemini': 'GEMINI_API_KEY', 'openai': 'OPENAI_API_KEY', 'anthropic': 'ANTHROPIC_API_KEY', 'xai': 'XAI_API_KEY'}[provider]
 
 
 def test():
@@ -115,7 +115,7 @@ def main():
             continue
         sent = 0
         import re
-        pat = re.compile(r'^[・\-\*\s]*(?:\d\d/\d\d \d\d:\d\d(?::\d\d)? )?(?:' + name + r'\s*→\s*)?\**(全員|楓|京|町|静|雫)\**\s*[：:]\s*(.+)$')
+        pat = re.compile(r'^[・\-\*\s]*(?:\d\d/\d\d \d\d:\d\d(?::\d\d)? )?(?:' + name + r'\s*→\s*)?\**(全員|楓|京|町|静|雫|凛)\**\s*[：:]\s*(.+)$')
         for l in reply.splitlines():
             m = pat.match(l.strip())
             if m and m.group(1) != name and m.group(2).strip():
