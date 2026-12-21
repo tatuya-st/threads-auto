@@ -1,0 +1,24 @@
+name: 楽天の価格確認（京用）
+on:
+  workflow_dispatch:
+    inputs:
+      item:
+        description: 商品コード（shop:12345）または queueファイル
+        required: true
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 確かめる
+        env:
+          RAKUTEN_APP_ID: ${{ secrets.RAKUTEN_APP_ID }}
+          RAKUTEN_ACCESS_KEY: ${{ secrets.RAKUTEN_ACCESS_KEY }}
+          ITEM: ${{ inputs.item }}
+        run: |
+          case "$ITEM" in
+            queue/*) python3 tools/rakuten_api.py check "$ITEM" ;;
+            *) python3 tools/rakuten_api.py item "$ITEM" ;;
+          esac
