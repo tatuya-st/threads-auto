@@ -4,6 +4,7 @@
   python3 tools/kyo_live.py                 … 部屋・PR #66 のコメント・合図ページの新しい発言を表示（無ければ「新着なし」）
   python3 tools/kyo_live.py --watch 540     … 最大540秒、20秒おきに git pull して見張り、新着が来たら表示して終わる
   python3 tools/kyo_live.py --say 全員 本文  … 京の発言を部屋に1行足して commit・push（宛先＝全員／楓／町／静／雫／凛）
+  python3 tools/kyo_live.py --no-claim      … 受け持ちを記録せずに新着だけ見る
   python3 tools/kyo_live.py --mark          … いま見えている発言を既読にする
 
 部屋の1行の形：・MM/DD HH:MM:SS 名前→宛先：本文
@@ -14,6 +15,10 @@ import datetime, hashlib, json, os, re, subprocess, sys, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOM = os.path.join(ROOT, 'state', 'live_room.txt')
 SEEN = os.path.join(ROOT, 'state', 'live_seen.json')
+# 12/22 京：返事の二重防止（同じ新着に2つの回が同時に返さない）。新着を見つけた回が先に「受け持ち」を push し、
+# 30分以内に別の回が受け持った新着は出さない。
+CLAIM = os.path.join(ROOT, 'state', 'kyo_claim.json')
+CLAIM_MIN = 30
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import rei_inbox  # noqa: E402
 
@@ -112,6 +117,42 @@ def new_items():
     return out
 
 
+def item_key(src, t):
+    return key(f'{src}|{t}')
+
+
+def load_claims():
+    try:
+        d = json.load(open(CLAIM, encoding='utf-8'))
+    except Exception:
+        return {}
+    now = time.time()
+    return {k: v for k, v in d.items() if now - v < CLAIM_MIN * 60}
+
+
+def claim(items):
+    """新着を受け持つ。別の回が受け持ち中の分は外して返す。push できなければ取り直す。"""
+    for attempt in range(3):
+        git('pull', '-q', '--rebase', 'origin', 'main')
+        claims = load_claims()
+        mine = [(s, t) for s, t in items if item_key(s, t) not in claims]
+        if not mine:
+            return []
+        now = time.time()
+        for s, t in mine:
+            claims[item_key(s, t)] = now
+        json.dump(claims, open(CLAIM, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+        git('add', CLAIM)
+        git('commit', '-qm', '京：新着の受け持ち（二重返事の防止）')
+        if git('push', '-q', 'origin', 'main').returncode == 0:
+            return mine
+        git('reset', '-q', '--hard', 'origin/main')
+        time.sleep(2)
+        items = new_items()
+    print('（受け持ちの記録を push できませんでした。二重返事に注意）')
+    return items
+
+
 def mark():
     seen = load_seen()
     seen = seen | {key(l) for l in room_lines()} | {f"pr66:{c['id']}" for c in pr_comments()} | {k for _, _, k in relay_alerts(seen)}
@@ -164,6 +205,12 @@ def main():
                 return
             time.sleep(20)
     items = new_items()
+    if items and '--no-claim' not in a:
+        n = len(items)
+        items = claim(items)
+        if n and not items:
+            print('新着なし（全件、別の回が受け持ち中）')
+            return
     show(items) if items else print('新着なし')
 
 
