@@ -18,6 +18,7 @@ jobs:
           RAKUTEN_ACCESS_KEY: ${{ secrets.RAKUTEN_ACCESS_KEY }}
           ITEM: ${{ inputs.item }}
         run: |
+          if [ -z "$RAKUTEN_APP_ID" ]; then echo "楽天の接続キーが未登録です"; exit 1; fi
           case "$ITEM" in
             queue/*) python3 tools/rakuten_api.py check "$ITEM" ;;
             *) python3 tools/rakuten_api.py item "$ITEM" ;;
