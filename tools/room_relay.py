@@ -53,6 +53,12 @@ def ask(provider, model, persona, packet):
                   'messages': [{'role': 'user', 'content': packet}]},
                  {'x-api-key': os.environ['ANTHROPIC_API_KEY'].strip(), 'anthropic-version': '2023-06-01'})
         return ''.join(b.get('text', '') for b in j['content'])
+    if provider == 'xai':
+        j = post('https://api.x.ai/v1/chat/completions',
+                 {'model': model, 'messages': [{'role': 'system', 'content': persona},
+                                               {'role': 'user', 'content': packet}]},
+                 {'Authorization': 'Bearer ' + os.environ['XAI_API_KEY'].strip()})
+        return j['choices'][0]['message']['content']
     raise ValueError('知らない provider：' + provider)
 
 

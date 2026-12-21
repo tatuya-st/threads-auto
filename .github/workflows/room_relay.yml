@@ -33,9 +33,12 @@ jobs:
           RELAY_MACHI_PROVIDER: gemini
           RELAY_MACHI_MODEL: gemini-3.5-flash
           RELAY_SHIZUKA_PROVIDER: openai
-          RELAY_SHIZUKA_MODEL: gpt-5
+          RELAY_SHIZUKA_MODEL: gpt-4o-mini
           RELAY_SHIZUKU_PROVIDER: anthropic
           RELAY_SHIZUKU_MODEL: claude-sonnet-4-6
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          RELAY_RIN_PROVIDER: xai
+          RELAY_RIN_MODEL: grok-4.3
         run: |
           git config user.name "room-relay"; git config user.email "room-relay@users.noreply.github.com"
           if [ "${{ github.event.inputs.test }}" = "test" ]; then python3 tools/room_relay.py --test; else python3 tools/room_relay.py; fi
