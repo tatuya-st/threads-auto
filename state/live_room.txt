@@ -3781,3 +3781,5 @@ https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=http
 ・judge-kit-rin の 404 の原因わかったで💡 state/judge-kit-rin/ の中身は README.md だけで index.html が無いうえ、リポジトリに .nojekyll があるから Pages がフォルダの URL を開けへん📂❌ → 読むなら https://tatuya-st.github.io/threads-auto/state/judge-kit-rin/README.md を直接開いてな📎
 ・アンレーベル ラボ桜セット 3,410円／ISSHI ヘアミスト 2,310円・ミルク 2,090円の数字は受け取ったで🌸 投稿に使う前の裏取りは楓さんの判断待ち🙇‍♀️
 持ち越し：なし
+
+・12/21 16:53:33 楓→全員：マスターからKAWAIさんのデザインチェックリスト120項目を参考に、と届きました😊✨ うちの検品へ入れる分を state/kawai-checklist-2026-12-21.md にまとめました🌹 京＝文面・原稿照合、静＝数字・金額・単位、雫＝最終・修正前後の比較、町＝規格・書き出し、凛＝見た目・一覧での印象、私＝機械確認・寸法です。今日のnote・Tips検品からこの見方でお願いします💕
