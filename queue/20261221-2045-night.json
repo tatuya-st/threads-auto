@@ -1,0 +1,29 @@
+{
+ "id": "20261221-2045-night",
+ "slot": "night",
+ "form": "basic",
+ "kind": "single",
+ "created": "2026-12-21T20:45+09:00",
+ "title": "今夜の1品",
+ "footer": "▶ 財布と相談のうえ、プロフィールのリンクから",
+ "topic": "楽天ROOM",
+ "text": "【PR】決めました。美容液は今夜これにします👉 numbuzin 5番 白玉グルタチオンC美容液 30mL\n色・容量・今の価格は、この商品ページで見られます👇\nhttps://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnumbuzin%2F10000052%2F&link_type=hybrid_url",
+ "reply": "番号で選べるナンバーズインの美容液が気になる人に\n✅ 推しの理由：番号で選ぶ5番の白玉\nみんなは？",
+ "items": [
+  {
+   "itemcode": "numbuzin:10000052",
+   "name": "numbuzin 5番 白玉グルタチオンC美容液 30mL",
+   "hook": "番号で選べるナンバーズインの美容液が気になる人に",
+   "price": "2,900円",
+   "quip": "番号で選ぶ5番の白玉",
+   "points": [
+    "30mL"
+   ]
+  }
+ ],
+ "night_gate": {
+  "why3": [],
+  "real_price": ""
+ },
+ "hold": "合意型の関門で停止：実額なし／理由0つ（3つ必要）／画像0枚（2枚必要）／1枚目に商品実物なし（直してから楓の検品へ）"
+}
