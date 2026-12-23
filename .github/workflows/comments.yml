@@ -24,8 +24,25 @@ jobs:
         run: |
           git config user.name "threads-bot"; git config user.email "threads-bot@users.noreply.github.com"
           git add state/comments.json state/status.txt
-          # 11/13 Issue #39：status.txt の競合で止まらないよう、自分の新しい記録を優先して3回までやり直す
-          git diff --cached --quiet || { git commit -qm "コメントの記録"; ok=0; for i in 1 2 3; do if git pull -q --rebase -X theirs && git push -q; then ok=1; break; fi; git rebase --abort 2>/dev/null; sleep 5; done; [ $ok = 1 ]; }
+          # 11/13 Issue #39：status.txt の競合で止まらないよう、自分の新しい記録を優先してやり直す
+          # 12/23 Issue #126/#127：部屋の書き込みと push がぶつかり3回では足りず失敗が再発したため、
+          # 8回まで粘り、rebase が競合したら「最新mainの上に自分の2ファイルだけ載せ直す」形へ切り替える
+          if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
+          git commit -qm "コメントの記録"
+          ok=0
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q origin main
+            if git rebase -X theirs origin/main >/dev/null 2>&1; then
+              if git push -q; then ok=1; break; fi
+            else
+              git rebase --abort 2>/dev/null
+              git reset -q --soft origin/main
+              git commit -qm "コメントの記録" 2>/dev/null
+              if git push -q; then ok=1; break; fi
+            fi
+            sleep $((5 + RANDOM % 10))
+          done
+          [ $ok = 1 ]
       - name: 失敗をGitHubアプリに知らせる
         if: failure()
         env:
