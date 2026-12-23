@@ -80,6 +80,19 @@ def h31(s):
     return x
 
 
+# 12/23 京：夜の商品投稿（basic）の書き出し。{t} は商品の種類（リップ・化粧水など）。体験談に見える言い方はしない
+NIGHT_OPENS = [
+    '決めました。{t}は今夜これにします',
+    '{t}、どれにするか迷ったらこれ',
+    '今夜の{t}枠はこれ',
+    '{t}で1つだけ選ぶなら、これ',
+    '年末に{t}を1つ足すなら、これ',
+    '{t}選び、今夜の答えはこれ',
+    '迷ったら今夜はこの{t}',
+    '{t}、候補を1つに絞るならこれ',
+]
+
+
 def pick(arr, seed):
     return arr[seed % len(arr)]
 
@@ -1376,8 +1389,11 @@ def single(a, form, it):
         why3 = why3[:3]
         rp = str(it.get('real_price') or '').strip()  # 実額＝実際に使えるクーポンだけを引いた支払額（楓・京が確かめて商品データに入れたものだけ）
         rnote = str(it.get('real_note') or '').strip()
+        # 12/23 京：書き出しが「決めました。〜は今夜これにします」で8日続いたので、言い回しを回す（直近3日の本文に出た型は避ける）
+        opens = [o for o in NIGHT_OPENS if max(o.split('{t}'), key=len) not in recent]
+        nop = pick(opens or NIGHT_OPENS, seed * 11 + 3).format(t=t)
         head = '\n'.join(x for x in [
-            f'【PR】決めました。{t}は今夜これにします👉 {nm}',
+            f'【PR】{nop}👉 {nm}',
             *[f'{"①②③"[i]} {clip(w, 34)}' for i, w in enumerate(why3)],
             (f'💰 実額{rp}' + (f'（{clip(rnote, 30)}）' if rnote else '')) if rp else '',
             flash] if x)
