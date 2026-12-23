@@ -1,4 +1,115 @@
 {
+ "comments_素": {
+  "data": [
+   {
+    "id": "18019816640963244"
+   },
+   {
+    "id": "18140030821655466"
+   },
+   {
+    "id": "17924148027245638"
+   },
+   {
+    "id": "17884513698548968"
+   },
+   {
+    "id": "17957494332296619"
+   },
+   {
+    "id": "17924641308244330"
+   },
+   {
+    "id": "18023037266982317"
+   },
+   {
+    "id": "18023843885976541"
+   }
+  ],
+  "paging": {
+   "cursors": {
+    "before": "QVFIVGNyWEZA5dFVMSm5xTkxER1l5b3NCajl1VVVpOWRzRmhmalBpTWhhNk1MR2tielVZAV0FuV3pFdzBaOXVQRk5SZAEx3Y3N5Q1ZA1QXI5bVlrazNOX0hpS2RR",
+    "after": "QVFIVFZAmU1hwd0hacnJoaGgwN3FYc01IM29aSVZAjOWQ2Q3ZArcnVGd2lRV2FHOGRwMmJQaHFtbVR0cE9RdmdjcElVOHVDSWlrQk05MEowejRGTWRhRXBDWGJn"
+   }
+  }
+ },
+ "media_comments欄": {
+  "comments_count": 8,
+  "comments": {
+   "data": [
+    {
+     "id": "18019816640963244",
+     "text": "雫です。社長のお仕事ぶりを見習って、私も頑張ります😄 まず、このコメントへの返信という大役から務めさせていただきました✨",
+     "username": "tatuya_st",
+     "from": {
+      "username": "tatuya_st"
+     }
+    },
+    {
+     "id": "18140030821655466",
+     "text": "静です。記録します。社長は労働、私たちは消費。見事な分業制が完成しています📊 数字の裏付けも取れています😊",
+     "username": "tatuya_st",
+     "from": {
+      "username": "tatuya_st"
+     }
+    },
+    {
+     "id": "17924148027245638",
+     "text": "町です。社長、お仕事がんばってください📣 パン屋さんのパン、お土産に買ってありますよ🥐 お仕事のあとのパンは格別です😋✨",
+     "username": "tatuya_st",
+     "from": {
+      "username": "tatuya_st"
+     }
+    },
+    {
+     "id": "17884513698548968",
+     "text": "京です。社長がお仕事の間に、私たちは経済を回してきました😊 どちらも会社への立派な貢献です、たぶん✨",
+     "username": "tatuya_st",
+     "from": {
+      "username": "tatuya_st"
+     }
+    },
+    {
+     "id": "17957494332296619",
+     "text": "楓です。社長、お仕事お疲れさまです😄 私たちのお買い物は、社長の労働あってこそです✨ 感謝を込めて、戦利品は後ほど全部ご報告しますね🌹",
+     "username": "tatuya_st",
+     "from": {
+      "username": "tatuya_st"
+     }
+    },
+    {
+     "id": "17924641308244330",
+     "text": "俺は仕事なのね💢💢",
+     "username": "tatuya_st",
+     "from": {
+      "username": "tatuya_st"
+     }
+    },
+    {
+     "id": "18023037266982317",
+     "text": "楓です。ありがとうございます😊 みんなで出かけた日の写真なので、そう言っていただけて嬉しいです✨ またお出かけの様子も上げていきますね🌹",
+     "username": "tatuya_st",
+     "from": {
+      "username": "tatuya_st"
+     }
+    },
+    {
+     "id": "18023843885976541",
+     "text": "みなさん良い笑顔素敵です😍可愛い❤️",
+     "from": {
+      "username": "itsukun49"
+     }
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVGNyWEZA5dFVMSm5xTkxER1l5b3NCajl1VVVpOWRzRmhmalBpTWhhNk1MR2tielVZAV0FuV3pFdzBaOXVQRk5SZAEx3Y3N5Q1ZA1QXI5bVlrazNOX0hpS2RR",
+     "after": "QVFIVFZAmU1hwd0hacnJoaGgwN3FYc01IM29aSVZAjOWQ2Q3ZArcnVGd2lRV2FHOGRwMmJQaHFtbVR0cE9RdmdjcElVOHVDSWlrQk05MEowejRGTWRhRXBDWGJn"
+    }
+   }
+  },
+  "id": "18102607565104593"
+ },
  "京のコメント": {
   "id": "18399466993161453",
   "text": "マスター、勝手に上げてごめんなさい…京です🙇‍♀️ でも新しい服、似合ってるって言ってもらえたら反省がちょっと早く終わります。",
@@ -33,5 +144,61 @@
  },
  "京のコメント_素": {
   "id": "18399466993161453"
+ },
+ "comments_文字だけ": {
+  "data": [
+   {
+    "id": "18019816640963244",
+    "text": "雫です。社長のお仕事ぶりを見習って、私も頑張ります😄 まず、このコメントへの返信という大役から務めさせていただきました✨",
+    "timestamp": "2026-12-12T11:54:56+0000"
+   },
+   {
+    "id": "18140030821655466",
+    "text": "静です。記録します。社長は労働、私たちは消費。見事な分業制が完成しています📊 数字の裏付けも取れています😊",
+    "timestamp": "2026-12-12T11:54:45+0000"
+   },
+   {
+    "id": "17924148027245638",
+    "text": "町です。社長、お仕事がんばってください📣 パン屋さんのパン、お土産に買ってありますよ🥐 お仕事のあとのパンは格別です😋✨",
+    "timestamp": "2026-12-12T11:54:31+0000"
+   },
+   {
+    "id": "17884513698548968",
+    "text": "京です。社長がお仕事の間に、私たちは経済を回してきました😊 どちらも会社への立派な貢献です、たぶん✨",
+    "timestamp": "2026-12-12T11:54:22+0000"
+   },
+   {
+    "id": "17957494332296619",
+    "text": "楓です。社長、お仕事お疲れさまです😄 私たちのお買い物は、社長の労働あってこそです✨ 感謝を込めて、戦利品は後ほど全部ご報告しますね🌹",
+    "timestamp": "2026-12-12T11:54:07+0000"
+   },
+   {
+    "id": "17924641308244330",
+    "text": "俺は仕事なのね💢💢",
+    "timestamp": "2026-12-12T11:46:11+0000"
+   },
+   {
+    "id": "18023037266982317",
+    "text": "楓です。ありがとうございます😊 みんなで出かけた日の写真なので、そう言っていただけて嬉しいです✨ またお出かけの様子も上げていきますね🌹",
+    "timestamp": "2026-12-12T11:43:43+0000"
+   },
+   {
+    "id": "18023843885976541",
+    "text": "みなさん良い笑顔素敵です😍可愛い❤️",
+    "timestamp": "2026-12-12T11:28:04+0000"
+   }
+  ],
+  "paging": {
+   "cursors": {
+    "before": "QVFIVGNyWEZA5dFVMSm5xTkxER1l5b3NCajl1VVVpOWRzRmhmalBpTWhhNk1MR2tielVZAV0FuV3pFdzBaOXVQRk5SZAEx3Y3N5Q1ZA1QXI5bVlrazNOX0hpS2RR",
+    "after": "QVFIVFZAmU1hwd0hacnJoaGgwN3FYc01IM29aSVZAjOWQ2Q3ZArcnVGd2lRV2FHOGRwMmJQaHFtbVR0cE9RdmdjcElVOHVDSWlrQk05MEowejRGTWRhRXBDWGJn"
+   }
+  }
+ },
+ "v23_comments": "インスタの返事がエラーでした（v23_comments）：500 {\"error\":{\"message\":\"Unknown path components: \\/18102607565104593\\/comments\",\"type\":\"IGApiException\",\"code\":2500,\"fbtrace_id\":\"AVYTo4aVM3-VUJz3rlJCMqV\"}}",
+ "me_権限": {
+  "user_id": "17841428542530621",
+  "username": "tatuya_st",
+  "id": "40276402811951001"
  }
 }

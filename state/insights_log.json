@@ -8489,35 +8489,13 @@
  },
  "2026-12-23": {
   "account": {
-   "views": 26,
+   "views": 36,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
-   "followers_count": 1244
+   "followers_count": 1245
   },
-  "posts": {
-   "20261209-0900-vecua": {
-    "views": 99,
-    "likes": 2,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0
-   },
-   "20261209-0902-wonjungyo": {
-    "views": 63,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0
-   },
-   "20261209-0903-fashion3": {
-    "views": 76,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0
-   }
-  },
+  "posts": {},
   "clicks": {
    "https://www.youtube.com/@tatuyakuzu3645": 0,
    "https://tips.jp/u/rosedeminuit": 0,
