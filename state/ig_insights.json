@@ -1,13 +1,29 @@
 {
- "at": "2026-12-24T02:32+09:00",
+ "at": "2026-12-24T16:50+09:00",
  "account": {
   "username": "tatuya_st",
   "account_type": "MEDIA_CREATOR",
-  "followers_count": 1231,
-  "follows_count": 2457,
-  "media_count": 162
+  "followers_count": 1233,
+  "follows_count": 2456,
+  "media_count": 163
  },
  "posts": [
+  {
+   "id": "17918544213579899",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-24T06:27:28+0000",
+   "permalink": "https://www.instagram.com/reel/DhUjrOkvP6B/",
+   "like_count": 3,
+   "comments_count": 0,
+   "is_ai_generated": false,
+   "caption": "【PR】\n福袋、買う前にここだけ見て🎁\n開ける前のわくわくが一番大きいのは、やっぱりこの瞬間です✨\n中身が見えない分、値",
+   "is_paid_partnership": null,
+   "reach": 9,
+   "saved": 0,
+   "shares": 0,
+   "views": 14
+  },
   {
    "id": "18041823476907095",
    "media_type": "VIDEO",
@@ -67,7 +83,7 @@
    "is_ai_generated": false,
    "caption": "新潟・万代でお買い物の日🛍️✨\n\n5人で出かけてきました😊 パン屋さんに寄って、ツリーの前で撮って、ZARAの鏡でも1枚",
    "is_paid_partnership": null,
-   "reach": 4869,
+   "reach": 4880,
    "saved": 4,
    "shares": 0,
    "views": 9134
@@ -183,22 +199,6 @@
    "saved": 0,
    "shares": 0,
    "views": 72
-  },
-  {
-   "id": "18136538359684536",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-12-08T02:54:17+0000",
-   "permalink": "https://www.instagram.com/p/Dgq-kw6CWvM/",
-   "like_count": 9,
-   "comments_count": 0,
-   "is_ai_generated": false,
-   "caption": "【PR】\n美容液は、1回分ずつ開ける時代。\n\nCOSMEDON RIN C+は、生ビタミンC19％の美容液を0.7mlの",
-   "is_paid_partnership": null,
-   "reach": 44,
-   "saved": 0,
-   "shares": 0,
-   "views": 67
   }
  ],
  "followers_age_gender": {
@@ -213,14 +213,14 @@
   "18-24-M": 30,
   "25-34-M": 98,
   "35-44-M": 105,
-  "45-54-M": 180,
+  "45-54-M": 181,
   "55-64-M": 95,
   "65+-M": 43,
   "13-17-U": 10,
   "18-24-U": 55,
-  "25-34-U": 138,
-  "35-44-U": 80,
-  "45-54-U": 76,
+  "25-34-U": 137,
+  "35-44-U": 79,
+  "45-54-U": 75,
   "55-64-U": 46,
   "65+-U": 19
  }
