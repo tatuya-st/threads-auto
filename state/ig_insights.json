@@ -1,9 +1,9 @@
 {
- "at": "2026-12-25T02:25+09:00",
+ "at": "2026-12-25T17:03+09:00",
  "account": {
   "username": "tatuya_st",
   "account_type": "MEDIA_CREATOR",
-  "followers_count": 1234,
+  "followers_count": 1235,
   "follows_count": 2456,
   "media_count": 163
  },
@@ -14,15 +14,15 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-24T06:27:28+0000",
    "permalink": "https://www.instagram.com/reel/DhUjrOkvP6B/",
-   "like_count": 5,
+   "like_count": 6,
    "comments_count": 0,
    "is_ai_generated": false,
    "caption": "【PR】\n福袋、買う前にここだけ見て🎁\n開ける前のわくわくが一番大きいのは、やっぱりこの瞬間です✨\n中身が見えない分、値",
    "is_paid_partnership": null,
-   "reach": 17,
+   "reach": 20,
    "saved": 0,
    "shares": 0,
-   "views": 23
+   "views": 26
   },
   {
    "id": "18041823476907095",
@@ -30,15 +30,15 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-19T23:29:14+0000",
    "permalink": "https://www.instagram.com/reel/DhJgovcOKVY/",
-   "like_count": 4,
+   "like_count": 5,
    "comments_count": 0,
    "is_ai_generated": false,
    "caption": "【PR】AESTURA アトバリア365 クリーム 80mL\n乾燥が気になる冬の朝に。化粧水のあと、適量を顔全体にやさし",
    "is_paid_partnership": null,
-   "reach": 32,
+   "reach": 34,
    "saved": 0,
    "shares": 0,
-   "views": 41
+   "views": 42
   },
   {
    "id": "18142848010739623",
@@ -67,7 +67,7 @@
    "is_ai_generated": false,
    "caption": "【PR】milktouch グロウレイヤーデュオバーム\nチークとハイライターが1本に。指先で溶かして、頬にポンポン。\n9",
    "is_paid_partnership": null,
-   "reach": 119,
+   "reach": 120,
    "saved": 0,
    "shares": 0,
    "views": 76
@@ -86,7 +86,7 @@
    "reach": 4880,
    "saved": 5,
    "shares": 0,
-   "views": 9134
+   "views": 9135
   },
   {
    "id": "18041744282901094",
@@ -99,10 +99,10 @@
    "is_ai_generated": false,
    "caption": "【PR】FANCL ディープクリア洗顔パウダー\n\n洗顔料は、使う分だけ開けられる個包装が好きです。\n酵素洗顔パウダーが1",
    "is_paid_partnership": null,
-   "reach": 94,
+   "reach": 95,
    "saved": 0,
    "shares": 0,
-   "views": 150
+   "views": 152
   },
   {
    "id": "18070602212518191",
@@ -211,15 +211,15 @@
   "65+-F": 7,
   "13-17-M": 7,
   "18-24-M": 30,
-  "25-34-M": 98,
+  "25-34-M": 97,
   "35-44-M": 105,
   "45-54-M": 181,
   "55-64-M": 95,
   "65+-M": 43,
   "13-17-U": 10,
   "18-24-U": 55,
-  "25-34-U": 137,
-  "35-44-U": 79,
+  "25-34-U": 138,
+  "35-44-U": 80,
   "45-54-U": 75,
   "55-64-U": 46,
   "65+-U": 19
