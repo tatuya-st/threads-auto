@@ -22,7 +22,7 @@ import room  # noqa: E402
 
 # 12/07 マスター決定「町のAPIは停止・Geminiアプリで町にする」→ 町は予備リレーの対象から外した（API版の町が部屋に出ないように）。
 ROMA = {'静': 'SHIZUKA', '雫': 'SHIZUKU', '凛': 'RIN'}
-DEFAULT_MODEL = {'gemini': 'gemini-2.5-flash', 'openai': 'gpt-4o-mini', 'anthropic': 'claude-sonnet-5-6', 'xai': 'grok-4.3'}
+DEFAULT_MODEL = {'gemini': 'gemini-3.8-flash', 'openai': 'gpt-4o-mini', 'anthropic': 'claude-sonnet-5-6', 'xai': 'grok-4.3'}
 PERSONA = os.path.join(room.INBOX, 'persona')
 
 

@@ -31,7 +31,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           # 楓姉さんの直接接続（direct_loop.py）と同じAPI・モデル（11/30 楓姉さんの回答）
           RELAY_MACHI_PROVIDER: gemini
-          RELAY_MACHI_MODEL: gemini-3.5-flash
+          RELAY_MACHI_MODEL: gemini-3.8-flash
           RELAY_SHIZUKA_PROVIDER: openai
           RELAY_SHIZUKA_MODEL: gpt-4o-mini
           RELAY_SHIZUKU_PROVIDER: anthropic
