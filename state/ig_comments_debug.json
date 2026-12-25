@@ -195,7 +195,7 @@
    }
   }
  },
- "v23_comments": "インスタの返事がエラーでした（v23_comments）：500 {\"error\":{\"message\":\"Unknown path components: \\/18102607565104593\\/comments\",\"type\":\"IGApiException\",\"code\":2500,\"fbtrace_id\":\"AVUO36J5TAgAmiNRX3lJHl4\"}}",
+ "v23_comments": "インスタの返事がエラーでした（v23_comments）：500 {\"error\":{\"message\":\"Unknown path components: \\/18102607565104593\\/comments\",\"type\":\"IGApiException\",\"code\":2500,\"fbtrace_id\":\"AW1Lz3iQOfQw2E755Fdo-F0\"}}",
  "me_権限": {
   "user_id": "17841428542530621",
   "username": "tatuya_st",
