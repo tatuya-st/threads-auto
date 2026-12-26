@@ -1,10 +1,10 @@
 {
- "at": "2026-12-26T16:47+09:00",
+ "at": "2026-12-27T01:37+09:00",
  "account": {
   "username": "tatuya_st",
   "account_type": "MEDIA_CREATOR",
   "followers_count": 1233,
-  "follows_count": 2455,
+  "follows_count": 2456,
   "media_count": 164
  },
  "posts": [
@@ -14,15 +14,15 @@
    "media_product_type": "FEED",
    "timestamp": "2026-12-26T06:24:36+0000",
    "permalink": "https://www.instagram.com/p/DhZs9UBj2aO/",
-   "like_count": 11,
+   "like_count": 16,
    "comments_count": 0,
    "is_ai_generated": false,
    "caption": "今日は会社の大掃除でした🧹✨\n入口も窓もキッチンも、みんなでピカピカにしました😊\n気持ちよく年を越せそうです🌹\n皆さんの",
    "is_paid_partnership": null,
-   "reach": 26,
+   "reach": 62,
    "saved": 0,
    "shares": 0,
-   "views": 71
+   "views": 141
   },
   {
    "id": "17918544213579899",
@@ -35,7 +35,7 @@
    "is_ai_generated": false,
    "caption": "【PR】\n福袋、買う前にここだけ見て🎁\n開ける前のわくわくが一番大きいのは、やっぱりこの瞬間です✨\n中身が見えない分、値",
    "is_paid_partnership": null,
-   "reach": 25,
+   "reach": 26,
    "saved": 0,
    "shares": 0,
    "views": 33
@@ -51,10 +51,10 @@
    "is_ai_generated": false,
    "caption": "【PR】AESTURA アトバリア365 クリーム 80mL\n乾燥が気になる冬の朝に。化粧水のあと、適量を顔全体にやさし",
    "is_paid_partnership": null,
-   "reach": 39,
+   "reach": 40,
    "saved": 0,
    "shares": 0,
-   "views": 49
+   "views": 50
   },
   {
    "id": "18142848010739623",
@@ -67,7 +67,7 @@
    "is_ai_generated": false,
    "caption": "【PR】無印良品 発酵導入美容液 50mL\n洗顔後、化粧水の前に。適量を手にとり、顔全体になじませる1本です。\n成分の6",
    "is_paid_partnership": null,
-   "reach": 133,
+   "reach": 134,
    "saved": 0,
    "shares": 0,
    "views": 147
@@ -83,10 +83,10 @@
    "is_ai_generated": false,
    "caption": "【PR】milktouch グロウレイヤーデュオバーム\nチークとハイライターが1本に。指先で溶かして、頬にポンポン。\n9",
    "is_paid_partnership": null,
-   "reach": 126,
+   "reach": 128,
    "saved": 0,
    "shares": 0,
-   "views": 79
+   "views": 82
   },
   {
    "id": "18102607565104593",
@@ -102,7 +102,7 @@
    "reach": 4902,
    "saved": 5,
    "shares": 0,
-   "views": 9143
+   "views": 9149
   },
   {
    "id": "18041744282901094",
@@ -115,10 +115,10 @@
    "is_ai_generated": false,
    "caption": "【PR】FANCL ディープクリア洗顔パウダー\n\n洗顔料は、使う分だけ開けられる個包装が好きです。\n酵素洗顔パウダーが1",
    "is_paid_partnership": null,
-   "reach": 97,
+   "reach": 98,
    "saved": 0,
    "shares": 0,
-   "views": 155
+   "views": 160
   },
   {
    "id": "18070602212518191",
@@ -163,10 +163,10 @@
    "is_ai_generated": false,
    "caption": "【PR】\n寒い日の通勤パンツ、この1本が気になってます。\n\nDark Angelのワイドパンツ「選べる丈ニットデニム」。",
    "is_paid_partnership": null,
-   "reach": 114,
+   "reach": 116,
    "saved": 0,
    "shares": 0,
-   "views": 192
+   "views": 193
   },
   {
    "id": "18113250311337648",
@@ -179,10 +179,10 @@
    "is_ai_generated": false,
    "caption": "【PR】ユースキン ボトル 120g\n\n冬の水仕事で、手荒れが気になる方へ。\n\nユースキン製薬のユースキン（販売名ユース",
    "is_paid_partnership": null,
-   "reach": 64,
+   "reach": 65,
    "saved": 0,
    "shares": 0,
-   "views": 94
+   "views": 95
   },
   {
    "id": "18100908560679387",
@@ -195,10 +195,10 @@
    "is_ai_generated": false,
    "caption": "【PR】ビオレUV アクアリッチ ウォータリーエッセンス 70g\n\n冬でも紫外線はあります。日焼け止めは夏だけで終わらせ",
    "is_paid_partnership": null,
-   "reach": 57,
+   "reach": 58,
    "saved": 0,
    "shares": 0,
-   "views": 79
+   "views": 81
   }
  ],
  "followers_age_gender": {
