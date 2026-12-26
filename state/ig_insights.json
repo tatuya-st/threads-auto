@@ -1,28 +1,44 @@
 {
- "at": "2026-12-26T02:22+09:00",
+ "at": "2026-12-26T16:47+09:00",
  "account": {
   "username": "tatuya_st",
   "account_type": "MEDIA_CREATOR",
-  "followers_count": 1234,
+  "followers_count": 1233,
   "follows_count": 2455,
-  "media_count": 163
+  "media_count": 164
  },
  "posts": [
+  {
+   "id": "17974371749963599",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-26T06:24:36+0000",
+   "permalink": "https://www.instagram.com/p/DhZs9UBj2aO/",
+   "like_count": 11,
+   "comments_count": 0,
+   "is_ai_generated": false,
+   "caption": "今日は会社の大掃除でした🧹✨\n入口も窓もキッチンも、みんなでピカピカにしました😊\n気持ちよく年を越せそうです🌹\n皆さんの",
+   "is_paid_partnership": null,
+   "reach": 26,
+   "saved": 0,
+   "shares": 0,
+   "views": 71
+  },
   {
    "id": "17918544213579899",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "timestamp": "2026-12-24T06:27:28+0000",
    "permalink": "https://www.instagram.com/reel/DhUjrOkvP6B/",
-   "like_count": 6,
+   "like_count": 9,
    "comments_count": 0,
    "is_ai_generated": false,
    "caption": "【PR】\n福袋、買う前にここだけ見て🎁\n開ける前のわくわくが一番大きいのは、やっぱりこの瞬間です✨\n中身が見えない分、値",
    "is_paid_partnership": null,
-   "reach": 22,
+   "reach": 25,
    "saved": 0,
    "shares": 0,
-   "views": 29
+   "views": 33
   },
   {
    "id": "18041823476907095",
@@ -30,15 +46,15 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-19T23:29:14+0000",
    "permalink": "https://www.instagram.com/reel/DhJgovcOKVY/",
-   "like_count": 5,
+   "like_count": 6,
    "comments_count": 0,
    "is_ai_generated": false,
    "caption": "【PR】AESTURA アトバリア365 クリーム 80mL\n乾燥が気になる冬の朝に。化粧水のあと、適量を顔全体にやさし",
    "is_paid_partnership": null,
-   "reach": 36,
+   "reach": 39,
    "saved": 0,
    "shares": 0,
-   "views": 46
+   "views": 49
   },
   {
    "id": "18142848010739623",
@@ -46,15 +62,15 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-18T23:02:08+0000",
    "permalink": "https://www.instagram.com/reel/DhG4u08u8U0/",
-   "like_count": 7,
+   "like_count": 8,
    "comments_count": 0,
    "is_ai_generated": false,
    "caption": "【PR】無印良品 発酵導入美容液 50mL\n洗顔後、化粧水の前に。適量を手にとり、顔全体になじませる1本です。\n成分の6",
    "is_paid_partnership": null,
-   "reach": 129,
+   "reach": 133,
    "saved": 0,
    "shares": 0,
-   "views": 145
+   "views": 147
   },
   {
    "id": "18150624502591536",
@@ -62,15 +78,15 @@
    "media_product_type": "REELS",
    "timestamp": "2026-12-18T00:28:40+0000",
    "permalink": "https://www.instagram.com/reel/DhEd2AMuxem/",
-   "like_count": 8,
+   "like_count": 9,
    "comments_count": 0,
    "is_ai_generated": false,
    "caption": "【PR】milktouch グロウレイヤーデュオバーム\nチークとハイライターが1本に。指先で溶かして、頬にポンポン。\n9",
    "is_paid_partnership": null,
-   "reach": 121,
+   "reach": 126,
    "saved": 0,
    "shares": 0,
-   "views": 77
+   "views": 79
   },
   {
    "id": "18102607565104593",
@@ -83,10 +99,10 @@
    "is_ai_generated": false,
    "caption": "新潟・万代でお買い物の日🛍️✨\n\n5人で出かけてきました😊 パン屋さんに寄って、ツリーの前で撮って、ZARAの鏡でも1枚",
    "is_paid_partnership": null,
-   "reach": 4891,
+   "reach": 4902,
    "saved": 5,
    "shares": 0,
-   "views": 9138
+   "views": 9143
   },
   {
    "id": "18041744282901094",
@@ -99,10 +115,10 @@
    "is_ai_generated": false,
    "caption": "【PR】FANCL ディープクリア洗顔パウダー\n\n洗顔料は、使う分だけ開けられる個包装が好きです。\n酵素洗顔パウダーが1",
    "is_paid_partnership": null,
-   "reach": 95,
+   "reach": 97,
    "saved": 0,
    "shares": 0,
-   "views": 152
+   "views": 155
   },
   {
    "id": "18070602212518191",
@@ -115,10 +131,10 @@
    "is_ai_generated": false,
    "caption": "【PR】ワンダーハニー ぷるちゅるハニーリップセラム（VECUA Honey）\n\n12/08発売の新しいリップ美容液です",
    "is_paid_partnership": null,
-   "reach": 83,
+   "reach": 84,
    "saved": 0,
    "shares": 0,
-   "views": 124
+   "views": 125
   },
   {
    "id": "18420301657087289",
@@ -131,10 +147,10 @@
    "is_ai_generated": false,
    "caption": "【PR】Wonjungyo オードパルファム メイクアップタイム\n\n12/01発売の新しいオードパルファムです。\nメイク",
    "is_paid_partnership": null,
-   "reach": 67,
+   "reach": 68,
    "saved": 0,
    "shares": 0,
-   "views": 94
+   "views": 95
   },
   {
    "id": "17975409339189560",
@@ -147,10 +163,10 @@
    "is_ai_generated": false,
    "caption": "【PR】\n寒い日の通勤パンツ、この1本が気になってます。\n\nDark Angelのワイドパンツ「選べる丈ニットデニム」。",
    "is_paid_partnership": null,
-   "reach": 113,
+   "reach": 114,
    "saved": 0,
    "shares": 0,
-   "views": 191
+   "views": 192
   },
   {
    "id": "18113250311337648",
@@ -163,10 +179,10 @@
    "is_ai_generated": false,
    "caption": "【PR】ユースキン ボトル 120g\n\n冬の水仕事で、手荒れが気になる方へ。\n\nユースキン製薬のユースキン（販売名ユース",
    "is_paid_partnership": null,
-   "reach": 63,
+   "reach": 64,
    "saved": 0,
    "shares": 0,
-   "views": 93
+   "views": 94
   },
   {
    "id": "18100908560679387",
@@ -179,26 +195,10 @@
    "is_ai_generated": false,
    "caption": "【PR】ビオレUV アクアリッチ ウォータリーエッセンス 70g\n\n冬でも紫外線はあります。日焼け止めは夏だけで終わらせ",
    "is_paid_partnership": null,
-   "reach": 56,
+   "reach": 57,
    "saved": 0,
    "shares": 0,
-   "views": 78
-  },
-  {
-   "id": "18098926274154638",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-12-08T02:54:44+0000",
-   "permalink": "https://www.instagram.com/p/Dgq-oX_j34d/",
-   "like_count": 9,
-   "comments_count": 0,
-   "is_ai_generated": false,
-   "caption": "【PR】\nペンみたいに細いのに、頬も頭皮も。\n\nMYTREX SHAPE POINTERは、約40gのペン型ケアアイテム",
-   "is_paid_partnership": null,
-   "reach": 49,
-   "saved": 0,
-   "shares": 0,
-   "views": 72
+   "views": 79
   }
  ],
  "followers_age_gender": {
@@ -210,15 +210,15 @@
   "55-64-F": 21,
   "65+-F": 7,
   "13-17-M": 7,
-  "18-24-M": 30,
-  "25-34-M": 97,
+  "18-24-M": 29,
+  "25-34-M": 98,
   "35-44-M": 105,
   "45-54-M": 181,
   "55-64-M": 95,
   "65+-M": 43,
   "13-17-U": 10,
   "18-24-U": 55,
-  "25-34-U": 138,
+  "25-34-U": 139,
   "35-44-U": 80,
   "45-54-U": 75,
   "55-64-U": 46,
