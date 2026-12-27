@@ -45,22 +45,32 @@ def save_state(done, meta):
     json.dump(meta, open(STATE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 
-def fetch_comments():
+def fetch_page(page):
+    path = f'repos/{REPO}/issues/{ISSUE}/comments?per_page=100&page={page}'
     token = os.environ.get('GH_TOKEN') or os.environ.get('GITHUB_TOKEN')
     if token:
-        url = f'https://api.github.com/repos/{REPO}/issues/{ISSUE}/comments?per_page=100'
-        req = urllib.request.Request(url, headers={
+        req = urllib.request.Request('https://api.github.com/' + path, headers={
             'Authorization': f'Bearer {token}',
             'Accept': 'application/vnd.github+json',
             'User-Agent': 'issue79-room-sync',
         })
         with urllib.request.urlopen(req, timeout=30) as r:
             return json.load(r)
-    r = subprocess.run(['gh', 'api', f'repos/{REPO}/issues/{ISSUE}/comments?per_page=100'],
-                       capture_output=True, text=True)
+    r = subprocess.run(['gh', 'api', path], capture_output=True, text=True)
     if r.returncode != 0:
         raise RuntimeError('gh api でコメントを読めませんでした：' + r.stderr.strip()[:200])
     return json.loads(r.stdout)
+
+
+def fetch_comments():
+    """全ページを読む（2026-12-27 京：古い順の100件目までしか読まず、12/14夜以降が届いていなかったのを直した）。"""
+    out, page = [], 1
+    while True:
+        got = fetch_page(page)
+        out += got
+        if len(got) < 100:
+            return out
+        page += 1
 
 
 def to_room_line(comment):
