@@ -120,7 +120,7 @@ def night_info(now, handed):
     elif day in rest:
         # 11/26 楓確認⑧：queue を作る前にお休みが決まった日も「お休み確定」と出す
         line = 'お休み確定（' + str(rest[day]) + '・未使用）'
-    return f"\n■京の今夜の商品投稿\n・{line}\n"
+    return f"\n■栞の今夜の商品投稿\n・{line}\n"
 
 
 def room_info(now):
@@ -131,7 +131,7 @@ def room_info(now):
         except Exception:
             return d
     r = load('research.json', {})
-    out = ["\n■楽天ROOMの情報（京が自動で更新）",
+    out = ["\n■楽天ROOMの情報（栞が自動で更新）",
            "・ROOM：https://room.rakuten.co.jp/room_a9a129c5a9/items",
            "・コレクション：https://room.rakuten.co.jp/room_a9a129c5a9/collections"]
     sales = []
@@ -153,7 +153,7 @@ def room_info(now):
     gone = lambda v: load(os.path.join('posted', (v.get('post') or '') + '.json'), {}).get('deleted')
     recent = sorted((v for v in sent.values() if isinstance(v, dict) and v.get('at') and not gone(v)), key=lambda v: v['at'], reverse=True)[:5]
     if recent:
-        out.append('・京がThreadsに出した商品（同じ商品は出さないでください）：' + ' ／ '.join(v['name'][:25] for v in recent))
+        out.append('・栞がThreadsに出した商品（同じ商品は出さないでください）：' + ' ／ '.join(v['name'][:25] for v in recent))
     return '\n'.join(out) + '\n'
 
 
@@ -162,7 +162,7 @@ def write_status():
     now = datetime.now(JST)
     stop = limited_today()
     # 11/15 2枠制：枠1＝京の夜の商品投稿、枠2＝楓（A8・動画連動）
-    who = '枠1 京（夜の商品投稿）／枠2 楓（A8・動画連動）'
+    who = '枠1 栞（夜の商品投稿）／枠2 楓（A8・動画連動）'
     try:  # 11/03：ルイの商品投稿がボツになった日は、その日のリンクと夜の商品投稿をレイに渡す
         hand = json.load(open(os.path.join(ROOT, 'state', 'handover.json'), encoding='utf-8'))
     except Exception:
@@ -179,7 +179,7 @@ def write_status():
     except OSError:
         note = ''
     if note:
-        txt += f"\n■京から楓への連絡\n{note}\n"
+        txt += f"\n■栞から楓への連絡\n{note}\n"
     try:  # 11/25 楓OK：未返信が7日枠から外れる前日の「枠落ち予告」
         drops = json.load(open(os.path.join(ROOT, 'state', 'comments.json'), encoding='utf-8')).get('drop_soon') or []
     except Exception:
@@ -500,7 +500,7 @@ def tell_rei(msg):
     try:
         d = datetime.now(JST)
         with open(os.path.join(ROOT, 'state', 'to_rei.txt'), 'a', encoding='utf-8') as fp:
-            fp.write(f'\n・{d.month}/{d.day} 京から（警告・自動）：{msg}\n')
+            fp.write(f'\n・{d.month}/{d.day} 栞から（警告・自動）：{msg}\n')
     except Exception as e:
         print('合図ページに書けませんでした', e)
 

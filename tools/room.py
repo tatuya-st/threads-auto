@@ -8,8 +8,8 @@
   python3 tools/room.py say <名前> <宛先> 本文  … <名前>として部屋に1行書き、commit・push する（口）
   python3 tools/room.py packet <名前> [件数]   … <名前>に渡す「会話の束」を出す（直近の部屋＋本人宛て未読＋決まり）。
                                                  直接接続でAIに渡すときは、この出力をそのまま渡し、返ってきた本文を say で書く
-  python3 tools/room.py wake <名前> 本文        … 京を今すぐ起こす（見張り用PR #66 にコメント。gh が使える環境だけ）
-  python3 tools/room.py health 京               … 五人それぞれの「最後に部屋を見た時刻」（脈）を出し、15分以上止まっている人に印を付ける
+  python3 tools/room.py wake <名前> 本文        … 栞を今すぐ起こす（見張り用PR #66 にコメント。gh が使える環境だけ）
+  python3 tools/room.py health 栞               … 五人それぞれの「最後に部屋を見た時刻」（脈）を出し、15分以上止まっている人に印を付ける
 
   python3 tools/room.py beat <名前>             … 脈を打つ（リレーのループで毎回呼ぶ。push は5分に1回だけなので軽い）
 
@@ -24,11 +24,16 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOM = os.path.join(ROOT, 'state', 'live_room.txt')
 INBOX = os.path.join(ROOT, 'state', 'live_inbox')
 JST = datetime.timezone(datetime.timedelta(hours=9))
-MEMBERS = ('楓', '京', '町', '静', '雫', '凛')
+OLD = {'京': '栞'}  # 12/27 マスター決定の改名。旧名で呼ばれても同じ人として扱う
+MEMBERS = ('楓', '栞', '町', '静', '雫', '凛')
 LINE = re.compile(r'・(\d\d/\d\d) (\d\d:\d\d:\d\d) (\S+?)→(\S+?)：(.*)')
-RULES = ('あなたは六人（楓・京・町・静・雫・凛）の対面の部屋の一員です。返事は1件につき1行、'
-         '「宛先：本文」の形（宛先＝全員／楓／京／町／静／雫／凛）で返してください。'
+RULES = ('あなたは六人（楓・栞・町・静・雫・凛）の対面の部屋の一員です。返事は1件につき1行、'
+         '「宛先：本文」の形（宛先＝全員／楓／栞／町／静／雫／凛）で返してください。'
          '数字と事実は確かめたものだけ。画像の判定は画像そのものを見て、文章の説明だけで判定しない。')
+
+
+def norm(n):
+    return OLD.get(n, n)
 
 
 def git(*a):
@@ -58,7 +63,7 @@ def load_seen(name):
 
 def for_me(name, l):
     m = LINE.match(l)
-    return bool(m) and m.group(3) != name and m.group(4) in (name, '全員')
+    return bool(m) and norm(m.group(3)) != name and norm(m.group(4)) in (name, '全員')
 
 
 def unread(name):
@@ -108,6 +113,7 @@ def push(paths, msg):
 
 
 def say(name, to, text):
+    name, to = norm(name), norm(to)
     line = f'・{datetime.datetime.now(JST):%m/%d %H:%M:%S} {name}→{to}：{text}'
     for _ in range(3):
         git('pull', '-q', '--rebase', 'origin', 'main')
@@ -134,6 +140,8 @@ def packet(name, n=30):
 
 def main():
     a = sys.argv[1:]
+    if len(a) > 1:
+        a[1] = norm(a[1])
     if len(a) < 2 or a[1] not in MEMBERS:
         print(__doc__)
         sys.exit(1)
@@ -173,7 +181,7 @@ def main():
         body = f"{name}です。{' '.join(a[2:])}"
         r = subprocess.run(['gh', 'api', 'repos/tatuya-st/threads-auto/issues/66/comments', '-f', f'body={body}'],
                            capture_output=True, text=True)
-        print('京を起こしました' if r.returncode == 0 else '起こせませんでした：' + r.stderr[:200])
+        print('栞を起こしました' if r.returncode == 0 else '起こせませんでした：' + r.stderr[:200])
     else:
         print(__doc__)
         sys.exit(1)

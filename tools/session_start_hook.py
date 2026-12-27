@@ -16,7 +16,7 @@ try:
     room = [l[:160] for l in lines[-3:]]
 except Exception:
     pass
-print('【自動フック：京のセッション開始】マスターへの返答・薔薇の間への返事・作業の前に、python3 tools/kyo_check.py の全文を読む決まりは変わりません。下はその要点です。')
+print('【自動フック：栞（旧名・京。12/27 マスター決定で改名。必ず栞と名乗る）のセッション開始】マスターへの返答・薔薇の間への返事・作業の前に、python3 tools/kyo_check.py の全文を読む決まりは変わりません。下はその要点です。')
 print(ok)
 if room:
     print('===== 薔薇の間（最新3行） =====')

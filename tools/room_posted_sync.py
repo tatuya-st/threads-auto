@@ -77,10 +77,10 @@ def sync(d):
             add_map.append(f"{s} = {p['itemcode']}")
     allc = new + codes
     now = datetime.now(JST).strftime("%Y-%m-%d %H:%M")
-    note = (f"【{now} 京が最新化（11/29 楓依頼）】投稿ノートの posts（{len(posts)}件）を正として突き合わせ、"
+    note = (f"【{now} 栞が最新化（11/29 楓依頼）】投稿ノートの posts（{len(posts)}件）を正として突き合わせ、"
             f"リストに無かった {len(new)}件を先頭に、対応表に {len(add_map)}件を追記。合計 {len(allc)}件。"
             f"照合は tools/room_posted_sync.py check でリスト・対応表・posts の全部を見る。")
-    head = [l for l in head if not l.startswith("【") or "京が最新化" not in l]
+    head = [l for l in head if not l.startswith("【") or ("京が最新化" not in l and "栞が最新化" not in l)]
     if head and head[-1] == "":
         head = head[:-1]
     head += [note, ""]
@@ -96,7 +96,7 @@ def sync(d):
     with open(LIST, "w", encoding="utf8") as f:
         f.write("\n".join(head + [H_LIST, ""] + allc + [""] + [H_MAP] + t2))
     with open(TSV, "w", encoding="utf8") as f:
-        f.write(f"# ROOM投稿ノート（ArtifactData posts）で「投稿済み」になっている商品。{now} 京が書き出し。候補の照合にはこの表も使う\n")
+        f.write(f"# ROOM投稿ノート（ArtifactData posts）で「投稿済み」になっている商品。{now} 栞が書き出し。候補の照合にはこの表も使う\n")
         f.write("# itemcode\t投稿日\t商品名\tng\n")
         for p in posts:
             dt = datetime.fromtimestamp((p.get("postedAt") or 0) / 1000, JST).strftime("%Y-%m-%d")

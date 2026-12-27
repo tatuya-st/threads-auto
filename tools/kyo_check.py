@@ -54,7 +54,7 @@ def pending(lines):
     res = []
     for e in es[last_ok + 1:]:
         head = e.split('：', 1)[0]
-        if '京から' in head and re.search(r'相談|提案|依頼', head):
+        if re.search('[京栞]から', head) and re.search(r'相談|提案|依頼', head):
             res.append(e.splitlines()[0][:160])
     return res
 

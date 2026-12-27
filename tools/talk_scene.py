@@ -272,7 +272,7 @@ def _photo(scene, seed):
 
 # 11/16 マスター命令「モデルも三姉妹でローテ組め」「服装もその都度変えろ」（完全基準37〜39項と同じ）：
 # つぶやきの写真のモデルは楓・京・町で回し、単独・2人・3人を混ぜる。服装は毎回ちがう最新ファッション（同じ服は使わない）。
-ROTA = ['京', '楓', '町', '京と楓', '京と町', '楓と町', '3人（楓・京・町）']
+ROTA = ['栞', '楓', '町', '栞と楓', '栞と町', '楓と町', '3人（楓・栞・町）']
 ROTA_LOG = os.path.join(HERE, '..', 'state', 'talk_models.json')
 
 
@@ -287,7 +287,7 @@ def model_for(q):
     for r in log:
         if r.get('id') == q.get('id'):
             return r['model']
-    last = log[-1]['model'] if log else None
+    last = log[-1]['model'].replace('京', '栞') if log else None  # 12/27 改名前の記録も読める
     m = ROTA[(ROTA.index(last) + 1) % len(ROTA)] if last in ROTA else ROTA[0]
     log.append({'id': q.get('id'), 'model': m, 'outfit': ''})
     json.dump(log, open(ROTA_LOG, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -317,7 +317,7 @@ def make(q, out):
         else:
             scene = 'kyo:' + os.path.basename(fs[0])
     if ph is None:
-        raise NoPhoto('京モデルの写真 assets/photos/ready/talk-' + q.get('id', '') + '.* がありません（イラスト・固定画像は禁止）')
+        raise NoPhoto('栞モデルの写真 assets/photos/ready/talk-' + q.get('id', '') + '.* がありません（イラスト・固定画像は禁止）')
     if ph is not None:
         r = max(W / ph.size[0], PH / ph.size[1])
         ph = ph.resize((int(ph.size[0] * r + 1), int(ph.size[1] * r + 1)), Image.LANCZOS)
@@ -350,7 +350,7 @@ def attach(repo, q):
         # 画像なしでは出さない（11/15 場面画像は必須）・イラストでも出さない（11/16）。楓の写真を待つ
         q['model'] = model_for(q)
         q['hold'] = ('楓の写真待ち（モデル：' + q['model'] + '・本文と同じ場面の実写風・服装は前回までと違う最新ファッション・4:5。'
-                     'assets/photos/ready/talk-' + q['id'] + '.jpg に置く。京が検品して hold を外す）')
+                     'assets/photos/ready/talk-' + q['id'] + '.jpg に置く。栞が検品して hold を外す）')
         print('場面写真がないので hold：', e)
     except Exception as e:
         print('場面の画像を作れませんでした：', e)

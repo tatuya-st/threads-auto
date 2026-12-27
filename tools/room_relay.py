@@ -121,7 +121,7 @@ def main():
             continue
         sent = 0
         import re
-        pat = re.compile(r'^[・\-\*\s]*(?:\d\d/\d\d \d\d:\d\d(?::\d\d)? )?(?:' + name + r'\s*→\s*)?\**(全員|楓|京|町|静|雫|凛)\**\s*[：:]\s*(.+)$')
+        pat = re.compile(r'^[・\-\*\s]*(?:\d\d/\d\d \d\d:\d\d(?::\d\d)? )?(?:' + name + r'\s*→\s*)?\**(全員|楓|栞|京|町|静|雫|凛)\**\s*[：:]\s*(.+)$')
         for l in reply.splitlines():
             m = pat.match(l.strip())
             if m and m.group(1) != name and m.group(2).strip():
