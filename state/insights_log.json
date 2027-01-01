@@ -8505,17 +8505,24 @@
  },
  "2027-01-01": {
   "account": {
-   "views": 10,
-   "likes": 0,
+   "views": 78,
+   "likes": 1,
    "replies": 0,
    "reposts": 0,
-   "followers_count": 1243
+   "followers_count": 1244
   },
   "posts": {
    "20261224-2045-night": {
-    "views": 46,
+    "views": 49,
     "likes": 1,
     "replies": 1,
+    "reposts": 0,
+    "quotes": 0
+   },
+   "20270101-1226-noon": {
+    "views": 61,
+    "likes": 10,
+    "replies": 0,
     "reposts": 0,
     "quotes": 0
    }
