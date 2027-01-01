@@ -1,134 +1,4 @@
 {
- "2026-10-28": {
-  "account": {
-   "views": 2701,
-   "likes": 7,
-   "replies": 7,
-   "reposts": 0,
-   "followers_count": 556
-  },
-  "posts": {
-   "20261023-0743-morning": {
-    "views": 11,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0
-   },
-   "20261023-1244-noon": {
-    "views": 258,
-    "likes": 2,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0
-   },
-   "20261023-2044-night": {
-    "views": 23,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0
-   },
-   "20261024-0744-morning": {
-    "views": 18,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0
-   },
-   "20261024-1244-noon": {
-    "views": 101,
-    "likes": 8,
-    "replies": 3,
-    "reposts": 0,
-    "quotes": 0
-   },
-   "20261024-2044-night": {
-    "views": 27,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0
-   },
-   "20261025-0744-morning": {
-    "views": 26,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0
-   },
-   "20261025-1244-noon": {
-    "views": 318,
-    "likes": 3,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0
-   },
-   "20261025-2044-night": {
-    "views": 47,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0
-   },
-   "20261025-2344-late": {
-    "views": 261,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0
-   },
-   "20261026-0744-morning": {
-    "views": 89,
-    "likes": 2,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0
-   },
-   "20261026-1244-noon": {
-    "views": 6528,
-    "likes": 45,
-    "replies": 98,
-    "reposts": 1,
-    "quotes": 0
-   },
-   "20261027-1545-noon": {
-    "views": 785,
-    "likes": 6,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0
-   },
-   "20261027-1950-night": {
-    "views": 133,
-    "likes": 1,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0
-   },
-   "20261027-2346-late": {
-    "views": 454,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0
-   },
-   "20261028-0744-morning": {
-    "views": 167,
-    "likes": 6,
-    "replies": 6,
-    "reposts": 0,
-    "quotes": 0
-   },
-   "20261028-1300-noon": {
-    "views": 105,
-    "likes": 4,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0
-   }
-  }
- },
  "2026-10-29": {
   "account": {
    "views": 1850,
@@ -8521,6 +8391,49 @@
    },
    "20270101-1226-noon": {
     "views": 61,
+    "likes": 10,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0
+   }
+  },
+  "clicks": {
+   "https://www.youtube.com/@tatuyakuzu3645": 0,
+   "https://tips.jp/u/rosedeminuit": 0,
+   "https://note.com/dreamy_bison1296": 0,
+   "https://px.a8.net/svt/ejp?a8mat=4BGFJH+2FIQPE+5TB0+5YRHE": 0,
+   "https://px.a8.net/svt/ejp?a8mat=4BGJFX+F0LM2A+1ZWM+HUKPU&a8ejpredirect=https%3A%2F%2Fskynet-c": 0,
+   "https://px.a8.net/svt/ejp?a8mat=4BESU6+2HWH4I+54TM+60H7M": 0,
+   "https://px.a8.net/svt/ejp?a8mat=4BESU6+10BGOI+1WP2+1HLNLE": 0,
+   "https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901301458964%2F&link_type=hybrid_url": 0,
+   "http://invalid.invalid/": 0,
+   "https://hb.afl.rakuten.co.jp/ichiba/5922d1d2": 0,
+   "https://hb.afl.rakuten.co.jp/ichiba/5922d1d2.3399bc73.5922d1d3.9a2e2310?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F568528%2F&link_type=hybrid_url": 0,
+   "https://px.a8.net/svt/ejp?a8mat=4BESU6+2GPLWY+3OIU+5YJRM": 0,
+   "https://px.a8.net/svt/ejp?a8mat=4BESU6+1RPEIA+4W8G+5Z6WY": 0,
+   "https://px.a8.net/svt/ejp?a8mat=4BESU6+2EXB3M+4KJC+I0KRM": 0,
+   "https://room.rakuten.co.jp/room_a9a129c5a9/collections": 0,
+   "https://room.rakuten.co.jp/room_a9a129c5a9/items": 0
+  }
+ },
+ "2027-01-02": {
+  "account": {
+   "views": 113,
+   "likes": 1,
+   "replies": 0,
+   "reposts": 0,
+   "followers_count": 1248
+  },
+  "posts": {
+   "20261224-2045-night": {
+    "views": 49,
+    "likes": 1,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0
+   },
+   "20270101-1226-noon": {
+    "views": 67,
     "likes": 10,
     "replies": 0,
     "reposts": 0,
